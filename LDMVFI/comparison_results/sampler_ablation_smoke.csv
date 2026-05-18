@@ -1,0 +1,5 @@
+steps,eta,n,delta_psnr,delta_ssim,delta_lpips,runtime_ms_mean,json_path
+10,0.0,2,1.7929338876480667,0.0026644143697114875,,2201.2208251953125,comparison_results/ablation_json_smoke/steps10_eta0p00.json
+10,0.3,2,1.7929057755974487,0.002660605939615701,,1416.13232421875,comparison_results/ablation_json_smoke/steps10_eta0p30.json
+20,0.0,2,1.7929649538278962,0.002653541817017435,,1696.396728515625,comparison_results/ablation_json_smoke/steps20_eta0p00.json
+20,0.3,2,1.7928942378795458,0.0026512334368278268,,1017.8772583007812,comparison_results/ablation_json_smoke/steps20_eta0p30.json

@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "n": 4,
+    "psnr": {
+      "linear_mean": 31.12913936301849,
+      "ldmvfi_mean": 32.81053219565696,
+      "linear_ci95": 0.4327225519522023,
+      "ldmvfi_ci95": 0.22674527678810483,
+      "delta_mean": 1.6813928326384682,
+      "delta_ci95": [
+        1.4397193127241756,
+        1.9563763501194282
+      ]
+    },
+    "ssim": {
+      "linear_mean": 0.8553048893106361,
+      "ldmvfi_mean": 0.8567360099625232,
+      "linear_ci95": 0.004597443737380101,
+      "ldmvfi_ci95": 0.003074574425606464,
+      "delta_mean": 0.0014311206518870523,
+      "delta_ci95": [
+        -1.5865112459018116e-05,
+        0.0026644143697114875
+      ]
+    },
+    "runtime_ms_mean": 1166.0919799804688,
+    "ddim_steps": 10,
+    "ddim_eta": 0.0
+  },
+  "rows": [
+    {
+      "sequence": "25/1",
+      "psnr_linear": 31.13271517468091,
+      "psnr_ldmvfi": 32.720120052297226,
+      "ssim_linear": 0.850603707359579,
+      "ssim_ldmvfi": 0.8535227803667489,
+      "lpips_linear": null,
+      "lpips_ldmvfi": null,
+      "runtime_ms": 2357.62109375
+    },
+    {
+      "sequence": "25/10",
+      "psnr_linear": 30.539695250871976,
+      "psnr_ldmvfi": 32.538158148551794,
+      "ssim_linear": 0.8521728418245941,
+      "ssim_ldmvfi": 0.8545825975568472,
+      "lpips_linear": null,
+      "lpips_ldmvfi": null,
+      "runtime_ms": 707.8251342773438
+    },
+    {
+      "sequence": "25/11",
+      "psnr_linear": 31.240647454986508,
+      "psnr_ldmvfi": 33.070764162424766,
+      "ssim_linear": 0.8579112668438648,
+      "ssim_ldmvfi": 0.8591313261060197,
+      "lpips_linear": null,
+      "lpips_ldmvfi": null,
+      "runtime_ms": 722.0069580078125
+    },
+    {
+      "sequence": "25/12",
+      "psnr_linear": 31.603499571534577,
+      "psnr_ldmvfi": 32.91308641935406,
+      "ssim_linear": 0.8605317412145066,
+      "ssim_ldmvfi": 0.8597073358204769,
+      "lpips_linear": null,
+      "lpips_ldmvfi": null,
+      "runtime_ms": 876.9147338867188
+    }
+  ],
+  "dataset_root": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/cell_like_vimeo_multigap_10",
+  "config_path": "configs/ldm/ldmvfi-microscopy-9frame.yaml",
+  "ckpt_path": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt"
+}

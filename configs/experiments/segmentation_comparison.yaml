@@ -1,0 +1,35 @@
+source_tiff_glob: data/raw/CellSpheroidData/*.tif
+dataset_root: data/processed/cell_like_vimeo_seq10_segcompare
+results_root: outputs/segmentation_comparison
+run_tag: sample10
+seed: 23
+frame_count: 10
+small_sample_size: 10
+channel_clip_values: [8000, 10000, 2000]
+
+ldmvfi:
+  config: configs/ldmvfi/ldmvfi_microscopy_9frame.yaml
+  checkpoint: checkpoints/ldmvfi/ldmvfi_microscopy_9frame.ckpt
+  ddim_steps: 50
+  ddim_eta: 0.0
+
+super_resolution:
+  scale: 4
+  dwell_fraction: 0.25
+  care_checkpoint: checkpoints/sr/care_unet_cell_sr_x4.pt
+  swinir_checkpoint: checkpoints/sr/swinir_cell_x4_finetuned.pt
+  methods:
+    - Bicubic
+    - CARECellX4
+    - SwinIRCellX4
+    - Real-ESRGAN
+    - Swin2SR
+    - EDSR
+
+segmentation:
+  model: cyto3
+  use_gpu: true
+
+bootstrap:
+  n_boot: 20000
+  alpha: 0.05

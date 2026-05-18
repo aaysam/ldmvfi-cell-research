@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "n": 2,
+    "psnr": {
+      "linear_mean": 30.83620521277644,
+      "ldmvfi_mean": 32.629110988373895,
+      "linear_ci95": 0.5811595253327563,
+      "ldmvfi_ci95": 0.17833385878728691,
+      "delta_mean": 1.7929057755974487,
+      "delta_ci95": [
+        1.587382476339556,
+        1.9984290748553413
+      ]
+    },
+    "ssim": {
+      "linear_mean": 0.8513882745920865,
+      "ldmvfi_mean": 0.8540488805317022,
+      "linear_ci95": 0.0015377517757147528,
+      "ldmvfi_ci95": 0.0010406474307497328,
+      "delta_mean": 0.002660605939615701,
+      "delta_ci95": [
+        0.0024069812738172214,
+        0.002914230605414181
+      ]
+    },
+    "runtime_ms_mean": 1416.13232421875,
+    "ddim_steps": 10,
+    "ddim_eta": 0.3
+  },
+  "rows": [
+    {
+      "sequence": "25/1",
+      "psnr_linear": 31.13271517468091,
+      "psnr_ldmvfi": 32.72009765102047,
+      "ssim_linear": 0.850603707359579,
+      "ssim_ldmvfi": 0.8535179379649932,
+      "lpips_linear": null,
+      "lpips_ldmvfi": null,
+      "runtime_ms": 1465.6962890625
+    },
+    {
+      "sequence": "25/10",
+      "psnr_linear": 30.539695250871976,
+      "psnr_ldmvfi": 32.53812432572732,
+      "ssim_linear": 0.8521728418245941,
+      "ssim_ldmvfi": 0.8545798230984113,
+      "lpips_linear": null,
+      "lpips_ldmvfi": null,
+      "runtime_ms": 1366.568359375
+    }
+  ],
+  "dataset_root": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/cell_like_vimeo_multigap_10",
+  "config_path": "configs/ldm/ldmvfi-microscopy-9frame.yaml",
+  "ckpt_path": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt"
+}

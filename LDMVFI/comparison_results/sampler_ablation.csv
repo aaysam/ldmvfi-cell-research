@@ -1,0 +1,13 @@
+steps,eta,n,delta_psnr,delta_ssim,delta_lpips,runtime_ms_mean,json_path
+100,1.0,477,1.0500481631207839,0.002137094678695875,-0.03589888777294874,3242.0452868063744,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps100_eta1p00.json
+100,0.3,477,1.0500325945313815,0.0021369959296636412,-0.0358999676346404,3269.5130484718948,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps100_eta0p30.json
+20,0.0,477,1.0500613185009848,0.002136902924699952,-0.035898972126954004,1191.5625299417748,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps20_eta0p00.json
+100,0.0,477,1.0500225376957621,0.0021367764907602796,-0.03589990313323039,3262.2581354617073,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps100_eta0p00.json
+200,0.3,477,1.0500494195650323,0.002136699152469055,-0.035899135094737356,6314.431279276402,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps200_eta0p30.json
+200,1.0,477,1.05006146866433,0.0021366865393351057,-0.035900598645710095,6328.567631559552,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps200_eta1p00.json
+200,0.0,477,1.050041819702557,0.002136574922554882,-0.03589991097430263,6290.2254016804245,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps200_eta0p00.json
+20,0.3,477,1.0500575459052264,0.0021364777785254033,-0.03590052066062356,986.4491286687631,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps20_eta0p30.json
+50,0.0,477,1.0500607215141449,0.0021364237552544984,-0.03590061446452666,1722.7004729776763,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps50_eta0p00.json
+50,0.3,477,1.050061197897587,0.0021362702667251546,-0.035901194992836415,1721.852517054016,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps50_eta0p30.json
+50,1.0,477,1.050070248568526,0.0021361427065115924,-0.03590143728509264,1709.1387238252587,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps50_eta1p00.json
+20,1.0,477,1.0500523705711504,0.0021358972733710527,-0.035900557093494094,781.2863166857065,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/comparison_results/ablation_json/steps20_eta1p00.json

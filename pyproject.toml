@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldmvfi-cell-research"
+version = "0.1.0"
+description = "Microscopy frame interpolation and segmentation experiments for LDMVFI thesis research."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<2",
+  "Pillow>=10",
+  "PyYAML>=6",
+  "scikit-image>=0.22",
+  "scipy>=1.10",
+  "tifffile>=2024.0",
+  "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+ldmvfi = [
+  "einops>=0.8",
+  "lpips>=0.1.4",
+  "omegaconf>=2.3",
+  "pytorch-lightning>=1.9,<2",
+  "torch==2.0.1",
+  "torchvision==0.15.2",
+]
+sr = [
+  "basicsr>=1.4.2",
+  "opencv-python-headless>=4.8",
+  "pandas>=2",
+  "realesrgan>=0.3",
+  "super-image>=0.2",
+  "transformers>=4.39",
+]
+segmentation = [
+  "cellpose>=3",
+]
+dev = [
+  "pytest>=8",
+  "ruff>=0.4",
+]
+
+[project.scripts]
+prepare-multigap-data = "ldmvfi_cell.cli.prepare_multigap_data:main"
+run-frame-interpolation = "ldmvfi_cell.cli.run_frame_interpolation:main"
+train-care-x4 = "ldmvfi_cell.cli.train_care_x4:main"
+finetune-swinir-x4 = "ldmvfi_cell.cli.finetune_swinir_x4:main"
+run-segmentation-comparison = "ldmvfi_cell.cli.run_segmentation_comparison:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "heavy: requires large checkpoints, GPU, or external model downloads",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

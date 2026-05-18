@@ -1,0 +1,31 @@
+-e .
+
+--extra-index-url https://download.pytorch.org/whl/cu117
+
+# Core data preparation and evaluation.
+numpy>=1.24,<2
+Pillow>=10
+PyYAML>=6
+scikit-image>=0.22
+scipy>=1.10
+tifffile>=2024.0
+tqdm>=4.65
+
+# LDMVFI / interpolation.
+einops>=0.8
+cupy-cuda11x>=13
+lpips>=0.1.4
+omegaconf>=2.3
+pytorch-lightning>=1.9,<2
+torch==2.0.1+cu117
+torchvision==0.15.2+cu117
+
+# Super-resolution and segmentation experiments.
+basicsr>=1.4.2
+cellpose>=3
+opencv-python-headless>=4.8
+pandas>=2
+realesrgan>=0.3
+super-image>=0.2
+transformers>=4.39
+

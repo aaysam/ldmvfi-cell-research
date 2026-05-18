@@ -1,0 +1,66 @@
+{
+  "summary": {
+    "n": 2,
+    "psnr": {
+      "linear_mean": 30.83620521277644,
+      "ldmvfi_mean": 32.62913910042451,
+      "linear_ci95": 0.5811595253327563,
+      "ldmvfi_ci95": 0.178322665670523,
+      "delta_mean": 1.7929338876480667,
+      "delta_ci95": [
+        1.587404877616315,
+        1.9984628976798184
+      ]
+    },
+    "ssim": {
+      "linear_mean": 0.8513882745920865,
+      "ldmvfi_mean": 0.8540526889617981,
+      "linear_ci95": 0.0015377517757147528,
+      "ldmvfi_ci95": 0.001038620846296323,
+      "delta_mean": 0.0026644143697114875,
+      "delta_ci95": [
+        0.002409755732253105,
+        0.00291907300716987
+      ]
+    },
+    "runtime_ms_mean": 1270.3701477050781,
+    "ddim_steps": 10,
+    "ddim_eta": 0.0,
+    "lpips": {
+      "linear_mean": 0.10841968655586243,
+      "ldmvfi_mean": 0.05007018707692623,
+      "linear_ci95": 0.01451841056346893,
+      "ldmvfi_ci95": 0.0004512552171945571,
+      "delta_mean": -0.058349499478936195,
+      "delta_ci95": [
+        -0.06552661955356598,
+        -0.05117237940430641
+      ]
+    }
+  },
+  "rows": [
+    {
+      "sequence": "25/1",
+      "psnr_linear": 31.13271517468091,
+      "psnr_ldmvfi": 32.720120052297226,
+      "ssim_linear": 0.850603707359579,
+      "ssim_ldmvfi": 0.8535227803667489,
+      "lpips_linear": 0.10101233422756195,
+      "lpips_ldmvfi": 0.04983995482325554,
+      "runtime_ms": 1563.5906982421875
+    },
+    {
+      "sequence": "25/10",
+      "psnr_linear": 30.539695250871976,
+      "psnr_ldmvfi": 32.538158148551794,
+      "ssim_linear": 0.8521728418245941,
+      "ssim_ldmvfi": 0.8545825975568472,
+      "lpips_linear": 0.1158270388841629,
+      "lpips_ldmvfi": 0.050300419330596924,
+      "runtime_ms": 977.1495971679688
+    }
+  ],
+  "dataset_root": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/cell_like_vimeo_multigap_10",
+  "config_path": "configs/ldm/ldmvfi-microscopy-9frame.yaml",
+  "ckpt_path": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt"
+}

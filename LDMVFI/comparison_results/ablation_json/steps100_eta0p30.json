@@ -1,0 +1,4816 @@
+{
+  "summary": {
+    "n": 477,
+    "psnr": {
+      "linear_mean": 28.74475272729783,
+      "ldmvfi_mean": 29.794785321829217,
+      "linear_ci95": 0.19282464730214835,
+      "ldmvfi_ci95": 0.1900116643932807,
+      "delta_mean": 1.0500325945313815,
+      "delta_ci95": [
+        0.9456345523291333,
+        1.1529746906965004
+      ]
+    },
+    "ssim": {
+      "linear_mean": 0.7797588431268117,
+      "ldmvfi_mean": 0.7818958390564753,
+      "linear_ci95": 0.0076167659066298824,
+      "ldmvfi_ci95": 0.007729320149469969,
+      "delta_mean": 0.0021369959296636412,
+      "delta_ci95": [
+        0.00047852819189890224,
+        0.0037273980499084977
+      ]
+    },
+    "runtime_ms_mean": 3269.5130484718948,
+    "ddim_steps": 100,
+    "ddim_eta": 0.3,
+    "lpips": {
+      "linear_mean": 0.08808747216653025,
+      "ldmvfi_mean": 0.05218750453188984,
+      "linear_ci95": 0.0030883578441119595,
+      "ldmvfi_ci95": 0.0025361716453542378,
+      "delta_mean": -0.0358999676346404,
+      "delta_ci95": [
+        -0.03750544843386929,
+        -0.034282359333740124
+      ]
+    }
+  },
+  "rows": [
+    {
+      "sequence": "25/1",
+      "psnr_linear": 31.13271517468091,
+      "psnr_ldmvfi": 32.71987888717903,
+      "ssim_linear": 0.850603707359579,
+      "ssim_ldmvfi": 0.8535171271964934,
+      "lpips_linear": 0.10101233422756195,
+      "lpips_ldmvfi": 0.04983418062329292,
+      "runtime_ms": 3272.542724609375
+    },
+    {
+      "sequence": "25/10",
+      "psnr_linear": 30.539695250871976,
+      "psnr_ldmvfi": 32.53823767893374,
+      "ssim_linear": 0.8521728418245941,
+      "ssim_ldmvfi": 0.8545792291838842,
+      "lpips_linear": 0.1158270388841629,
+      "lpips_ldmvfi": 0.05028088018298149,
+      "runtime_ms": 3243.47216796875
+    },
+    {
+      "sequence": "25/11",
+      "psnr_linear": 31.240647454986508,
+      "psnr_ldmvfi": 33.07029760525588,
+      "ssim_linear": 0.8579112668438648,
+      "ssim_ldmvfi": 0.8591274286481797,
+      "lpips_linear": 0.1065429225564003,
+      "lpips_ldmvfi": 0.04611324146389961,
+      "runtime_ms": 3240.749755859375
+    },
+    {
+      "sequence": "25/12",
+      "psnr_linear": 31.603499571534577,
+      "psnr_ldmvfi": 32.91329071858983,
+      "ssim_linear": 0.8605317412145066,
+      "ssim_ldmvfi": 0.8597183873926041,
+      "lpips_linear": 0.10238488018512726,
+      "lpips_ldmvfi": 0.04734102636575699,
+      "runtime_ms": 3261.685791015625
+    },
+    {
+      "sequence": "25/13",
+      "psnr_linear": 31.606479335139923,
+      "psnr_ldmvfi": 32.738552514981826,
+      "ssim_linear": 0.8609100966081232,
+      "ssim_ldmvfi": 0.8600409042863859,
+      "lpips_linear": 0.10160863399505615,
+      "lpips_ldmvfi": 0.0493045449256897,
+      "runtime_ms": 3257.389404296875
+    },
+    {
+      "sequence": "25/14",
+      "psnr_linear": 31.5596881136454,
+      "psnr_ldmvfi": 32.76496856586179,
+      "ssim_linear": 0.8599553366696813,
+      "ssim_ldmvfi": 0.8598564871082687,
+      "lpips_linear": 0.10063481330871582,
+      "lpips_ldmvfi": 0.0490509495139122,
+      "runtime_ms": 3245.93115234375
+    },
+    {
+      "sequence": "25/15",
+      "psnr_linear": 31.630690621699095,
+      "psnr_ldmvfi": 32.9775333046055,
+      "ssim_linear": 0.8605000688496901,
+      "ssim_ldmvfi": 0.8594087471918712,
+      "lpips_linear": 0.09880392253398895,
+      "lpips_ldmvfi": 0.04705708846449852,
+      "runtime_ms": 3235.509521484375
+    },
+    {
+      "sequence": "25/16",
+      "psnr_linear": 31.63482864313469,
+      "psnr_ldmvfi": 32.952399656438516,
+      "ssim_linear": 0.8608641125075088,
+      "ssim_ldmvfi": 0.8589377670901787,
+      "lpips_linear": 0.09814269095659256,
+      "lpips_ldmvfi": 0.04689246416091919,
+      "runtime_ms": 3255.9873046875
+    },
+    {
+      "sequence": "25/17",
+      "psnr_linear": 31.685553910601044,
+      "psnr_ldmvfi": 32.966558211110225,
+      "ssim_linear": 0.8617347773322769,
+      "ssim_ldmvfi": 0.8603186338114552,
+      "lpips_linear": 0.09711675345897675,
+      "lpips_ldmvfi": 0.045591678470373154,
+      "runtime_ms": 3253.87744140625
+    },
+    {
+      "sequence": "25/18",
+      "psnr_linear": 31.73327262430628,
+      "psnr_ldmvfi": 33.0992530356919,
+      "ssim_linear": 0.863075373418579,
+      "ssim_ldmvfi": 0.8613658074901612,
+      "lpips_linear": 0.0967266708612442,
+      "lpips_ldmvfi": 0.044984590262174606,
+      "runtime_ms": 3256.128662109375
+    },
+    {
+      "sequence": "25/19",
+      "psnr_linear": 31.82521668769727,
+      "psnr_ldmvfi": 33.11598025273476,
+      "ssim_linear": 0.8645534379828934,
+      "ssim_ldmvfi": 0.8628415981576559,
+      "lpips_linear": 0.09652230888605118,
+      "lpips_ldmvfi": 0.04540608078241348,
+      "runtime_ms": 3252.125
+    },
+    {
+      "sequence": "25/2",
+      "psnr_linear": 31.38052573177856,
+      "psnr_ldmvfi": 32.64277100391653,
+      "ssim_linear": 0.857845919944079,
+      "ssim_ldmvfi": 0.859404535250697,
+      "lpips_linear": 0.10213030874729156,
+      "lpips_ldmvfi": 0.052745603024959564,
+      "runtime_ms": 3242.650634765625
+    },
+    {
+      "sequence": "25/20",
+      "psnr_linear": 31.877032091290573,
+      "psnr_ldmvfi": 33.02430980752594,
+      "ssim_linear": 0.8652239658993564,
+      "ssim_ldmvfi": 0.8629194120073332,
+      "lpips_linear": 0.09570714831352234,
+      "lpips_ldmvfi": 0.04505491256713867,
+      "runtime_ms": 3219.654296875
+    },
+    {
+      "sequence": "25/21",
+      "psnr_linear": 31.81420817455457,
+      "psnr_ldmvfi": 33.09067980432633,
+      "ssim_linear": 0.8640204120073952,
+      "ssim_ldmvfi": 0.8625050777119689,
+      "lpips_linear": 0.09608358144760132,
+      "lpips_ldmvfi": 0.04379621148109436,
+      "runtime_ms": 3249.751220703125
+    },
+    {
+      "sequence": "25/22",
+      "psnr_linear": 31.76902918200595,
+      "psnr_ldmvfi": 32.938218449548856,
+      "ssim_linear": 0.8629870298155677,
+      "ssim_ldmvfi": 0.8622730961353887,
+      "lpips_linear": 0.09661759436130524,
+      "lpips_ldmvfi": 0.04535408690571785,
+      "runtime_ms": 3266.61669921875
+    },
+    {
+      "sequence": "25/23",
+      "psnr_linear": 31.572990299908383,
+      "psnr_ldmvfi": 32.42674289696697,
+      "ssim_linear": 0.8605655236273876,
+      "ssim_ldmvfi": 0.8610076005549322,
+      "lpips_linear": 0.09724457561969757,
+      "lpips_ldmvfi": 0.0498259998857975,
+      "runtime_ms": 3243.111328125
+    },
+    {
+      "sequence": "25/24",
+      "psnr_linear": 31.484106597473467,
+      "psnr_ldmvfi": 32.306758513735055,
+      "ssim_linear": 0.8604015585921171,
+      "ssim_ldmvfi": 0.8598361659305919,
+      "lpips_linear": 0.0976967066526413,
+      "lpips_ldmvfi": 0.05162198096513748,
+      "runtime_ms": 3248.80810546875
+    },
+    {
+      "sequence": "25/25",
+      "psnr_linear": 31.672869839585267,
+      "psnr_ldmvfi": 32.45164175920513,
+      "ssim_linear": 0.8626572479957085,
+      "ssim_ldmvfi": 0.8608785268247553,
+      "lpips_linear": 0.09580905735492706,
+      "lpips_ldmvfi": 0.05064762383699417,
+      "runtime_ms": 3257.00732421875
+    },
+    {
+      "sequence": "25/26",
+      "psnr_linear": 31.81186929495788,
+      "psnr_ldmvfi": 32.90676138806048,
+      "ssim_linear": 0.8636500672530182,
+      "ssim_ldmvfi": 0.8615307418956308,
+      "lpips_linear": 0.09499888122081757,
+      "lpips_ldmvfi": 0.04727393761277199,
+      "runtime_ms": 3257.375732421875
+    },
+    {
+      "sequence": "25/27",
+      "psnr_linear": 31.518879050110733,
+      "psnr_ldmvfi": 33.31770655196365,
+      "ssim_linear": 0.8608964131997037,
+      "ssim_ldmvfi": 0.860748123972753,
+      "lpips_linear": 0.09790937602519989,
+      "lpips_ldmvfi": 0.04427415132522583,
+      "runtime_ms": 3272.91259765625
+    },
+    {
+      "sequence": "25/28",
+      "psnr_linear": 30.69047513072063,
+      "psnr_ldmvfi": 33.05445051173759,
+      "ssim_linear": 0.8522807962035399,
+      "ssim_ldmvfi": 0.8551609957412407,
+      "lpips_linear": 0.10588492453098297,
+      "lpips_ldmvfi": 0.045453209429979324,
+      "runtime_ms": 3249.503173828125
+    },
+    {
+      "sequence": "25/29",
+      "psnr_linear": 30.375148419434304,
+      "psnr_ldmvfi": 32.7946633930578,
+      "ssim_linear": 0.8499131879052086,
+      "ssim_ldmvfi": 0.8538160393095011,
+      "lpips_linear": 0.10809645056724548,
+      "lpips_ldmvfi": 0.047426220029592514,
+      "runtime_ms": 3250.333251953125
+    },
+    {
+      "sequence": "25/3",
+      "psnr_linear": 31.23201333772546,
+      "psnr_ldmvfi": 32.099774862767056,
+      "ssim_linear": 0.859347842395359,
+      "ssim_ldmvfi": 0.8606032888916015,
+      "lpips_linear": 0.10804998129606247,
+      "lpips_ldmvfi": 0.05919165909290314,
+      "runtime_ms": 3245.18017578125
+    },
+    {
+      "sequence": "25/30",
+      "psnr_linear": 30.906225676579737,
+      "psnr_ldmvfi": 33.237535010806155,
+      "ssim_linear": 0.8554471517442973,
+      "ssim_ldmvfi": 0.8580291284468341,
+      "lpips_linear": 0.10232812166213989,
+      "lpips_ldmvfi": 0.04398351535201073,
+      "runtime_ms": 3261.539794921875
+    },
+    {
+      "sequence": "25/31",
+      "psnr_linear": 31.430460790984025,
+      "psnr_ldmvfi": 33.572313352110456,
+      "ssim_linear": 0.8602695876426846,
+      "ssim_ldmvfi": 0.8616153174718466,
+      "lpips_linear": 0.10006801784038544,
+      "lpips_ldmvfi": 0.04204782098531723,
+      "runtime_ms": 3273.5029296875
+    },
+    {
+      "sequence": "25/32",
+      "psnr_linear": 31.79264483625814,
+      "psnr_ldmvfi": 33.546555727519475,
+      "ssim_linear": 0.8634033785133234,
+      "ssim_ldmvfi": 0.862467654670091,
+      "lpips_linear": 0.10016614198684692,
+      "lpips_ldmvfi": 0.04329097270965576,
+      "runtime_ms": 3245.487060546875
+    },
+    {
+      "sequence": "25/33",
+      "psnr_linear": 31.892575598611085,
+      "psnr_ldmvfi": 33.303872045094344,
+      "ssim_linear": 0.8629753954185367,
+      "ssim_ldmvfi": 0.8617110060834792,
+      "lpips_linear": 0.10220538824796677,
+      "lpips_ldmvfi": 0.04536522924900055,
+      "runtime_ms": 3246.54736328125
+    },
+    {
+      "sequence": "25/34",
+      "psnr_linear": 31.858817930581257,
+      "psnr_ldmvfi": 33.283523801116615,
+      "ssim_linear": 0.8625755458428572,
+      "ssim_ldmvfi": 0.862220108974327,
+      "lpips_linear": 0.10369962453842163,
+      "lpips_ldmvfi": 0.04549400880932808,
+      "runtime_ms": 3252.304931640625
+    },
+    {
+      "sequence": "25/35",
+      "psnr_linear": 31.857295711469224,
+      "psnr_ldmvfi": 33.37767594673631,
+      "ssim_linear": 0.8634672737042212,
+      "ssim_ldmvfi": 0.861653117732511,
+      "lpips_linear": 0.10310882329940796,
+      "lpips_ldmvfi": 0.04477384313941002,
+      "runtime_ms": 3251.02734375
+    },
+    {
+      "sequence": "25/36",
+      "psnr_linear": 31.89202452229219,
+      "psnr_ldmvfi": 32.58053505452144,
+      "ssim_linear": 0.8664330326829363,
+      "ssim_ldmvfi": 0.8597129705255249,
+      "lpips_linear": 0.1012849435210228,
+      "lpips_ldmvfi": 0.05399620905518532,
+      "runtime_ms": 3268.876708984375
+    },
+    {
+      "sequence": "25/37",
+      "psnr_linear": 31.415114538456965,
+      "psnr_ldmvfi": 31.459557371866733,
+      "ssim_linear": 0.8602224540729768,
+      "ssim_ldmvfi": 0.8510865944007332,
+      "lpips_linear": 0.1046377420425415,
+      "lpips_ldmvfi": 0.06632296741008759,
+      "runtime_ms": 3246.144287109375
+    },
+    {
+      "sequence": "25/38",
+      "psnr_linear": 30.493897452080848,
+      "psnr_ldmvfi": 30.415421185027313,
+      "ssim_linear": 0.8487094218209291,
+      "ssim_ldmvfi": 0.8428109535686734,
+      "lpips_linear": 0.11441288888454437,
+      "lpips_ldmvfi": 0.07902044802904129,
+      "runtime_ms": 3246.136962890625
+    },
+    {
+      "sequence": "25/39",
+      "psnr_linear": 29.577358941481776,
+      "psnr_ldmvfi": 30.27152433922794,
+      "ssim_linear": 0.836238525206359,
+      "ssim_ldmvfi": 0.8414058561377974,
+      "lpips_linear": 0.1260257512331009,
+      "lpips_ldmvfi": 0.08190390467643738,
+      "runtime_ms": 3256.84423828125
+    },
+    {
+      "sequence": "25/4",
+      "psnr_linear": 31.023087266295445,
+      "psnr_ldmvfi": 31.902214386196405,
+      "ssim_linear": 0.8580125303182947,
+      "ssim_ldmvfi": 0.8604665068327882,
+      "lpips_linear": 0.11270153522491455,
+      "lpips_ldmvfi": 0.060875967144966125,
+      "runtime_ms": 3318.703125
+    },
+    {
+      "sequence": "25/40",
+      "psnr_linear": 29.449257574040132,
+      "psnr_ldmvfi": 30.266612399799673,
+      "ssim_linear": 0.8327697847463579,
+      "ssim_ldmvfi": 0.8405169524306476,
+      "lpips_linear": 0.12876100838184357,
+      "lpips_ldmvfi": 0.08211009204387665,
+      "runtime_ms": 3303.177734375
+    },
+    {
+      "sequence": "25/41",
+      "psnr_linear": 30.85262473091797,
+      "psnr_ldmvfi": 31.19536915358907,
+      "ssim_linear": 0.8508494893579465,
+      "ssim_ldmvfi": 0.8480855020507563,
+      "lpips_linear": 0.1143135353922844,
+      "lpips_ldmvfi": 0.07041182368993759,
+      "runtime_ms": 3301.8193359375
+    },
+    {
+      "sequence": "25/42",
+      "psnr_linear": 31.77466774106961,
+      "psnr_ldmvfi": 32.977929813785835,
+      "ssim_linear": 0.8614727482084313,
+      "ssim_ldmvfi": 0.8602728383396542,
+      "lpips_linear": 0.10705140978097916,
+      "lpips_ldmvfi": 0.051154375076293945,
+      "runtime_ms": 3282.473876953125
+    },
+    {
+      "sequence": "25/43",
+      "psnr_linear": 30.815963770465803,
+      "psnr_ldmvfi": 32.92980892978524,
+      "ssim_linear": 0.8501871113988696,
+      "ssim_ldmvfi": 0.853468585118844,
+      "lpips_linear": 0.11884590238332748,
+      "lpips_ldmvfi": 0.04887315630912781,
+      "runtime_ms": 3317.541015625
+    },
+    {
+      "sequence": "25/44",
+      "psnr_linear": 29.19560616658211,
+      "psnr_ldmvfi": 31.173150467661483,
+      "ssim_linear": 0.8324506889306451,
+      "ssim_ldmvfi": 0.8384743086361377,
+      "lpips_linear": 0.13923358917236328,
+      "lpips_ldmvfi": 0.06222503259778023,
+      "runtime_ms": 3327.337646484375
+    },
+    {
+      "sequence": "25/45",
+      "psnr_linear": 28.59539460496965,
+      "psnr_ldmvfi": 30.462102495063647,
+      "ssim_linear": 0.824401513793385,
+      "ssim_ldmvfi": 0.8313401945112983,
+      "lpips_linear": 0.14957529306411743,
+      "lpips_ldmvfi": 0.06933389604091644,
+      "runtime_ms": 3297.599365234375
+    },
+    {
+      "sequence": "25/46",
+      "psnr_linear": 29.3611541786714,
+      "psnr_ldmvfi": 31.37716413297822,
+      "ssim_linear": 0.8328225953438989,
+      "ssim_ldmvfi": 0.8371669031957233,
+      "lpips_linear": 0.14176538586616516,
+      "lpips_ldmvfi": 0.05899733304977417,
+      "runtime_ms": 3278.061767578125
+    },
+    {
+      "sequence": "25/47",
+      "psnr_linear": 30.41755239527337,
+      "psnr_ldmvfi": 32.80826895855001,
+      "ssim_linear": 0.8459451298113612,
+      "ssim_ldmvfi": 0.8489989702640974,
+      "lpips_linear": 0.12861797213554382,
+      "lpips_ldmvfi": 0.047207847237586975,
+      "runtime_ms": 3290.260009765625
+    },
+    {
+      "sequence": "25/48",
+      "psnr_linear": 31.245115359388237,
+      "psnr_ldmvfi": 33.19920038545034,
+      "ssim_linear": 0.8532604078622349,
+      "ssim_ldmvfi": 0.8523252547623992,
+      "lpips_linear": 0.11530335992574692,
+      "lpips_ldmvfi": 0.04631113260984421,
+      "runtime_ms": 3268.651611328125
+    },
+    {
+      "sequence": "25/49",
+      "psnr_linear": 31.41169256917336,
+      "psnr_ldmvfi": 33.1364468212781,
+      "ssim_linear": 0.8531236025519181,
+      "ssim_ldmvfi": 0.8515161856189938,
+      "lpips_linear": 0.10637527704238892,
+      "lpips_ldmvfi": 0.046643488109111786,
+      "runtime_ms": 3296.212158203125
+    },
+    {
+      "sequence": "25/5",
+      "psnr_linear": 31.39185882696504,
+      "psnr_ldmvfi": 32.33205393670421,
+      "ssim_linear": 0.8612600828748264,
+      "ssim_ldmvfi": 0.8613858825387389,
+      "lpips_linear": 0.11013947427272797,
+      "lpips_ldmvfi": 0.05484425649046898,
+      "runtime_ms": 3301.58984375
+    },
+    {
+      "sequence": "25/50",
+      "psnr_linear": 31.19829340603807,
+      "psnr_ldmvfi": 32.97544413735519,
+      "ssim_linear": 0.8496378620547128,
+      "ssim_ldmvfi": 0.8487773623307598,
+      "lpips_linear": 0.10220368951559067,
+      "lpips_ldmvfi": 0.04690166562795639,
+      "runtime_ms": 3284.701171875
+    },
+    {
+      "sequence": "25/51",
+      "psnr_linear": 30.637083128161443,
+      "psnr_ldmvfi": 32.748237327829735,
+      "ssim_linear": 0.8386497387339885,
+      "ssim_ldmvfi": 0.8414478210880794,
+      "lpips_linear": 0.1048121377825737,
+      "lpips_ldmvfi": 0.048531461507081985,
+      "runtime_ms": 3267.307373046875
+    },
+    {
+      "sequence": "25/6",
+      "psnr_linear": 31.69484629138561,
+      "psnr_ldmvfi": 32.92401845846966,
+      "ssim_linear": 0.8617606755186885,
+      "ssim_ldmvfi": 0.8616115596982136,
+      "lpips_linear": 0.1075485497713089,
+      "lpips_ldmvfi": 0.0485658161342144,
+      "runtime_ms": 3281.070556640625
+    },
+    {
+      "sequence": "25/7",
+      "psnr_linear": 31.005534009563775,
+      "psnr_ldmvfi": 32.767538028832,
+      "ssim_linear": 0.8551142217057494,
+      "ssim_ldmvfi": 0.8561318900525882,
+      "lpips_linear": 0.11414851993322372,
+      "lpips_ldmvfi": 0.05021405592560768,
+      "runtime_ms": 3286.904541015625
+    },
+    {
+      "sequence": "25/8",
+      "psnr_linear": 30.524417373830243,
+      "psnr_ldmvfi": 32.43393773147958,
+      "ssim_linear": 0.8516231118532559,
+      "ssim_ldmvfi": 0.8537569883502251,
+      "lpips_linear": 0.1182030588388443,
+      "lpips_ldmvfi": 0.05366375669836998,
+      "runtime_ms": 3297.372314453125
+    },
+    {
+      "sequence": "25/9",
+      "psnr_linear": 29.952296582579166,
+      "psnr_ldmvfi": 31.89965994301387,
+      "ssim_linear": 0.8464635700225506,
+      "ssim_ldmvfi": 0.8490358219184998,
+      "lpips_linear": 0.12338275462388992,
+      "lpips_ldmvfi": 0.05688410624861717,
+      "runtime_ms": 3286.94189453125
+    },
+    {
+      "sequence": "26/1",
+      "psnr_linear": 28.705482732241148,
+      "psnr_ldmvfi": 30.10157610149486,
+      "ssim_linear": 0.8264993927784682,
+      "ssim_ldmvfi": 0.8239878454217368,
+      "lpips_linear": 0.058836929500103,
+      "lpips_ldmvfi": 0.0391249880194664,
+      "runtime_ms": 3282.76123046875
+    },
+    {
+      "sequence": "26/10",
+      "psnr_linear": 31.328676336884985,
+      "psnr_ldmvfi": 31.499842255844214,
+      "ssim_linear": 0.8529510612160744,
+      "ssim_ldmvfi": 0.8461160370273714,
+      "lpips_linear": 0.04363805800676346,
+      "lpips_ldmvfi": 0.030522406101226807,
+      "runtime_ms": 3271.94482421875
+    },
+    {
+      "sequence": "26/11",
+      "psnr_linear": 31.287471535419865,
+      "psnr_ldmvfi": 31.443250572283343,
+      "ssim_linear": 0.8514992843717776,
+      "ssim_ldmvfi": 0.8435579600545156,
+      "lpips_linear": 0.043869953602552414,
+      "lpips_ldmvfi": 0.03038463369011879,
+      "runtime_ms": 3289.5615234375
+    },
+    {
+      "sequence": "26/12",
+      "psnr_linear": 31.227181014758962,
+      "psnr_ldmvfi": 31.391520442804616,
+      "ssim_linear": 0.8511483320246471,
+      "ssim_ldmvfi": 0.842444560295494,
+      "lpips_linear": 0.04430888593196869,
+      "lpips_ldmvfi": 0.030887765809893608,
+      "runtime_ms": 3287.713623046875
+    },
+    {
+      "sequence": "26/13",
+      "psnr_linear": 31.15588992279409,
+      "psnr_ldmvfi": 31.32536879127382,
+      "ssim_linear": 0.8504722202815085,
+      "ssim_ldmvfi": 0.8413013669431381,
+      "lpips_linear": 0.045233312994241714,
+      "lpips_ldmvfi": 0.03197084739804268,
+      "runtime_ms": 3269.302734375
+    },
+    {
+      "sequence": "26/14",
+      "psnr_linear": 31.14830823947915,
+      "psnr_ldmvfi": 31.33731327656921,
+      "ssim_linear": 0.8506369496653844,
+      "ssim_ldmvfi": 0.8411186923365287,
+      "lpips_linear": 0.04572850465774536,
+      "lpips_ldmvfi": 0.03195398673415184,
+      "runtime_ms": 3273.73095703125
+    },
+    {
+      "sequence": "26/15",
+      "psnr_linear": 31.161420431076333,
+      "psnr_ldmvfi": 31.403052287044886,
+      "ssim_linear": 0.8510776240074339,
+      "ssim_ldmvfi": 0.8416526797754474,
+      "lpips_linear": 0.045581936836242676,
+      "lpips_ldmvfi": 0.030696481466293335,
+      "runtime_ms": 3283.58447265625
+    },
+    {
+      "sequence": "26/16",
+      "psnr_linear": 31.22457838800419,
+      "psnr_ldmvfi": 31.473898266447087,
+      "ssim_linear": 0.8509577941218825,
+      "ssim_ldmvfi": 0.8418630589436643,
+      "lpips_linear": 0.04534504562616348,
+      "lpips_ldmvfi": 0.029810938984155655,
+      "runtime_ms": 3293.057373046875
+    },
+    {
+      "sequence": "26/17",
+      "psnr_linear": 31.15365995131114,
+      "psnr_ldmvfi": 31.38177829071052,
+      "ssim_linear": 0.850973623057782,
+      "ssim_ldmvfi": 0.8426694702542417,
+      "lpips_linear": 0.0453590527176857,
+      "lpips_ldmvfi": 0.03139866143465042,
+      "runtime_ms": 3298.644287109375
+    },
+    {
+      "sequence": "26/18",
+      "psnr_linear": 30.71109944990418,
+      "psnr_ldmvfi": 30.91344816146418,
+      "ssim_linear": 0.8448513986792658,
+      "ssim_ldmvfi": 0.8373859754471115,
+      "lpips_linear": 0.04904194176197052,
+      "lpips_ldmvfi": 0.03635449707508087,
+      "runtime_ms": 3283.18701171875
+    },
+    {
+      "sequence": "26/19",
+      "psnr_linear": 30.591027011964233,
+      "psnr_ldmvfi": 30.75559608817889,
+      "ssim_linear": 0.8425270885005526,
+      "ssim_ldmvfi": 0.8353032138154961,
+      "lpips_linear": 0.05081097036600113,
+      "lpips_ldmvfi": 0.038290899246931076,
+      "runtime_ms": 3307.78369140625
+    },
+    {
+      "sequence": "26/2",
+      "psnr_linear": 29.790146517874874,
+      "psnr_ldmvfi": 30.318384564950684,
+      "ssim_linear": 0.8366991897469914,
+      "ssim_ldmvfi": 0.8283300314673495,
+      "lpips_linear": 0.051395609974861145,
+      "lpips_ldmvfi": 0.03654605150222778,
+      "runtime_ms": 3294.778564453125
+    },
+    {
+      "sequence": "26/20",
+      "psnr_linear": 30.484620600420204,
+      "psnr_ldmvfi": 30.649213271139956,
+      "ssim_linear": 0.8404717118647248,
+      "ssim_ldmvfi": 0.8337572940749745,
+      "lpips_linear": 0.052433207631111145,
+      "lpips_ldmvfi": 0.04004066437482834,
+      "runtime_ms": 3274.291748046875
+    },
+    {
+      "sequence": "26/21",
+      "psnr_linear": 30.454965402876226,
+      "psnr_ldmvfi": 30.710813758852854,
+      "ssim_linear": 0.8394830094216935,
+      "ssim_ldmvfi": 0.833763351904783,
+      "lpips_linear": 0.052514735609292984,
+      "lpips_ldmvfi": 0.039500586688518524,
+      "runtime_ms": 3317.791259765625
+    },
+    {
+      "sequence": "26/22",
+      "psnr_linear": 30.946386785336966,
+      "psnr_ldmvfi": 31.283523054568573,
+      "ssim_linear": 0.8433443325364047,
+      "ssim_ldmvfi": 0.8381725460030451,
+      "lpips_linear": 0.046731650829315186,
+      "lpips_ldmvfi": 0.03247836232185364,
+      "runtime_ms": 3298.291259765625
+    },
+    {
+      "sequence": "26/23",
+      "psnr_linear": 31.207415094147983,
+      "psnr_ldmvfi": 31.377798805151947,
+      "ssim_linear": 0.8425189411984393,
+      "ssim_ldmvfi": 0.8348733684479224,
+      "lpips_linear": 0.04413949325680733,
+      "lpips_ldmvfi": 0.03004738688468933,
+      "runtime_ms": 3299.5439453125
+    },
+    {
+      "sequence": "26/24",
+      "psnr_linear": 31.219447981684397,
+      "psnr_ldmvfi": 31.2860728686811,
+      "ssim_linear": 0.8420665209304005,
+      "ssim_ldmvfi": 0.8329606004808313,
+      "lpips_linear": 0.043876271694898605,
+      "lpips_ldmvfi": 0.03098064474761486,
+      "runtime_ms": 3309.511474609375
+    },
+    {
+      "sequence": "26/25",
+      "psnr_linear": 30.979469236411393,
+      "psnr_ldmvfi": 30.909269656628766,
+      "ssim_linear": 0.8384537116968768,
+      "ssim_ldmvfi": 0.8272214846314263,
+      "lpips_linear": 0.04753101244568825,
+      "lpips_ldmvfi": 0.034977927803993225,
+      "runtime_ms": 3343.033935546875
+    },
+    {
+      "sequence": "26/26",
+      "psnr_linear": 30.419798869370673,
+      "psnr_ldmvfi": 30.36660968564146,
+      "ssim_linear": 0.8309221261766617,
+      "ssim_ldmvfi": 0.8197701624672722,
+      "lpips_linear": 0.054983850568532944,
+      "lpips_ldmvfi": 0.04104838892817497,
+      "runtime_ms": 3307.81689453125
+    },
+    {
+      "sequence": "26/27",
+      "psnr_linear": 30.030900145490335,
+      "psnr_ldmvfi": 30.050685263993948,
+      "ssim_linear": 0.8258421468504347,
+      "ssim_ldmvfi": 0.8144781384326341,
+      "lpips_linear": 0.059125352650880814,
+      "lpips_ldmvfi": 0.04380837827920914,
+      "runtime_ms": 3282.025634765625
+    },
+    {
+      "sequence": "26/28",
+      "psnr_linear": 29.90952692935938,
+      "psnr_ldmvfi": 29.91178073861118,
+      "ssim_linear": 0.8235661331658676,
+      "ssim_ldmvfi": 0.8113256830005001,
+      "lpips_linear": 0.060882728546857834,
+      "lpips_ldmvfi": 0.04537666589021683,
+      "runtime_ms": 3286.66943359375
+    },
+    {
+      "sequence": "26/29",
+      "psnr_linear": 30.237876068730035,
+      "psnr_ldmvfi": 30.223217456371792,
+      "ssim_linear": 0.8265084275374653,
+      "ssim_ldmvfi": 0.8135756588960686,
+      "lpips_linear": 0.05654313042759895,
+      "lpips_ldmvfi": 0.0418018214404583,
+      "runtime_ms": 3341.8046875
+    },
+    {
+      "sequence": "26/3",
+      "psnr_linear": 30.46142582842272,
+      "psnr_ldmvfi": 30.807268239498743,
+      "ssim_linear": 0.8443704012640062,
+      "ssim_ldmvfi": 0.8360192584212826,
+      "lpips_linear": 0.04892395809292793,
+      "lpips_ldmvfi": 0.03404780477285385,
+      "runtime_ms": 3283.508056640625
+    },
+    {
+      "sequence": "26/30",
+      "psnr_linear": 30.84506185033647,
+      "psnr_ldmvfi": 30.8682692854285,
+      "ssim_linear": 0.8331470244345862,
+      "ssim_ldmvfi": 0.8206385772354006,
+      "lpips_linear": 0.04896591231226921,
+      "lpips_ldmvfi": 0.034333422780036926,
+      "runtime_ms": 3273.032470703125
+    },
+    {
+      "sequence": "26/31",
+      "psnr_linear": 31.15894640130749,
+      "psnr_ldmvfi": 31.259568106370477,
+      "ssim_linear": 0.836992600184975,
+      "ssim_ldmvfi": 0.8257689224682921,
+      "lpips_linear": 0.045611217617988586,
+      "lpips_ldmvfi": 0.03089461848139763,
+      "runtime_ms": 3260.958740234375
+    },
+    {
+      "sequence": "26/32",
+      "psnr_linear": 31.224483475497923,
+      "psnr_ldmvfi": 31.413549270286367,
+      "ssim_linear": 0.8382255279194349,
+      "ssim_ldmvfi": 0.8289141333883597,
+      "lpips_linear": 0.04574938863515854,
+      "lpips_ldmvfi": 0.030397752299904823,
+      "runtime_ms": 3267.812255859375
+    },
+    {
+      "sequence": "26/33",
+      "psnr_linear": 31.225067507399963,
+      "psnr_ldmvfi": 31.42918490879738,
+      "ssim_linear": 0.8376293924294265,
+      "ssim_ldmvfi": 0.8286175223005293,
+      "lpips_linear": 0.04612211883068085,
+      "lpips_ldmvfi": 0.030640127137303352,
+      "runtime_ms": 3270.0869140625
+    },
+    {
+      "sequence": "26/34",
+      "psnr_linear": 31.19001274173426,
+      "psnr_ldmvfi": 31.2992657127567,
+      "ssim_linear": 0.835792372348906,
+      "ssim_ldmvfi": 0.825724374231226,
+      "lpips_linear": 0.046762462705373764,
+      "lpips_ldmvfi": 0.03160905838012695,
+      "runtime_ms": 3292.3974609375
+    },
+    {
+      "sequence": "26/35",
+      "psnr_linear": 31.221884489697004,
+      "psnr_ldmvfi": 31.38760566897449,
+      "ssim_linear": 0.837908230896128,
+      "ssim_ldmvfi": 0.828076578107061,
+      "lpips_linear": 0.045863594859838486,
+      "lpips_ldmvfi": 0.03036002814769745,
+      "runtime_ms": 3298.55224609375
+    },
+    {
+      "sequence": "26/36",
+      "psnr_linear": 31.210733980876476,
+      "psnr_ldmvfi": 31.40394137977119,
+      "ssim_linear": 0.8405845728328858,
+      "ssim_ldmvfi": 0.8304574935184809,
+      "lpips_linear": 0.04494204744696617,
+      "lpips_ldmvfi": 0.030175941064953804,
+      "runtime_ms": 3297.156005859375
+    },
+    {
+      "sequence": "26/37",
+      "psnr_linear": 31.04838570610625,
+      "psnr_ldmvfi": 31.239729139597063,
+      "ssim_linear": 0.8403396601208123,
+      "ssim_ldmvfi": 0.8302380857496682,
+      "lpips_linear": 0.047293949872255325,
+      "lpips_ldmvfi": 0.03291897848248482,
+      "runtime_ms": 3292.974365234375
+    },
+    {
+      "sequence": "26/38",
+      "psnr_linear": 30.718183813628176,
+      "psnr_ldmvfi": 30.983298875285662,
+      "ssim_linear": 0.8365740744494888,
+      "ssim_ldmvfi": 0.8268732981710434,
+      "lpips_linear": 0.05141168832778931,
+      "lpips_ldmvfi": 0.03686460480093956,
+      "runtime_ms": 3283.23828125
+    },
+    {
+      "sequence": "26/39",
+      "psnr_linear": 30.39960555336714,
+      "psnr_ldmvfi": 30.758307204324215,
+      "ssim_linear": 0.831917947638309,
+      "ssim_ldmvfi": 0.8237482213337733,
+      "lpips_linear": 0.05524265766143799,
+      "lpips_ldmvfi": 0.040258634835481644,
+      "runtime_ms": 3316.44482421875
+    },
+    {
+      "sequence": "26/4",
+      "psnr_linear": 30.783877023036542,
+      "psnr_ldmvfi": 31.103124550610346,
+      "ssim_linear": 0.8470100457385442,
+      "ssim_ldmvfi": 0.8397373787873547,
+      "lpips_linear": 0.04833289235830307,
+      "lpips_ldmvfi": 0.03362637385725975,
+      "runtime_ms": 3345.666015625
+    },
+    {
+      "sequence": "26/40",
+      "psnr_linear": 30.54179107282249,
+      "psnr_ldmvfi": 30.905440692158113,
+      "ssim_linear": 0.8328197141648014,
+      "ssim_ldmvfi": 0.824377522501516,
+      "lpips_linear": 0.05409165471792221,
+      "lpips_ldmvfi": 0.038599736988544464,
+      "runtime_ms": 3285.132080078125
+    },
+    {
+      "sequence": "26/41",
+      "psnr_linear": 30.897094613696908,
+      "psnr_ldmvfi": 31.19445130479079,
+      "ssim_linear": 0.8360449251343121,
+      "ssim_ldmvfi": 0.8272837890530834,
+      "lpips_linear": 0.050777874886989594,
+      "lpips_ldmvfi": 0.03418712317943573,
+      "runtime_ms": 3301.398681640625
+    },
+    {
+      "sequence": "26/42",
+      "psnr_linear": 31.076165348089887,
+      "psnr_ldmvfi": 31.33290781487936,
+      "ssim_linear": 0.8365430969081725,
+      "ssim_ldmvfi": 0.8270496978123031,
+      "lpips_linear": 0.05003473907709122,
+      "lpips_ldmvfi": 0.032212018966674805,
+      "runtime_ms": 3326.64404296875
+    },
+    {
+      "sequence": "26/43",
+      "psnr_linear": 31.044782793271683,
+      "psnr_ldmvfi": 31.25861037726924,
+      "ssim_linear": 0.8337813321157155,
+      "ssim_ldmvfi": 0.824503678282019,
+      "lpips_linear": 0.05171200633049011,
+      "lpips_ldmvfi": 0.03272118419408798,
+      "runtime_ms": 3312.268798828125
+    },
+    {
+      "sequence": "26/44",
+      "psnr_linear": 30.809940894481997,
+      "psnr_ldmvfi": 31.020692066183145,
+      "ssim_linear": 0.8300582463046036,
+      "ssim_ldmvfi": 0.8201014563968027,
+      "lpips_linear": 0.05560428649187088,
+      "lpips_ldmvfi": 0.0352650061249733,
+      "runtime_ms": 3316.357666015625
+    },
+    {
+      "sequence": "26/45",
+      "psnr_linear": 30.418328864372008,
+      "psnr_ldmvfi": 30.65937134353685,
+      "ssim_linear": 0.8241690186959693,
+      "ssim_ldmvfi": 0.8147858532249579,
+      "lpips_linear": 0.06061029061675072,
+      "lpips_ldmvfi": 0.03886115550994873,
+      "runtime_ms": 3305.000244140625
+    },
+    {
+      "sequence": "26/46",
+      "psnr_linear": 30.334262411202747,
+      "psnr_ldmvfi": 30.592792914801432,
+      "ssim_linear": 0.8230831122667777,
+      "ssim_ldmvfi": 0.8138136592978394,
+      "lpips_linear": 0.06076868623495102,
+      "lpips_ldmvfi": 0.039750467985868454,
+      "runtime_ms": 3301.345458984375
+    },
+    {
+      "sequence": "26/47",
+      "psnr_linear": 30.397333761468207,
+      "psnr_ldmvfi": 30.70590772790366,
+      "ssim_linear": 0.823899395556991,
+      "ssim_ldmvfi": 0.8150449394881157,
+      "lpips_linear": 0.05943216383457184,
+      "lpips_ldmvfi": 0.03891557827591896,
+      "runtime_ms": 3303.870361328125
+    },
+    {
+      "sequence": "26/48",
+      "psnr_linear": 30.328777746936552,
+      "psnr_ldmvfi": 30.651694464892735,
+      "ssim_linear": 0.8216482220864524,
+      "ssim_ldmvfi": 0.8125072107558567,
+      "lpips_linear": 0.05994820222258568,
+      "lpips_ldmvfi": 0.039290670305490494,
+      "runtime_ms": 3299.37353515625
+    },
+    {
+      "sequence": "26/49",
+      "psnr_linear": 30.634864742722353,
+      "psnr_ldmvfi": 31.021458193102895,
+      "ssim_linear": 0.8288574262104204,
+      "ssim_ldmvfi": 0.819638608761117,
+      "lpips_linear": 0.052880141884088516,
+      "lpips_ldmvfi": 0.034021202474832535,
+      "runtime_ms": 3315.05615234375
+    },
+    {
+      "sequence": "26/5",
+      "psnr_linear": 30.764647124616186,
+      "psnr_ldmvfi": 31.047546066982182,
+      "ssim_linear": 0.8470711760084085,
+      "ssim_ldmvfi": 0.840000720264825,
+      "lpips_linear": 0.04824231192469597,
+      "lpips_ldmvfi": 0.03432781621813774,
+      "runtime_ms": 3303.447998046875
+    },
+    {
+      "sequence": "26/50",
+      "psnr_linear": 29.547138876347677,
+      "psnr_ldmvfi": 30.174966363776676,
+      "ssim_linear": 0.8194447192207721,
+      "ssim_ldmvfi": 0.8122919556433869,
+      "lpips_linear": 0.06065565347671509,
+      "lpips_ldmvfi": 0.04264937341213226,
+      "runtime_ms": 3281.904541015625
+    },
+    {
+      "sequence": "26/51",
+      "psnr_linear": 27.690205795179335,
+      "psnr_ldmvfi": 29.041671422956284,
+      "ssim_linear": 0.7909007141206863,
+      "ssim_ldmvfi": 0.7962510071644733,
+      "lpips_linear": 0.07983382791280746,
+      "lpips_ldmvfi": 0.05503710359334946,
+      "runtime_ms": 3274.860595703125
+    },
+    {
+      "sequence": "26/6",
+      "psnr_linear": 30.89134612981421,
+      "psnr_ldmvfi": 31.151693846456748,
+      "ssim_linear": 0.8486257752324304,
+      "ssim_ldmvfi": 0.8421824159236285,
+      "lpips_linear": 0.046365462243556976,
+      "lpips_ldmvfi": 0.033671796321868896,
+      "runtime_ms": 3265.026123046875
+    },
+    {
+      "sequence": "26/7",
+      "psnr_linear": 30.97159254784045,
+      "psnr_ldmvfi": 31.198372639628044,
+      "ssim_linear": 0.8494959347146297,
+      "ssim_ldmvfi": 0.8438678309911832,
+      "lpips_linear": 0.04514579847455025,
+      "lpips_ldmvfi": 0.03333938121795654,
+      "runtime_ms": 3312.99951171875
+    },
+    {
+      "sequence": "26/8",
+      "psnr_linear": 31.181140172289442,
+      "psnr_ldmvfi": 31.396914560447815,
+      "ssim_linear": 0.8522545753224636,
+      "ssim_ldmvfi": 0.8465597320154664,
+      "lpips_linear": 0.04342358559370041,
+      "lpips_ldmvfi": 0.031278662383556366,
+      "runtime_ms": 3274.1240234375
+    },
+    {
+      "sequence": "26/9",
+      "psnr_linear": 31.303371277722057,
+      "psnr_ldmvfi": 31.531822435146395,
+      "ssim_linear": 0.8536208562072863,
+      "ssim_ldmvfi": 0.8474349690490189,
+      "lpips_linear": 0.043520037084817886,
+      "lpips_ldmvfi": 0.030473237857222557,
+      "runtime_ms": 3263.049072265625
+    },
+    {
+      "sequence": "35/1",
+      "psnr_linear": 26.134589285038984,
+      "psnr_ldmvfi": 23.34017600664427,
+      "ssim_linear": 0.6421193986763879,
+      "ssim_ldmvfi": 0.6288897642773557,
+      "lpips_linear": 0.17842279374599457,
+      "lpips_ldmvfi": 0.2194940596818924,
+      "runtime_ms": 3272.775146484375
+    },
+    {
+      "sequence": "35/10",
+      "psnr_linear": 29.124378277278357,
+      "psnr_ldmvfi": 29.094786717031866,
+      "ssim_linear": 0.6804990533358505,
+      "ssim_ldmvfi": 0.671581362478658,
+      "lpips_linear": 0.16720469295978546,
+      "lpips_ldmvfi": 0.10851287841796875,
+      "runtime_ms": 3284.2958984375
+    },
+    {
+      "sequence": "35/11",
+      "psnr_linear": 26.197532672927146,
+      "psnr_ldmvfi": 24.380134018722973,
+      "ssim_linear": 0.6562130963839011,
+      "ssim_ldmvfi": 0.6275324847714886,
+      "lpips_linear": 0.20929156243801117,
+      "lpips_ldmvfi": 0.2217879593372345,
+      "runtime_ms": 3297.797607421875
+    },
+    {
+      "sequence": "35/12",
+      "psnr_linear": 28.441342104022212,
+      "psnr_ldmvfi": 25.37745734022205,
+      "ssim_linear": 0.6682800629600038,
+      "ssim_ldmvfi": 0.6214330592893365,
+      "lpips_linear": 0.1783834844827652,
+      "lpips_ldmvfi": 0.22014176845550537,
+      "runtime_ms": 3279.966552734375
+    },
+    {
+      "sequence": "35/13",
+      "psnr_linear": 29.27899629421029,
+      "psnr_ldmvfi": 28.188329530622482,
+      "ssim_linear": 0.6859115195479227,
+      "ssim_ldmvfi": 0.6671819121386539,
+      "lpips_linear": 0.15681487321853638,
+      "lpips_ldmvfi": 0.13946187496185303,
+      "runtime_ms": 3276.056884765625
+    },
+    {
+      "sequence": "35/14",
+      "psnr_linear": 28.481006967067014,
+      "psnr_ldmvfi": 30.11023182520176,
+      "ssim_linear": 0.6829285495346161,
+      "ssim_ldmvfi": 0.6860209394499011,
+      "lpips_linear": 0.17487329244613647,
+      "lpips_ldmvfi": 0.10145123302936554,
+      "runtime_ms": 3301.674072265625
+    },
+    {
+      "sequence": "35/15",
+      "psnr_linear": 28.03248700811,
+      "psnr_ldmvfi": 30.482898130110648,
+      "ssim_linear": 0.6791094190018009,
+      "ssim_ldmvfi": 0.689811283894441,
+      "lpips_linear": 0.17987221479415894,
+      "lpips_ldmvfi": 0.0960930660367012,
+      "runtime_ms": 3299.92919921875
+    },
+    {
+      "sequence": "35/16",
+      "psnr_linear": 28.334254701643644,
+      "psnr_ldmvfi": 29.89876273044092,
+      "ssim_linear": 0.6797950477582955,
+      "ssim_ldmvfi": 0.68135963808099,
+      "lpips_linear": 0.1750628650188446,
+      "lpips_ldmvfi": 0.1009126529097557,
+      "runtime_ms": 3302.203369140625
+    },
+    {
+      "sequence": "35/17",
+      "psnr_linear": 29.004730902527577,
+      "psnr_ldmvfi": 29.0078240684513,
+      "ssim_linear": 0.6804341303742465,
+      "ssim_ldmvfi": 0.6704298232587256,
+      "lpips_linear": 0.1647430658340454,
+      "lpips_ldmvfi": 0.11840131133794785,
+      "runtime_ms": 3273.666015625
+    },
+    {
+      "sequence": "35/18",
+      "psnr_linear": 29.367769794311545,
+      "psnr_ldmvfi": 28.071033127277992,
+      "ssim_linear": 0.6755287909110281,
+      "ssim_ldmvfi": 0.6611560947867842,
+      "lpips_linear": 0.1625196933746338,
+      "lpips_ldmvfi": 0.13805781304836273,
+      "runtime_ms": 3284.832763671875
+    },
+    {
+      "sequence": "35/19",
+      "psnr_linear": 28.115343975897726,
+      "psnr_ldmvfi": 27.710794295399793,
+      "ssim_linear": 0.6631698107290068,
+      "ssim_ldmvfi": 0.656355349336167,
+      "lpips_linear": 0.19139644503593445,
+      "lpips_ldmvfi": 0.14132046699523926,
+      "runtime_ms": 3267.76220703125
+    },
+    {
+      "sequence": "35/2",
+      "psnr_linear": 28.60076288317728,
+      "psnr_ldmvfi": 29.061650472402842,
+      "ssim_linear": 0.6714526282998233,
+      "ssim_ldmvfi": 0.6657380377568892,
+      "lpips_linear": 0.15395879745483398,
+      "lpips_ldmvfi": 0.09945746511220932,
+      "runtime_ms": 3285.454345703125
+    },
+    {
+      "sequence": "35/20",
+      "psnr_linear": 28.07109652917275,
+      "psnr_ldmvfi": 28.305835988117927,
+      "ssim_linear": 0.6591896401664822,
+      "ssim_ldmvfi": 0.6550643945968757,
+      "lpips_linear": 0.19119635224342346,
+      "lpips_ldmvfi": 0.12345822155475616,
+      "runtime_ms": 3296.603515625
+    },
+    {
+      "sequence": "35/21",
+      "psnr_linear": 29.297672543118143,
+      "psnr_ldmvfi": 29.639531310330838,
+      "ssim_linear": 0.6697137569934332,
+      "ssim_ldmvfi": 0.664200929216428,
+      "lpips_linear": 0.16380754113197327,
+      "lpips_ldmvfi": 0.100142702460289,
+      "runtime_ms": 3278.913330078125
+    },
+    {
+      "sequence": "35/22",
+      "psnr_linear": 29.394030781267606,
+      "psnr_ldmvfi": 28.53794646434919,
+      "ssim_linear": 0.6734276566574988,
+      "ssim_ldmvfi": 0.6597172946617118,
+      "lpips_linear": 0.16321466863155365,
+      "lpips_ldmvfi": 0.11936423182487488,
+      "runtime_ms": 3286.220458984375
+    },
+    {
+      "sequence": "35/23",
+      "psnr_linear": 28.899619613458533,
+      "psnr_ldmvfi": 27.6782816335119,
+      "ssim_linear": 0.6669002873489402,
+      "ssim_ldmvfi": 0.6471094333301183,
+      "lpips_linear": 0.17046798765659332,
+      "lpips_ldmvfi": 0.12785017490386963,
+      "runtime_ms": 3293.171142578125
+    },
+    {
+      "sequence": "35/24",
+      "psnr_linear": 29.0706091415764,
+      "psnr_ldmvfi": 27.931339133743194,
+      "ssim_linear": 0.6674754932666446,
+      "ssim_ldmvfi": 0.6499782030082738,
+      "lpips_linear": 0.16642148792743683,
+      "lpips_ldmvfi": 0.12723171710968018,
+      "runtime_ms": 3273.18017578125
+    },
+    {
+      "sequence": "35/25",
+      "psnr_linear": 29.153261205874976,
+      "psnr_ldmvfi": 27.41687468286525,
+      "ssim_linear": 0.6647472654743481,
+      "ssim_ldmvfi": 0.6444023120571779,
+      "lpips_linear": 0.163773775100708,
+      "lpips_ldmvfi": 0.14085495471954346,
+      "runtime_ms": 3285.836181640625
+    },
+    {
+      "sequence": "35/26",
+      "psnr_linear": 28.988788920296788,
+      "psnr_ldmvfi": 26.369405079397556,
+      "ssim_linear": 0.6624090198362936,
+      "ssim_ldmvfi": 0.6338137002301031,
+      "lpips_linear": 0.16637848317623138,
+      "lpips_ldmvfi": 0.17097143828868866,
+      "runtime_ms": 3287.99169921875
+    },
+    {
+      "sequence": "35/27",
+      "psnr_linear": 29.83269221946591,
+      "psnr_ldmvfi": 28.776661801494868,
+      "ssim_linear": 0.6794143794610271,
+      "ssim_ldmvfi": 0.6648080248786018,
+      "lpips_linear": 0.15180253982543945,
+      "lpips_ldmvfi": 0.11947038024663925,
+      "runtime_ms": 3280.052001953125
+    },
+    {
+      "sequence": "35/28",
+      "psnr_linear": 29.523616853839766,
+      "psnr_ldmvfi": 30.198878336501522,
+      "ssim_linear": 0.68668693106141,
+      "ssim_ldmvfi": 0.6841315130283642,
+      "lpips_linear": 0.14444522559642792,
+      "lpips_ldmvfi": 0.09766992926597595,
+      "runtime_ms": 3315.060791015625
+    },
+    {
+      "sequence": "35/29",
+      "psnr_linear": 29.422409480086223,
+      "psnr_ldmvfi": 29.92374874844205,
+      "ssim_linear": 0.6843067022344248,
+      "ssim_ldmvfi": 0.6810937803752702,
+      "lpips_linear": 0.14450332522392273,
+      "lpips_ldmvfi": 0.10295522958040237,
+      "runtime_ms": 3269.80029296875
+    },
+    {
+      "sequence": "35/3",
+      "psnr_linear": 28.93643172147538,
+      "psnr_ldmvfi": 29.997556233792253,
+      "ssim_linear": 0.6853477614416802,
+      "ssim_ldmvfi": 0.6882739245883581,
+      "lpips_linear": 0.15157073736190796,
+      "lpips_ldmvfi": 0.0919816717505455,
+      "runtime_ms": 3290.969970703125
+    },
+    {
+      "sequence": "35/30",
+      "psnr_linear": 29.909801916297422,
+      "psnr_ldmvfi": 29.77564346515627,
+      "ssim_linear": 0.6880251029721375,
+      "ssim_ldmvfi": 0.6786565851368831,
+      "lpips_linear": 0.14487308263778687,
+      "lpips_ldmvfi": 0.10424286127090454,
+      "runtime_ms": 3291.57177734375
+    },
+    {
+      "sequence": "35/31",
+      "psnr_linear": 29.708393317379237,
+      "psnr_ldmvfi": 30.055278577834144,
+      "ssim_linear": 0.683745382600731,
+      "ssim_ldmvfi": 0.6728530535392051,
+      "lpips_linear": 0.15190590918064117,
+      "lpips_ldmvfi": 0.09232279658317566,
+      "runtime_ms": 3286.574462890625
+    },
+    {
+      "sequence": "35/32",
+      "psnr_linear": 29.701910575628375,
+      "psnr_ldmvfi": 29.489862536262507,
+      "ssim_linear": 0.6883494482366411,
+      "ssim_ldmvfi": 0.6736949155887161,
+      "lpips_linear": 0.15287911891937256,
+      "lpips_ldmvfi": 0.09872013330459595,
+      "runtime_ms": 3276.84033203125
+    },
+    {
+      "sequence": "35/33",
+      "psnr_linear": 29.278030022126575,
+      "psnr_ldmvfi": 27.639189951839032,
+      "ssim_linear": 0.6820829019023019,
+      "ssim_ldmvfi": 0.6556281208274017,
+      "lpips_linear": 0.15751564502716064,
+      "lpips_ldmvfi": 0.134659543633461,
+      "runtime_ms": 3298.0810546875
+    },
+    {
+      "sequence": "35/34",
+      "psnr_linear": 28.78913800610791,
+      "psnr_ldmvfi": 27.210904999950785,
+      "ssim_linear": 0.6734346448966962,
+      "ssim_ldmvfi": 0.6481189872648591,
+      "lpips_linear": 0.1672459989786148,
+      "lpips_ldmvfi": 0.1452726125717163,
+      "runtime_ms": 3286.580078125
+    },
+    {
+      "sequence": "35/35",
+      "psnr_linear": 30.377416692183118,
+      "psnr_ldmvfi": 29.704755581944916,
+      "ssim_linear": 0.6965012795239405,
+      "ssim_ldmvfi": 0.6805566891214193,
+      "lpips_linear": 0.14000892639160156,
+      "lpips_ldmvfi": 0.10634663701057434,
+      "runtime_ms": 3295.80029296875
+    },
+    {
+      "sequence": "35/36",
+      "psnr_linear": 30.055429793596407,
+      "psnr_ldmvfi": 30.42760813794699,
+      "ssim_linear": 0.7044861907703962,
+      "ssim_ldmvfi": 0.6894988159206704,
+      "lpips_linear": 0.1347493976354599,
+      "lpips_ldmvfi": 0.09122352302074432,
+      "runtime_ms": 3292.50341796875
+    },
+    {
+      "sequence": "35/37",
+      "psnr_linear": 30.007363651992826,
+      "psnr_ldmvfi": 30.365489028651517,
+      "ssim_linear": 0.7082410089623542,
+      "ssim_ldmvfi": 0.6920455751329628,
+      "lpips_linear": 0.1377112865447998,
+      "lpips_ldmvfi": 0.09310479462146759,
+      "runtime_ms": 3331.305908203125
+    },
+    {
+      "sequence": "35/38",
+      "psnr_linear": 30.161939705669386,
+      "psnr_ldmvfi": 30.570516335634224,
+      "ssim_linear": 0.7031575015546508,
+      "ssim_ldmvfi": 0.6874031806650112,
+      "lpips_linear": 0.14145374298095703,
+      "lpips_ldmvfi": 0.08925913274288177,
+      "runtime_ms": 3300.6923828125
+    },
+    {
+      "sequence": "35/39",
+      "psnr_linear": 30.48066176095889,
+      "psnr_ldmvfi": 30.39477798525544,
+      "ssim_linear": 0.7009819426197836,
+      "ssim_ldmvfi": 0.6802690468756318,
+      "lpips_linear": 0.13661004602909088,
+      "lpips_ldmvfi": 0.09205471724271774,
+      "runtime_ms": 3314.734130859375
+    },
+    {
+      "sequence": "35/4",
+      "psnr_linear": 29.040360642415664,
+      "psnr_ldmvfi": 28.317462437946684,
+      "ssim_linear": 0.6803001939369814,
+      "ssim_ldmvfi": 0.6693440372636719,
+      "lpips_linear": 0.152030810713768,
+      "lpips_ldmvfi": 0.1233399361371994,
+      "runtime_ms": 3293.014404296875
+    },
+    {
+      "sequence": "35/40",
+      "psnr_linear": 30.617722538188517,
+      "psnr_ldmvfi": 30.47101837839527,
+      "ssim_linear": 0.6983773413778898,
+      "ssim_ldmvfi": 0.6827415691717308,
+      "lpips_linear": 0.1400049328804016,
+      "lpips_ldmvfi": 0.090692900121212,
+      "runtime_ms": 3307.351806640625
+    },
+    {
+      "sequence": "35/41",
+      "psnr_linear": 29.67735400463953,
+      "psnr_ldmvfi": 29.85623843607238,
+      "ssim_linear": 0.6952221039999942,
+      "ssim_ldmvfi": 0.682897041059909,
+      "lpips_linear": 0.1550871729850769,
+      "lpips_ldmvfi": 0.09838416427373886,
+      "runtime_ms": 3306.475341796875
+    },
+    {
+      "sequence": "35/42",
+      "psnr_linear": 29.235062751085973,
+      "psnr_ldmvfi": 29.723371144409704,
+      "ssim_linear": 0.6933429370471912,
+      "ssim_ldmvfi": 0.6830940958754708,
+      "lpips_linear": 0.1622271090745926,
+      "lpips_ldmvfi": 0.1089124009013176,
+      "runtime_ms": 3297.578857421875
+    },
+    {
+      "sequence": "35/43",
+      "psnr_linear": 29.55819430654236,
+      "psnr_ldmvfi": 30.824281527021085,
+      "ssim_linear": 0.6996882139112586,
+      "ssim_ldmvfi": 0.6965987447808702,
+      "lpips_linear": 0.14915063977241516,
+      "lpips_ldmvfi": 0.08773215860128403,
+      "runtime_ms": 3299.13916015625
+    },
+    {
+      "sequence": "35/44",
+      "psnr_linear": 29.947680453588347,
+      "psnr_ldmvfi": 31.090398485635994,
+      "ssim_linear": 0.7021622080560963,
+      "ssim_ldmvfi": 0.6972747733888985,
+      "lpips_linear": 0.1312526911497116,
+      "lpips_ldmvfi": 0.08191647380590439,
+      "runtime_ms": 3290.01806640625
+    },
+    {
+      "sequence": "35/45",
+      "psnr_linear": 30.091621766996653,
+      "psnr_ldmvfi": 31.079961999294188,
+      "ssim_linear": 0.6968515356013746,
+      "ssim_ldmvfi": 0.6916335136565749,
+      "lpips_linear": 0.12142495065927505,
+      "lpips_ldmvfi": 0.07730318605899811,
+      "runtime_ms": 3290.79736328125
+    },
+    {
+      "sequence": "35/46",
+      "psnr_linear": 30.30149880901899,
+      "psnr_ldmvfi": 30.745430005484447,
+      "ssim_linear": 0.6866352593857151,
+      "ssim_ldmvfi": 0.6775023734556059,
+      "lpips_linear": 0.12408298254013062,
+      "lpips_ldmvfi": 0.07742777466773987,
+      "runtime_ms": 3270.58203125
+    },
+    {
+      "sequence": "35/47",
+      "psnr_linear": 29.664712949443647,
+      "psnr_ldmvfi": 30.13063877355803,
+      "ssim_linear": 0.6719968100529923,
+      "ssim_ldmvfi": 0.6623256673970292,
+      "lpips_linear": 0.1399998962879181,
+      "lpips_ldmvfi": 0.08372288942337036,
+      "runtime_ms": 3280.91455078125
+    },
+    {
+      "sequence": "35/48",
+      "psnr_linear": 30.23220180941221,
+      "psnr_ldmvfi": 30.266019417977077,
+      "ssim_linear": 0.6781074422739016,
+      "ssim_ldmvfi": 0.6613115409507886,
+      "lpips_linear": 0.1267518252134323,
+      "lpips_ldmvfi": 0.08096516132354736,
+      "runtime_ms": 3278.427001953125
+    },
+    {
+      "sequence": "35/49",
+      "psnr_linear": 29.786957325817927,
+      "psnr_ldmvfi": 29.714988822618654,
+      "ssim_linear": 0.6697000903152331,
+      "ssim_ldmvfi": 0.6522638124485205,
+      "lpips_linear": 0.12865188717842102,
+      "lpips_ldmvfi": 0.0877133160829544,
+      "runtime_ms": 3285.1298828125
+    },
+    {
+      "sequence": "35/5",
+      "psnr_linear": 29.065950168418013,
+      "psnr_ldmvfi": 28.546053107430115,
+      "ssim_linear": 0.6797749607396576,
+      "ssim_ldmvfi": 0.6707581287665042,
+      "lpips_linear": 0.15438233315944672,
+      "lpips_ldmvfi": 0.11888111382722855,
+      "runtime_ms": 3282.628173828125
+    },
+    {
+      "sequence": "35/50",
+      "psnr_linear": 29.40658874424351,
+      "psnr_ldmvfi": 29.203871245054028,
+      "ssim_linear": 0.6581453165863543,
+      "ssim_ldmvfi": 0.646656247161126,
+      "lpips_linear": 0.12557515501976013,
+      "lpips_ldmvfi": 0.08919745683670044,
+      "runtime_ms": 3271.6328125
+    },
+    {
+      "sequence": "35/51",
+      "psnr_linear": 29.26179870633204,
+      "psnr_ldmvfi": 29.42050414683787,
+      "ssim_linear": 0.6342678512142002,
+      "ssim_ldmvfi": 0.6436209507205954,
+      "lpips_linear": 0.11936932802200317,
+      "lpips_ldmvfi": 0.09022678434848785,
+      "runtime_ms": 3295.701904296875
+    },
+    {
+      "sequence": "35/6",
+      "psnr_linear": 23.50872251096165,
+      "psnr_ldmvfi": 23.26567773572262,
+      "ssim_linear": 0.608814711875187,
+      "ssim_ldmvfi": 0.6062512839065572,
+      "lpips_linear": 0.2729744017124176,
+      "lpips_ldmvfi": 0.23666222393512726,
+      "runtime_ms": 3297.920166015625
+    },
+    {
+      "sequence": "35/7",
+      "psnr_linear": 27.64118344508535,
+      "psnr_ldmvfi": 27.99142423288174,
+      "ssim_linear": 0.63219095677444,
+      "ssim_ldmvfi": 0.6326843355332666,
+      "lpips_linear": 0.17570914328098297,
+      "lpips_ldmvfi": 0.12237652391195297,
+      "runtime_ms": 3296.076416015625
+    },
+    {
+      "sequence": "35/8",
+      "psnr_linear": 28.437428965263933,
+      "psnr_ldmvfi": 27.100197125355795,
+      "ssim_linear": 0.6765559130080172,
+      "ssim_ldmvfi": 0.6598917986439314,
+      "lpips_linear": 0.17733025550842285,
+      "lpips_ldmvfi": 0.15645085275173187,
+      "runtime_ms": 3289.79296875
+    },
+    {
+      "sequence": "35/9",
+      "psnr_linear": 29.167813728148843,
+      "psnr_ldmvfi": 28.864762106420375,
+      "ssim_linear": 0.6828291887277751,
+      "ssim_ldmvfi": 0.673294926753564,
+      "lpips_linear": 0.16391852498054504,
+      "lpips_ldmvfi": 0.11619823426008224,
+      "runtime_ms": 3298.6416015625
+    },
+    {
+      "sequence": "39/1",
+      "psnr_linear": 25.22299668418004,
+      "psnr_ldmvfi": 27.656467168550236,
+      "ssim_linear": 0.7359915618950005,
+      "ssim_ldmvfi": 0.7989126702360173,
+      "lpips_linear": 0.1126801073551178,
+      "lpips_ldmvfi": 0.06154708191752434,
+      "runtime_ms": 3279.7861328125
+    },
+    {
+      "sequence": "39/10",
+      "psnr_linear": 25.457839589116304,
+      "psnr_ldmvfi": 28.58737761348404,
+      "ssim_linear": 0.7523257119618191,
+      "ssim_ldmvfi": 0.8123349815234091,
+      "lpips_linear": 0.11356279999017715,
+      "lpips_ldmvfi": 0.05620993301272392,
+      "runtime_ms": 3292.798583984375
+    },
+    {
+      "sequence": "39/11",
+      "psnr_linear": 25.47675058292329,
+      "psnr_ldmvfi": 28.62718418731028,
+      "ssim_linear": 0.7532998427694951,
+      "ssim_ldmvfi": 0.8129279919035751,
+      "lpips_linear": 0.1129445731639862,
+      "lpips_ldmvfi": 0.05582081526517868,
+      "runtime_ms": 3278.294677734375
+    },
+    {
+      "sequence": "39/12",
+      "psnr_linear": 25.52606380702521,
+      "psnr_ldmvfi": 28.668974796631645,
+      "ssim_linear": 0.7548121630561796,
+      "ssim_ldmvfi": 0.8137758195512724,
+      "lpips_linear": 0.11279333382844925,
+      "lpips_ldmvfi": 0.055366817861795425,
+      "runtime_ms": 3336.038330078125
+    },
+    {
+      "sequence": "39/13",
+      "psnr_linear": 25.591060714341328,
+      "psnr_ldmvfi": 28.717829798603447,
+      "ssim_linear": 0.7565138221732662,
+      "ssim_ldmvfi": 0.8146122449666496,
+      "lpips_linear": 0.11052825301885605,
+      "lpips_ldmvfi": 0.05372581630945206,
+      "runtime_ms": 3295.0703125
+    },
+    {
+      "sequence": "39/14",
+      "psnr_linear": 25.650446123209413,
+      "psnr_ldmvfi": 28.769501608081413,
+      "ssim_linear": 0.7580949796327082,
+      "ssim_ldmvfi": 0.8150678649512045,
+      "lpips_linear": 0.10884888470172882,
+      "lpips_ldmvfi": 0.0520751066505909,
+      "runtime_ms": 3317.02978515625
+    },
+    {
+      "sequence": "39/15",
+      "psnr_linear": 25.707207073997512,
+      "psnr_ldmvfi": 28.809869990689716,
+      "ssim_linear": 0.7597792235078691,
+      "ssim_ldmvfi": 0.8155358867230711,
+      "lpips_linear": 0.10829797387123108,
+      "lpips_ldmvfi": 0.05336541309952736,
+      "runtime_ms": 3308.88720703125
+    },
+    {
+      "sequence": "39/16",
+      "psnr_linear": 25.782694730989284,
+      "psnr_ldmvfi": 28.850329699596085,
+      "ssim_linear": 0.7617211471511496,
+      "ssim_ldmvfi": 0.8159807003660379,
+      "lpips_linear": 0.1078258827328682,
+      "lpips_ldmvfi": 0.054207250475883484,
+      "runtime_ms": 3315.16455078125
+    },
+    {
+      "sequence": "39/17",
+      "psnr_linear": 25.85814745808871,
+      "psnr_ldmvfi": 28.898209063198262,
+      "ssim_linear": 0.7634533991043773,
+      "ssim_ldmvfi": 0.8164843640342383,
+      "lpips_linear": 0.10656765103340149,
+      "lpips_ldmvfi": 0.05337265133857727,
+      "runtime_ms": 3307.202392578125
+    },
+    {
+      "sequence": "39/18",
+      "psnr_linear": 25.933168438118933,
+      "psnr_ldmvfi": 28.937456154183813,
+      "ssim_linear": 0.7649224699661502,
+      "ssim_ldmvfi": 0.8169003818151467,
+      "lpips_linear": 0.10341784358024597,
+      "lpips_ldmvfi": 0.051312632858753204,
+      "runtime_ms": 3338.794677734375
+    },
+    {
+      "sequence": "39/19",
+      "psnr_linear": 25.99245484050404,
+      "psnr_ldmvfi": 28.954801231348366,
+      "ssim_linear": 0.7660335508897962,
+      "ssim_ldmvfi": 0.8170764437837524,
+      "lpips_linear": 0.10122963041067123,
+      "lpips_ldmvfi": 0.049183085560798645,
+      "runtime_ms": 3370.947021484375
+    },
+    {
+      "sequence": "39/2",
+      "psnr_linear": 25.47838557146172,
+      "psnr_ldmvfi": 28.284014814525364,
+      "ssim_linear": 0.7444301054020369,
+      "ssim_ldmvfi": 0.8073425694564124,
+      "lpips_linear": 0.10952742397785187,
+      "lpips_ldmvfi": 0.05592944473028183,
+      "runtime_ms": 3381.690185546875
+    },
+    {
+      "sequence": "39/20",
+      "psnr_linear": 26.051230228213576,
+      "psnr_ldmvfi": 28.96925565093226,
+      "ssim_linear": 0.7674278412346522,
+      "ssim_ldmvfi": 0.817532350983723,
+      "lpips_linear": 0.10062894225120544,
+      "lpips_ldmvfi": 0.04812223091721535,
+      "runtime_ms": 3281.80078125
+    },
+    {
+      "sequence": "39/21",
+      "psnr_linear": 26.114531930421027,
+      "psnr_ldmvfi": 29.03432749331756,
+      "ssim_linear": 0.7692748771603132,
+      "ssim_ldmvfi": 0.8186886048275849,
+      "lpips_linear": 0.1017642617225647,
+      "lpips_ldmvfi": 0.047511085867881775,
+      "runtime_ms": 3287.066650390625
+    },
+    {
+      "sequence": "39/22",
+      "psnr_linear": 26.1941758300819,
+      "psnr_ldmvfi": 29.10645098755471,
+      "ssim_linear": 0.7715097811245069,
+      "ssim_ldmvfi": 0.819985050841352,
+      "lpips_linear": 0.10112518072128296,
+      "lpips_ldmvfi": 0.04725882411003113,
+      "runtime_ms": 3296.852783203125
+    },
+    {
+      "sequence": "39/23",
+      "psnr_linear": 26.28290751779226,
+      "psnr_ldmvfi": 29.157232910696408,
+      "ssim_linear": 0.7736734376993857,
+      "ssim_ldmvfi": 0.8206320427797401,
+      "lpips_linear": 0.09967830777168274,
+      "lpips_ldmvfi": 0.04762524366378784,
+      "runtime_ms": 3294.87451171875
+    },
+    {
+      "sequence": "39/24",
+      "psnr_linear": 26.351571244718343,
+      "psnr_ldmvfi": 29.17463994445306,
+      "ssim_linear": 0.7755063289756717,
+      "ssim_ldmvfi": 0.8208027385771883,
+      "lpips_linear": 0.0989055186510086,
+      "lpips_ldmvfi": 0.04829373210668564,
+      "runtime_ms": 3341.2763671875
+    },
+    {
+      "sequence": "39/25",
+      "psnr_linear": 26.407026035365423,
+      "psnr_ldmvfi": 29.1971946442971,
+      "ssim_linear": 0.7769959019901576,
+      "ssim_ldmvfi": 0.8210768256662918,
+      "lpips_linear": 0.09771936386823654,
+      "lpips_ldmvfi": 0.04712878540158272,
+      "runtime_ms": 3280.17578125
+    },
+    {
+      "sequence": "39/26",
+      "psnr_linear": 26.44595438789256,
+      "psnr_ldmvfi": 29.223289546595524,
+      "ssim_linear": 0.7782237338903326,
+      "ssim_ldmvfi": 0.8214248802428843,
+      "lpips_linear": 0.09569692611694336,
+      "lpips_ldmvfi": 0.046806350350379944,
+      "runtime_ms": 3281.394287109375
+    },
+    {
+      "sequence": "39/27",
+      "psnr_linear": 26.48021552508108,
+      "psnr_ldmvfi": 29.257023353145133,
+      "ssim_linear": 0.7793051989080436,
+      "ssim_ldmvfi": 0.8217692663593561,
+      "lpips_linear": 0.09507507085800171,
+      "lpips_ldmvfi": 0.04698268696665764,
+      "runtime_ms": 3268.898681640625
+    },
+    {
+      "sequence": "39/28",
+      "psnr_linear": 26.52645042912988,
+      "psnr_ldmvfi": 29.269641687611813,
+      "ssim_linear": 0.7802840215859587,
+      "ssim_ldmvfi": 0.8220055575683917,
+      "lpips_linear": 0.09499141573905945,
+      "lpips_ldmvfi": 0.046484410762786865,
+      "runtime_ms": 3335.0947265625
+    },
+    {
+      "sequence": "39/29",
+      "psnr_linear": 26.57272130499759,
+      "psnr_ldmvfi": 29.28044977548798,
+      "ssim_linear": 0.7810900472158764,
+      "ssim_ldmvfi": 0.8220685358144121,
+      "lpips_linear": 0.09403535723686218,
+      "lpips_ldmvfi": 0.0449649952352047,
+      "runtime_ms": 3314.69873046875
+    },
+    {
+      "sequence": "39/3",
+      "psnr_linear": 25.47264514118062,
+      "psnr_ldmvfi": 28.478067473404014,
+      "ssim_linear": 0.7468675035097202,
+      "ssim_ldmvfi": 0.810432052555068,
+      "lpips_linear": 0.11159815639257431,
+      "lpips_ldmvfi": 0.05526837706565857,
+      "runtime_ms": 3282.757080078125
+    },
+    {
+      "sequence": "39/30",
+      "psnr_linear": 26.614729178085042,
+      "psnr_ldmvfi": 29.298902477974373,
+      "ssim_linear": 0.7820565022778131,
+      "ssim_ldmvfi": 0.82228367085771,
+      "lpips_linear": 0.09267551451921463,
+      "lpips_ldmvfi": 0.043365851044654846,
+      "runtime_ms": 3283.8837890625
+    },
+    {
+      "sequence": "39/31",
+      "psnr_linear": 26.64390963785319,
+      "psnr_ldmvfi": 29.31869559801163,
+      "ssim_linear": 0.7831095877807682,
+      "ssim_ldmvfi": 0.8225165796877588,
+      "lpips_linear": 0.09109506011009216,
+      "lpips_ldmvfi": 0.043832000344991684,
+      "runtime_ms": 3285.324951171875
+    },
+    {
+      "sequence": "39/32",
+      "psnr_linear": 26.673811966799153,
+      "psnr_ldmvfi": 29.354855188213914,
+      "ssim_linear": 0.7842128805866374,
+      "ssim_ldmvfi": 0.8228554805676599,
+      "lpips_linear": 0.09036260843276978,
+      "lpips_ldmvfi": 0.044797975569963455,
+      "runtime_ms": 3291.650634765625
+    },
+    {
+      "sequence": "39/33",
+      "psnr_linear": 26.686066833550413,
+      "psnr_ldmvfi": 29.38270768189102,
+      "ssim_linear": 0.7849186822853206,
+      "ssim_ldmvfi": 0.822978005865771,
+      "lpips_linear": 0.09077803790569305,
+      "lpips_ldmvfi": 0.04610420763492584,
+      "runtime_ms": 3307.114990234375
+    },
+    {
+      "sequence": "39/34",
+      "psnr_linear": 26.719171419026708,
+      "psnr_ldmvfi": 29.40175193290679,
+      "ssim_linear": 0.7855729467026366,
+      "ssim_ldmvfi": 0.8229618738376369,
+      "lpips_linear": 0.0913613885641098,
+      "lpips_ldmvfi": 0.04697444289922714,
+      "runtime_ms": 3279.52880859375
+    },
+    {
+      "sequence": "39/35",
+      "psnr_linear": 26.770259841875887,
+      "psnr_ldmvfi": 29.4359233096168,
+      "ssim_linear": 0.7861266297999965,
+      "ssim_ldmvfi": 0.8230488156849644,
+      "lpips_linear": 0.09001169353723526,
+      "lpips_ldmvfi": 0.04595540091395378,
+      "runtime_ms": 3300.757568359375
+    },
+    {
+      "sequence": "39/36",
+      "psnr_linear": 26.83025989907677,
+      "psnr_ldmvfi": 29.47357162583809,
+      "ssim_linear": 0.7866352240499168,
+      "ssim_ldmvfi": 0.8233006511484491,
+      "lpips_linear": 0.0874333307147026,
+      "lpips_ldmvfi": 0.043912921100854874,
+      "runtime_ms": 3287.023681640625
+    },
+    {
+      "sequence": "39/37",
+      "psnr_linear": 26.899845343473995,
+      "psnr_ldmvfi": 29.532322830879476,
+      "ssim_linear": 0.787368913510495,
+      "ssim_ldmvfi": 0.823911991255856,
+      "lpips_linear": 0.08458685129880905,
+      "lpips_ldmvfi": 0.04160650819540024,
+      "runtime_ms": 3294.498779296875
+    },
+    {
+      "sequence": "39/38",
+      "psnr_linear": 26.955163196948483,
+      "psnr_ldmvfi": 29.613051954267885,
+      "ssim_linear": 0.7880923143113568,
+      "ssim_ldmvfi": 0.824319557033958,
+      "lpips_linear": 0.08314277231693268,
+      "lpips_ldmvfi": 0.04004888981580734,
+      "runtime_ms": 3297.866943359375
+    },
+    {
+      "sequence": "39/39",
+      "psnr_linear": 26.990666681431886,
+      "psnr_ldmvfi": 29.669184130322577,
+      "ssim_linear": 0.7886112911153983,
+      "ssim_ldmvfi": 0.8243091268619239,
+      "lpips_linear": 0.08330097794532776,
+      "lpips_ldmvfi": 0.03907805308699608,
+      "runtime_ms": 3335.621337890625
+    },
+    {
+      "sequence": "39/4",
+      "psnr_linear": 25.417630491877787,
+      "psnr_ldmvfi": 28.454189510838805,
+      "ssim_linear": 0.7469436472974936,
+      "ssim_ldmvfi": 0.8102341030462212,
+      "lpips_linear": 0.11431003361940384,
+      "lpips_ldmvfi": 0.0567743256688118,
+      "runtime_ms": 3280.5791015625
+    },
+    {
+      "sequence": "39/40",
+      "psnr_linear": 27.025633974360666,
+      "psnr_ldmvfi": 29.689539977273668,
+      "ssim_linear": 0.7891602367161942,
+      "ssim_ldmvfi": 0.8238132829656873,
+      "lpips_linear": 0.08410514146089554,
+      "lpips_ldmvfi": 0.03869439661502838,
+      "runtime_ms": 3267.91748046875
+    },
+    {
+      "sequence": "39/41",
+      "psnr_linear": 27.057867875899152,
+      "psnr_ldmvfi": 29.718164740145767,
+      "ssim_linear": 0.7897121904237544,
+      "ssim_ldmvfi": 0.8235567502263988,
+      "lpips_linear": 0.08563043177127838,
+      "lpips_ldmvfi": 0.038839180022478104,
+      "runtime_ms": 3283.76806640625
+    },
+    {
+      "sequence": "39/42",
+      "psnr_linear": 27.086452824919284,
+      "psnr_ldmvfi": 29.738788957551144,
+      "ssim_linear": 0.7902833961245473,
+      "ssim_ldmvfi": 0.8231843611858918,
+      "lpips_linear": 0.08500105887651443,
+      "lpips_ldmvfi": 0.03868609666824341,
+      "runtime_ms": 3405.148681640625
+    },
+    {
+      "sequence": "39/43",
+      "psnr_linear": 27.095827027574725,
+      "psnr_ldmvfi": 29.71041114980773,
+      "ssim_linear": 0.7905231188049199,
+      "ssim_ldmvfi": 0.8224383552012452,
+      "lpips_linear": 0.08423392474651337,
+      "lpips_ldmvfi": 0.03961851820349693,
+      "runtime_ms": 3268.394775390625
+    },
+    {
+      "sequence": "39/44",
+      "psnr_linear": 27.11985468399717,
+      "psnr_ldmvfi": 29.67450939407911,
+      "ssim_linear": 0.7904275054876403,
+      "ssim_ldmvfi": 0.8213601007962549,
+      "lpips_linear": 0.0826820433139801,
+      "lpips_ldmvfi": 0.04044600948691368,
+      "runtime_ms": 3277.1884765625
+    },
+    {
+      "sequence": "39/45",
+      "psnr_linear": 27.138194342117895,
+      "psnr_ldmvfi": 29.655195058877702,
+      "ssim_linear": 0.790029954831745,
+      "ssim_ldmvfi": 0.8201044016124376,
+      "lpips_linear": 0.08146189153194427,
+      "lpips_ldmvfi": 0.03932122141122818,
+      "runtime_ms": 3264.701416015625
+    },
+    {
+      "sequence": "39/46",
+      "psnr_linear": 27.169934346732,
+      "psnr_ldmvfi": 29.65788528180908,
+      "ssim_linear": 0.7899489222705428,
+      "ssim_ldmvfi": 0.8195150700570593,
+      "lpips_linear": 0.08088843524456024,
+      "lpips_ldmvfi": 0.0391172431409359,
+      "runtime_ms": 3290.366943359375
+    },
+    {
+      "sequence": "39/47",
+      "psnr_linear": 27.21582111102068,
+      "psnr_ldmvfi": 29.67002753510886,
+      "ssim_linear": 0.7903259183329947,
+      "ssim_ldmvfi": 0.8191885626321921,
+      "lpips_linear": 0.08004213869571686,
+      "lpips_ldmvfi": 0.03987160325050354,
+      "runtime_ms": 3290.689453125
+    },
+    {
+      "sequence": "39/48",
+      "psnr_linear": 27.262248617697516,
+      "psnr_ldmvfi": 29.68368030298989,
+      "ssim_linear": 0.7908142619279768,
+      "ssim_ldmvfi": 0.8188195780147481,
+      "lpips_linear": 0.0791228711605072,
+      "lpips_ldmvfi": 0.0402262844145298,
+      "runtime_ms": 3338.833251953125
+    },
+    {
+      "sequence": "39/49",
+      "psnr_linear": 27.290872242920038,
+      "psnr_ldmvfi": 29.64954696672338,
+      "ssim_linear": 0.7902023115333288,
+      "ssim_ldmvfi": 0.8172326436080772,
+      "lpips_linear": 0.0785716101527214,
+      "lpips_ldmvfi": 0.03970225155353546,
+      "runtime_ms": 3258.958740234375
+    },
+    {
+      "sequence": "39/5",
+      "psnr_linear": 25.406898559194673,
+      "psnr_ldmvfi": 28.44346841636693,
+      "ssim_linear": 0.7475579118894364,
+      "ssim_ldmvfi": 0.8098039837117078,
+      "lpips_linear": 0.11552941799163818,
+      "lpips_ldmvfi": 0.05810688063502312,
+      "runtime_ms": 3286.686767578125
+    },
+    {
+      "sequence": "39/50",
+      "psnr_linear": 27.137639412618817,
+      "psnr_ldmvfi": 29.39725978727146,
+      "ssim_linear": 0.7845863287351181,
+      "ssim_ldmvfi": 0.810246538922255,
+      "lpips_linear": 0.07952132076025009,
+      "lpips_ldmvfi": 0.04091343283653259,
+      "runtime_ms": 3262.267822265625
+    },
+    {
+      "sequence": "39/51",
+      "psnr_linear": 26.40882076066989,
+      "psnr_ldmvfi": 28.780311551565568,
+      "ssim_linear": 0.7675303258506956,
+      "ssim_ldmvfi": 0.7947149660629783,
+      "lpips_linear": 0.08974646776914597,
+      "lpips_ldmvfi": 0.04745538532733917,
+      "runtime_ms": 3275.083740234375
+    },
+    {
+      "sequence": "39/6",
+      "psnr_linear": 25.422853845702264,
+      "psnr_ldmvfi": 28.463692751226326,
+      "ssim_linear": 0.7486722133274418,
+      "ssim_ldmvfi": 0.810266638373789,
+      "lpips_linear": 0.115549236536026,
+      "lpips_ldmvfi": 0.0584835410118103,
+      "runtime_ms": 3259.461669921875
+    },
+    {
+      "sequence": "39/7",
+      "psnr_linear": 25.447893217024287,
+      "psnr_ldmvfi": 28.500254498974442,
+      "ssim_linear": 0.749987867669311,
+      "ssim_ldmvfi": 0.8112529748500336,
+      "lpips_linear": 0.11603300273418427,
+      "lpips_ldmvfi": 0.05793720856308937,
+      "runtime_ms": 3263.32861328125
+    },
+    {
+      "sequence": "39/8",
+      "psnr_linear": 25.46461480873395,
+      "psnr_ldmvfi": 28.547989852548383,
+      "ssim_linear": 0.7510472039335733,
+      "ssim_ldmvfi": 0.8117994602531035,
+      "lpips_linear": 0.11635525524616241,
+      "lpips_ldmvfi": 0.05817175656557083,
+      "runtime_ms": 3260.134765625
+    },
+    {
+      "sequence": "39/9",
+      "psnr_linear": 25.454782465610695,
+      "psnr_ldmvfi": 28.563237891056914,
+      "ssim_linear": 0.7515805116349606,
+      "ssim_ldmvfi": 0.8120601132955483,
+      "lpips_linear": 0.1155458465218544,
+      "lpips_ldmvfi": 0.057315342128276825,
+      "runtime_ms": 3294.25244140625
+    },
+    {
+      "sequence": "4/1",
+      "psnr_linear": 25.66544455166327,
+      "psnr_ldmvfi": 26.179822784654316,
+      "ssim_linear": 0.6464422688882475,
+      "ssim_ldmvfi": 0.6617164162705363,
+      "lpips_linear": 0.06552602350711823,
+      "lpips_ldmvfi": 0.048461928963661194,
+      "runtime_ms": 3334.4951171875
+    },
+    {
+      "sequence": "4/10",
+      "psnr_linear": 26.227281414548,
+      "psnr_ldmvfi": 26.77617126072571,
+      "ssim_linear": 0.6639842785445822,
+      "ssim_ldmvfi": 0.6722106849522427,
+      "lpips_linear": 0.07348266243934631,
+      "lpips_ldmvfi": 0.047959767282009125,
+      "runtime_ms": 3334.952880859375
+    },
+    {
+      "sequence": "4/11",
+      "psnr_linear": 26.222147420558024,
+      "psnr_ldmvfi": 26.771155684467452,
+      "ssim_linear": 0.6632483827915134,
+      "ssim_ldmvfi": 0.6712949075038085,
+      "lpips_linear": 0.07402326166629791,
+      "lpips_ldmvfi": 0.04845698922872543,
+      "runtime_ms": 3261.982666015625
+    },
+    {
+      "sequence": "4/12",
+      "psnr_linear": 26.219039041257453,
+      "psnr_ldmvfi": 26.75733262764487,
+      "ssim_linear": 0.662996950315993,
+      "ssim_ldmvfi": 0.6700350417168067,
+      "lpips_linear": 0.07433667033910751,
+      "lpips_ldmvfi": 0.04893025755882263,
+      "runtime_ms": 3263.45849609375
+    },
+    {
+      "sequence": "4/13",
+      "psnr_linear": 26.231828286768973,
+      "psnr_ldmvfi": 26.761974914347796,
+      "ssim_linear": 0.6629928561438062,
+      "ssim_ldmvfi": 0.6695272710539788,
+      "lpips_linear": 0.07449852675199509,
+      "lpips_ldmvfi": 0.04875113442540169,
+      "runtime_ms": 3275.465576171875
+    },
+    {
+      "sequence": "4/14",
+      "psnr_linear": 26.245576100590476,
+      "psnr_ldmvfi": 26.762163977860144,
+      "ssim_linear": 0.6629883129539303,
+      "ssim_ldmvfi": 0.6686541215469854,
+      "lpips_linear": 0.07462890446186066,
+      "lpips_ldmvfi": 0.04798763990402222,
+      "runtime_ms": 3274.291015625
+    },
+    {
+      "sequence": "4/15",
+      "psnr_linear": 26.25370171873592,
+      "psnr_ldmvfi": 26.770614959097667,
+      "ssim_linear": 0.6620453173587281,
+      "ssim_ldmvfi": 0.6678286184927452,
+      "lpips_linear": 0.07510926574468613,
+      "lpips_ldmvfi": 0.04794199392199516,
+      "runtime_ms": 3274.239990234375
+    },
+    {
+      "sequence": "4/16",
+      "psnr_linear": 26.263202370208862,
+      "psnr_ldmvfi": 26.74601593989241,
+      "ssim_linear": 0.661396316731873,
+      "ssim_ldmvfi": 0.6665031351717415,
+      "lpips_linear": 0.07678688317537308,
+      "lpips_ldmvfi": 0.04855263978242874,
+      "runtime_ms": 3260.64306640625
+    },
+    {
+      "sequence": "4/17",
+      "psnr_linear": 26.26610959329077,
+      "psnr_ldmvfi": 26.741855575971503,
+      "ssim_linear": 0.6606430262053303,
+      "ssim_ldmvfi": 0.6656328773067332,
+      "lpips_linear": 0.07732163369655609,
+      "lpips_ldmvfi": 0.04923886060714722,
+      "runtime_ms": 3271.667236328125
+    },
+    {
+      "sequence": "4/18",
+      "psnr_linear": 26.247032170480132,
+      "psnr_ldmvfi": 26.719109177333017,
+      "ssim_linear": 0.6593831628206006,
+      "ssim_ldmvfi": 0.6644979779127329,
+      "lpips_linear": 0.07836482673883438,
+      "lpips_ldmvfi": 0.05062289163470268,
+      "runtime_ms": 3273.19970703125
+    },
+    {
+      "sequence": "4/19",
+      "psnr_linear": 26.24473342620099,
+      "psnr_ldmvfi": 26.692550340496467,
+      "ssim_linear": 0.6581351035350579,
+      "ssim_ldmvfi": 0.6628494886000785,
+      "lpips_linear": 0.0801301822066307,
+      "lpips_ldmvfi": 0.05194912850856781,
+      "runtime_ms": 3279.74072265625
+    },
+    {
+      "sequence": "4/2",
+      "psnr_linear": 26.106667327750003,
+      "psnr_ldmvfi": 26.66165584111217,
+      "ssim_linear": 0.664361658664298,
+      "ssim_ldmvfi": 0.6753095930131137,
+      "lpips_linear": 0.0702214166522026,
+      "lpips_ldmvfi": 0.0478726327419281,
+      "runtime_ms": 3261.670654296875
+    },
+    {
+      "sequence": "4/20",
+      "psnr_linear": 26.200618043847857,
+      "psnr_ldmvfi": 26.637462577711748,
+      "ssim_linear": 0.6564655360965697,
+      "ssim_ldmvfi": 0.6606113980267551,
+      "lpips_linear": 0.08021589368581772,
+      "lpips_ldmvfi": 0.05194757878780365,
+      "runtime_ms": 3282.31103515625
+    },
+    {
+      "sequence": "4/21",
+      "psnr_linear": 26.255844697552018,
+      "psnr_ldmvfi": 26.73484350607181,
+      "ssim_linear": 0.6587053877632156,
+      "ssim_ldmvfi": 0.6632646368260358,
+      "lpips_linear": 0.07807542383670807,
+      "lpips_ldmvfi": 0.05033925548195839,
+      "runtime_ms": 3247.176025390625
+    },
+    {
+      "sequence": "4/22",
+      "psnr_linear": 26.26645339694673,
+      "psnr_ldmvfi": 26.72763309707289,
+      "ssim_linear": 0.6583476053598232,
+      "ssim_ldmvfi": 0.6624571863089722,
+      "lpips_linear": 0.07746502757072449,
+      "lpips_ldmvfi": 0.0501655749976635,
+      "runtime_ms": 3286.77734375
+    },
+    {
+      "sequence": "4/23",
+      "psnr_linear": 26.249936750821842,
+      "psnr_ldmvfi": 26.719456305856014,
+      "ssim_linear": 0.6579975003085266,
+      "ssim_ldmvfi": 0.6620265299911916,
+      "lpips_linear": 0.07661221921443939,
+      "lpips_ldmvfi": 0.049917928874492645,
+      "runtime_ms": 3296.96142578125
+    },
+    {
+      "sequence": "4/24",
+      "psnr_linear": 26.234938984178974,
+      "psnr_ldmvfi": 26.71331790141838,
+      "ssim_linear": 0.6578673968551539,
+      "ssim_ldmvfi": 0.6616318797504214,
+      "lpips_linear": 0.07620574533939362,
+      "lpips_ldmvfi": 0.04961342737078667,
+      "runtime_ms": 3279.429931640625
+    },
+    {
+      "sequence": "4/25",
+      "psnr_linear": 26.233209544987076,
+      "psnr_ldmvfi": 26.709511178734296,
+      "ssim_linear": 0.6573962609626353,
+      "ssim_ldmvfi": 0.6612818538769231,
+      "lpips_linear": 0.0767958015203476,
+      "lpips_ldmvfi": 0.04943406581878662,
+      "runtime_ms": 3255.70166015625
+    },
+    {
+      "sequence": "4/26",
+      "psnr_linear": 26.22089304427803,
+      "psnr_ldmvfi": 26.681062587430997,
+      "ssim_linear": 0.6575995625494014,
+      "ssim_ldmvfi": 0.6604563687573167,
+      "lpips_linear": 0.07729213684797287,
+      "lpips_ldmvfi": 0.049531400203704834,
+      "runtime_ms": 3287.7880859375
+    },
+    {
+      "sequence": "4/27",
+      "psnr_linear": 26.217143177267953,
+      "psnr_ldmvfi": 26.68235512312467,
+      "ssim_linear": 0.6573373768931935,
+      "ssim_ldmvfi": 0.6597195162754087,
+      "lpips_linear": 0.07699795067310333,
+      "lpips_ldmvfi": 0.049450092017650604,
+      "runtime_ms": 3279.46875
+    },
+    {
+      "sequence": "4/28",
+      "psnr_linear": 26.2155474365342,
+      "psnr_ldmvfi": 26.675150689423653,
+      "ssim_linear": 0.6570255355771605,
+      "ssim_ldmvfi": 0.6592642973536528,
+      "lpips_linear": 0.07684266567230225,
+      "lpips_ldmvfi": 0.049686599522829056,
+      "runtime_ms": 3337.990478515625
+    },
+    {
+      "sequence": "4/29",
+      "psnr_linear": 26.202894399967832,
+      "psnr_ldmvfi": 26.66374095297495,
+      "ssim_linear": 0.6568170866325996,
+      "ssim_ldmvfi": 0.6587604824740746,
+      "lpips_linear": 0.07782240211963654,
+      "lpips_ldmvfi": 0.050281696021556854,
+      "runtime_ms": 3277.698974609375
+    },
+    {
+      "sequence": "4/3",
+      "psnr_linear": 26.1063746101904,
+      "psnr_ldmvfi": 26.66670398707057,
+      "ssim_linear": 0.667781276275433,
+      "ssim_ldmvfi": 0.6793459644922398,
+      "lpips_linear": 0.07561949640512466,
+      "lpips_ldmvfi": 0.05202527344226837,
+      "runtime_ms": 3261.55078125
+    },
+    {
+      "sequence": "4/30",
+      "psnr_linear": 26.16907997543001,
+      "psnr_ldmvfi": 26.646710843457832,
+      "ssim_linear": 0.6562076822970985,
+      "ssim_ldmvfi": 0.6578358832416024,
+      "lpips_linear": 0.07858830690383911,
+      "lpips_ldmvfi": 0.05046314001083374,
+      "runtime_ms": 3284.998046875
+    },
+    {
+      "sequence": "4/31",
+      "psnr_linear": 26.103435638781136,
+      "psnr_ldmvfi": 26.625125567062334,
+      "ssim_linear": 0.6542181599128263,
+      "ssim_ldmvfi": 0.6561787258675585,
+      "lpips_linear": 0.07885228097438812,
+      "lpips_ldmvfi": 0.05081804096698761,
+      "runtime_ms": 3284.13818359375
+    },
+    {
+      "sequence": "4/32",
+      "psnr_linear": 26.10330226638691,
+      "psnr_ldmvfi": 26.617641644216018,
+      "ssim_linear": 0.6534429212109537,
+      "ssim_ldmvfi": 0.6550832969453296,
+      "lpips_linear": 0.07824693620204926,
+      "lpips_ldmvfi": 0.05009256303310394,
+      "runtime_ms": 3284.273681640625
+    },
+    {
+      "sequence": "4/33",
+      "psnr_linear": 26.11804494883778,
+      "psnr_ldmvfi": 26.630182533590187,
+      "ssim_linear": 0.6528120066863304,
+      "ssim_ldmvfi": 0.6545336748406044,
+      "lpips_linear": 0.07976547628641129,
+      "lpips_ldmvfi": 0.05052457004785538,
+      "runtime_ms": 3275.2802734375
+    },
+    {
+      "sequence": "4/34",
+      "psnr_linear": 26.066624926593597,
+      "psnr_ldmvfi": 26.626117556465942,
+      "ssim_linear": 0.6514243535980327,
+      "ssim_ldmvfi": 0.6541584541548782,
+      "lpips_linear": 0.08277852088212967,
+      "lpips_ldmvfi": 0.052527282387018204,
+      "runtime_ms": 3265.236083984375
+    },
+    {
+      "sequence": "4/35",
+      "psnr_linear": 26.023688527975366,
+      "psnr_ldmvfi": 26.603504849246363,
+      "ssim_linear": 0.6503297435639745,
+      "ssim_ldmvfi": 0.6533095605805824,
+      "lpips_linear": 0.083045594394207,
+      "lpips_ldmvfi": 0.053182847797870636,
+      "runtime_ms": 3263.1865234375
+    },
+    {
+      "sequence": "4/36",
+      "psnr_linear": 26.032864554611763,
+      "psnr_ldmvfi": 26.540619422166838,
+      "ssim_linear": 0.6451193242670952,
+      "ssim_ldmvfi": 0.6474872450080115,
+      "lpips_linear": 0.08288171887397766,
+      "lpips_ldmvfi": 0.054300058633089066,
+      "runtime_ms": 3285.617431640625
+    },
+    {
+      "sequence": "4/37",
+      "psnr_linear": 26.029017410737396,
+      "psnr_ldmvfi": 26.541193835742433,
+      "ssim_linear": 0.646588982936996,
+      "ssim_ldmvfi": 0.64733337625381,
+      "lpips_linear": 0.08234328776597977,
+      "lpips_ldmvfi": 0.0536632314324379,
+      "runtime_ms": 3284.46142578125
+    },
+    {
+      "sequence": "4/38",
+      "psnr_linear": 26.039613354012282,
+      "psnr_ldmvfi": 26.536387647211143,
+      "ssim_linear": 0.6463263970226606,
+      "ssim_ldmvfi": 0.6459466764062323,
+      "lpips_linear": 0.08262050896883011,
+      "lpips_ldmvfi": 0.05356895923614502,
+      "runtime_ms": 3274.6806640625
+    },
+    {
+      "sequence": "4/39",
+      "psnr_linear": 25.93767618801516,
+      "psnr_ldmvfi": 26.359111105064635,
+      "ssim_linear": 0.6411481795296624,
+      "ssim_ldmvfi": 0.6405832203411107,
+      "lpips_linear": 0.0871315523982048,
+      "lpips_ldmvfi": 0.05755104124546051,
+      "runtime_ms": 3271.15625
+    },
+    {
+      "sequence": "4/4",
+      "psnr_linear": 26.09412686215352,
+      "psnr_ldmvfi": 26.686315819270142,
+      "ssim_linear": 0.6663758640150793,
+      "ssim_ldmvfi": 0.67798940404279,
+      "lpips_linear": 0.07598002254962921,
+      "lpips_ldmvfi": 0.051646679639816284,
+      "runtime_ms": 3284.60302734375
+    },
+    {
+      "sequence": "4/40",
+      "psnr_linear": 25.877648073870088,
+      "psnr_ldmvfi": 26.270982325392012,
+      "ssim_linear": 0.6383663049388124,
+      "ssim_ldmvfi": 0.638150242555299,
+      "lpips_linear": 0.09069117903709412,
+      "lpips_ldmvfi": 0.06038575619459152,
+      "runtime_ms": 3277.957763671875
+    },
+    {
+      "sequence": "4/41",
+      "psnr_linear": 25.912989183278533,
+      "psnr_ldmvfi": 26.30910568770696,
+      "ssim_linear": 0.6357495580485308,
+      "ssim_ldmvfi": 0.6362584030198818,
+      "lpips_linear": 0.09153931587934494,
+      "lpips_ldmvfi": 0.06025363877415657,
+      "runtime_ms": 3339.874755859375
+    },
+    {
+      "sequence": "4/42",
+      "psnr_linear": 26.05114771206024,
+      "psnr_ldmvfi": 26.509450583741163,
+      "ssim_linear": 0.639430668641356,
+      "ssim_ldmvfi": 0.6408450133914866,
+      "lpips_linear": 0.0892006903886795,
+      "lpips_ldmvfi": 0.05770624056458473,
+      "runtime_ms": 3262.8720703125
+    },
+    {
+      "sequence": "4/43",
+      "psnr_linear": 26.06228060728981,
+      "psnr_ldmvfi": 26.568392943690004,
+      "ssim_linear": 0.6400413497919378,
+      "ssim_ldmvfi": 0.6416539120102351,
+      "lpips_linear": 0.08851082623004913,
+      "lpips_ldmvfi": 0.05622081831097603,
+      "runtime_ms": 3274.187255859375
+    },
+    {
+      "sequence": "4/44",
+      "psnr_linear": 26.063605678777485,
+      "psnr_ldmvfi": 26.534350847904445,
+      "ssim_linear": 0.6402960221464377,
+      "ssim_ldmvfi": 0.6405071984521173,
+      "lpips_linear": 0.08895828574895859,
+      "lpips_ldmvfi": 0.05592085421085358,
+      "runtime_ms": 3282.421142578125
+    },
+    {
+      "sequence": "4/45",
+      "psnr_linear": 26.057998604249363,
+      "psnr_ldmvfi": 26.503488305172986,
+      "ssim_linear": 0.6395140718319648,
+      "ssim_ldmvfi": 0.6392957951732764,
+      "lpips_linear": 0.08876275271177292,
+      "lpips_ldmvfi": 0.05711843818426132,
+      "runtime_ms": 3275.90869140625
+    },
+    {
+      "sequence": "4/46",
+      "psnr_linear": 26.05952020839307,
+      "psnr_ldmvfi": 26.494546112700007,
+      "ssim_linear": 0.6384518589482677,
+      "ssim_ldmvfi": 0.6383845679293918,
+      "lpips_linear": 0.08816301822662354,
+      "lpips_ldmvfi": 0.05746596306562424,
+      "runtime_ms": 3255.597900390625
+    },
+    {
+      "sequence": "4/47",
+      "psnr_linear": 25.92701177300537,
+      "psnr_ldmvfi": 26.28950015575661,
+      "ssim_linear": 0.635541941540579,
+      "ssim_ldmvfi": 0.6337193093836365,
+      "lpips_linear": 0.09080957621335983,
+      "lpips_ldmvfi": 0.059669893234968185,
+      "runtime_ms": 3261.95166015625
+    },
+    {
+      "sequence": "4/48",
+      "psnr_linear": 25.94036099525875,
+      "psnr_ldmvfi": 26.249384984574835,
+      "ssim_linear": 0.6333225796287508,
+      "ssim_ldmvfi": 0.6316578300841963,
+      "lpips_linear": 0.0917895957827568,
+      "lpips_ldmvfi": 0.0613950714468956,
+      "runtime_ms": 3243.744873046875
+    },
+    {
+      "sequence": "4/49",
+      "psnr_linear": 26.163336834630556,
+      "psnr_ldmvfi": 26.60144751922751,
+      "ssim_linear": 0.6410542021483322,
+      "ssim_ldmvfi": 0.6398890337174691,
+      "lpips_linear": 0.08499780297279358,
+      "lpips_ldmvfi": 0.05634545534849167,
+      "runtime_ms": 3237.424560546875
+    },
+    {
+      "sequence": "4/5",
+      "psnr_linear": 26.120937090616607,
+      "psnr_ldmvfi": 26.731324187477234,
+      "ssim_linear": 0.6657404836077337,
+      "ssim_ldmvfi": 0.6765385685047877,
+      "lpips_linear": 0.07573346793651581,
+      "lpips_ldmvfi": 0.04962988197803497,
+      "runtime_ms": 3245.57861328125
+    },
+    {
+      "sequence": "4/50",
+      "psnr_linear": 26.130128820999335,
+      "psnr_ldmvfi": 26.640868062388606,
+      "ssim_linear": 0.6430827274019962,
+      "ssim_ldmvfi": 0.6429357388209683,
+      "lpips_linear": 0.08446583151817322,
+      "lpips_ldmvfi": 0.05558149889111519,
+      "runtime_ms": 3263.320556640625
+    },
+    {
+      "sequence": "4/51",
+      "psnr_linear": 26.00741260724604,
+      "psnr_ldmvfi": 26.571917768340928,
+      "ssim_linear": 0.642318603953457,
+      "ssim_ldmvfi": 0.6425649599553657,
+      "lpips_linear": 0.08673832565546036,
+      "lpips_ldmvfi": 0.05695830658078194,
+      "runtime_ms": 3250.3740234375
+    },
+    {
+      "sequence": "4/52",
+      "psnr_linear": 25.863136573153128,
+      "psnr_ldmvfi": 26.473066567829115,
+      "ssim_linear": 0.6393453662368835,
+      "ssim_ldmvfi": 0.6410352233188424,
+      "lpips_linear": 0.0903424471616745,
+      "lpips_ldmvfi": 0.06014341488480568,
+      "runtime_ms": 3260.874755859375
+    },
+    {
+      "sequence": "4/53",
+      "psnr_linear": 26.075902540777097,
+      "psnr_ldmvfi": 26.620835959599958,
+      "ssim_linear": 0.6375786412201744,
+      "ssim_ldmvfi": 0.638508996703217,
+      "lpips_linear": 0.08873089402914047,
+      "lpips_ldmvfi": 0.05781728774309158,
+      "runtime_ms": 3254.227294921875
+    },
+    {
+      "sequence": "4/54",
+      "psnr_linear": 26.206691547619386,
+      "psnr_ldmvfi": 26.647166663327127,
+      "ssim_linear": 0.6381935110658162,
+      "ssim_ldmvfi": 0.6378540056688488,
+      "lpips_linear": 0.0882173478603363,
+      "lpips_ldmvfi": 0.05636163428425789,
+      "runtime_ms": 3266.904296875
+    },
+    {
+      "sequence": "4/55",
+      "psnr_linear": 26.220370138708716,
+      "psnr_ldmvfi": 26.62197491487725,
+      "ssim_linear": 0.6377207871271653,
+      "ssim_ldmvfi": 0.6364619274994071,
+      "lpips_linear": 0.08836178481578827,
+      "lpips_ldmvfi": 0.056295521557331085,
+      "runtime_ms": 3275.52880859375
+    },
+    {
+      "sequence": "4/56",
+      "psnr_linear": 26.17712402485903,
+      "psnr_ldmvfi": 26.50196599489995,
+      "ssim_linear": 0.6357561364887202,
+      "ssim_ldmvfi": 0.6338984291278317,
+      "lpips_linear": 0.09072577208280563,
+      "lpips_ldmvfi": 0.05786646902561188,
+      "runtime_ms": 3258.239990234375
+    },
+    {
+      "sequence": "4/57",
+      "psnr_linear": 26.01421311804833,
+      "psnr_ldmvfi": 26.264056828029595,
+      "ssim_linear": 0.6322251076991816,
+      "ssim_ldmvfi": 0.6291460268280378,
+      "lpips_linear": 0.09447243064641953,
+      "lpips_ldmvfi": 0.061515238136053085,
+      "runtime_ms": 3253.439453125
+    },
+    {
+      "sequence": "4/58",
+      "psnr_linear": 26.176747921143686,
+      "psnr_ldmvfi": 26.47641794492706,
+      "ssim_linear": 0.6362792124296711,
+      "ssim_ldmvfi": 0.6330136593402432,
+      "lpips_linear": 0.08911554515361786,
+      "lpips_ldmvfi": 0.05646337941288948,
+      "runtime_ms": 3273.650390625
+    },
+    {
+      "sequence": "4/59",
+      "psnr_linear": 26.11051648592808,
+      "psnr_ldmvfi": 26.392316058860867,
+      "ssim_linear": 0.6346873769087281,
+      "ssim_ldmvfi": 0.6306822952795303,
+      "lpips_linear": 0.08923866599798203,
+      "lpips_ldmvfi": 0.05758216232061386,
+      "runtime_ms": 3261.474609375
+    },
+    {
+      "sequence": "4/6",
+      "psnr_linear": 26.145656897477604,
+      "psnr_ldmvfi": 26.751881886141668,
+      "ssim_linear": 0.6653670628540841,
+      "ssim_ldmvfi": 0.6755681051089342,
+      "lpips_linear": 0.07469353079795837,
+      "lpips_ldmvfi": 0.048003409057855606,
+      "runtime_ms": 3272.08984375
+    },
+    {
+      "sequence": "4/60",
+      "psnr_linear": 26.085265804356872,
+      "psnr_ldmvfi": 26.314208802499085,
+      "ssim_linear": 0.6319694198986018,
+      "ssim_ldmvfi": 0.6280346266347675,
+      "lpips_linear": 0.08925851434469223,
+      "lpips_ldmvfi": 0.05947538837790489,
+      "runtime_ms": 3259.0458984375
+    },
+    {
+      "sequence": "4/61",
+      "psnr_linear": 26.202319673213314,
+      "psnr_ldmvfi": 26.510489052075524,
+      "ssim_linear": 0.6349995483115097,
+      "ssim_ldmvfi": 0.6314243936187967,
+      "lpips_linear": 0.0844053402543068,
+      "lpips_ldmvfi": 0.05569151043891907,
+      "runtime_ms": 3261.84423828125
+    },
+    {
+      "sequence": "4/62",
+      "psnr_linear": 26.255907957522847,
+      "psnr_ldmvfi": 26.636767237692112,
+      "ssim_linear": 0.6377305593986226,
+      "ssim_ldmvfi": 0.6352822268245857,
+      "lpips_linear": 0.08224450051784515,
+      "lpips_ldmvfi": 0.0536123588681221,
+      "runtime_ms": 3244.013671875
+    },
+    {
+      "sequence": "4/63",
+      "psnr_linear": 26.254524194676748,
+      "psnr_ldmvfi": 26.710588575215027,
+      "ssim_linear": 0.6414161371074129,
+      "ssim_ldmvfi": 0.6389216034459154,
+      "lpips_linear": 0.08042632788419724,
+      "lpips_ldmvfi": 0.05165942758321762,
+      "runtime_ms": 3263.6767578125
+    },
+    {
+      "sequence": "4/64",
+      "psnr_linear": 25.945236375635517,
+      "psnr_ldmvfi": 26.5865518963548,
+      "ssim_linear": 0.6377165286073548,
+      "ssim_ldmvfi": 0.6386571202827301,
+      "lpips_linear": 0.08476147800683975,
+      "lpips_ldmvfi": 0.055247075855731964,
+      "runtime_ms": 3261.965576171875
+    },
+    {
+      "sequence": "4/65",
+      "psnr_linear": 25.88272402390196,
+      "psnr_ldmvfi": 26.55712060636544,
+      "ssim_linear": 0.6351021721580686,
+      "ssim_ldmvfi": 0.6366565179122915,
+      "lpips_linear": 0.08640392124652863,
+      "lpips_ldmvfi": 0.05633535608649254,
+      "runtime_ms": 3247.26123046875
+    },
+    {
+      "sequence": "4/66",
+      "psnr_linear": 26.224494478473233,
+      "psnr_ldmvfi": 26.70506347764116,
+      "ssim_linear": 0.6380397372859083,
+      "ssim_ldmvfi": 0.6366682579578464,
+      "lpips_linear": 0.08177872002124786,
+      "lpips_ldmvfi": 0.05234306678175926,
+      "runtime_ms": 3240.1318359375
+    },
+    {
+      "sequence": "4/67",
+      "psnr_linear": 26.337276913147214,
+      "psnr_ldmvfi": 26.72460808052619,
+      "ssim_linear": 0.6424301018775448,
+      "ssim_ldmvfi": 0.6387296796384971,
+      "lpips_linear": 0.08007490634918213,
+      "lpips_ldmvfi": 0.05023176968097687,
+      "runtime_ms": 3268.838623046875
+    },
+    {
+      "sequence": "4/68",
+      "psnr_linear": 26.21814689234883,
+      "psnr_ldmvfi": 26.495019885407117,
+      "ssim_linear": 0.6396114183651506,
+      "ssim_ldmvfi": 0.6336166674525808,
+      "lpips_linear": 0.08429551124572754,
+      "lpips_ldmvfi": 0.053029756993055344,
+      "runtime_ms": 3258.190673828125
+    },
+    {
+      "sequence": "4/69",
+      "psnr_linear": 25.472662029531218,
+      "psnr_ldmvfi": 25.597816374262017,
+      "ssim_linear": 0.6228437862551054,
+      "ssim_ldmvfi": 0.6156625896724229,
+      "lpips_linear": 0.1015043631196022,
+      "lpips_ldmvfi": 0.06886067241430283,
+      "runtime_ms": 3332.148193359375
+    },
+    {
+      "sequence": "4/7",
+      "psnr_linear": 26.17333025120538,
+      "psnr_ldmvfi": 26.762011662621383,
+      "ssim_linear": 0.6649929474263093,
+      "ssim_ldmvfi": 0.6744827606399676,
+      "lpips_linear": 0.07453995198011398,
+      "lpips_ldmvfi": 0.047778233885765076,
+      "runtime_ms": 3261.022705078125
+    },
+    {
+      "sequence": "4/70",
+      "psnr_linear": 25.291111324012935,
+      "psnr_ldmvfi": 25.38937140176527,
+      "ssim_linear": 0.6182756475324168,
+      "ssim_ldmvfi": 0.6115350849604607,
+      "lpips_linear": 0.10671572387218475,
+      "lpips_ldmvfi": 0.07399646192789078,
+      "runtime_ms": 3243.616943359375
+    },
+    {
+      "sequence": "4/71",
+      "psnr_linear": 25.937779372999792,
+      "psnr_ldmvfi": 26.14381082489965,
+      "ssim_linear": 0.6310488963381036,
+      "ssim_ldmvfi": 0.6244226686965004,
+      "lpips_linear": 0.09332378953695297,
+      "lpips_ldmvfi": 0.060727160423994064,
+      "runtime_ms": 3255.221435546875
+    },
+    {
+      "sequence": "4/72",
+      "psnr_linear": 26.290063548638688,
+      "psnr_ldmvfi": 26.61003845983476,
+      "ssim_linear": 0.6432173206681862,
+      "ssim_ldmvfi": 0.6360538582976076,
+      "lpips_linear": 0.08532168716192245,
+      "lpips_ldmvfi": 0.052459731698036194,
+      "runtime_ms": 3273.6357421875
+    },
+    {
+      "sequence": "4/73",
+      "psnr_linear": 26.366929844741147,
+      "psnr_ldmvfi": 26.77998396605954,
+      "ssim_linear": 0.6489728902522472,
+      "ssim_ldmvfi": 0.6430969357158948,
+      "lpips_linear": 0.08211047202348709,
+      "lpips_ldmvfi": 0.04974108189344406,
+      "runtime_ms": 3244.5849609375
+    },
+    {
+      "sequence": "4/74",
+      "psnr_linear": 26.07246386214547,
+      "psnr_ldmvfi": 26.617862882553798,
+      "ssim_linear": 0.6431257823906762,
+      "ssim_ldmvfi": 0.6408570412312753,
+      "lpips_linear": 0.08526312559843063,
+      "lpips_ldmvfi": 0.05353791266679764,
+      "runtime_ms": 3251.541748046875
+    },
+    {
+      "sequence": "4/75",
+      "psnr_linear": 25.765315064639942,
+      "psnr_ldmvfi": 26.405875252229055,
+      "ssim_linear": 0.6390232720914292,
+      "ssim_ldmvfi": 0.6385134189422635,
+      "lpips_linear": 0.08949816972017288,
+      "lpips_ldmvfi": 0.05625660717487335,
+      "runtime_ms": 3250.078369140625
+    },
+    {
+      "sequence": "4/76",
+      "psnr_linear": 25.94950442156827,
+      "psnr_ldmvfi": 26.507506176692118,
+      "ssim_linear": 0.6421463150274599,
+      "ssim_ldmvfi": 0.6389850223831056,
+      "lpips_linear": 0.08651433140039444,
+      "lpips_ldmvfi": 0.05401700735092163,
+      "runtime_ms": 3253.601318359375
+    },
+    {
+      "sequence": "4/77",
+      "psnr_linear": 26.205417806169006,
+      "psnr_ldmvfi": 26.637604948216442,
+      "ssim_linear": 0.646963380251379,
+      "ssim_ldmvfi": 0.6406365301112836,
+      "lpips_linear": 0.08206532150506973,
+      "lpips_ldmvfi": 0.05100154131650925,
+      "runtime_ms": 3255.01806640625
+    },
+    {
+      "sequence": "4/78",
+      "psnr_linear": 26.3580747212367,
+      "psnr_ldmvfi": 26.72816465875581,
+      "ssim_linear": 0.6509424575229201,
+      "ssim_ldmvfi": 0.6424725227194424,
+      "lpips_linear": 0.07869008183479309,
+      "lpips_ldmvfi": 0.04826495796442032,
+      "runtime_ms": 3264.908203125
+    },
+    {
+      "sequence": "4/79",
+      "psnr_linear": 26.422378003324898,
+      "psnr_ldmvfi": 26.73428085761409,
+      "ssim_linear": 0.6481027359049923,
+      "ssim_ldmvfi": 0.6383753181778452,
+      "lpips_linear": 0.07877019047737122,
+      "lpips_ldmvfi": 0.048530396074056625,
+      "runtime_ms": 3245.33740234375
+    },
+    {
+      "sequence": "4/8",
+      "psnr_linear": 26.196645355100966,
+      "psnr_ldmvfi": 26.765421417608334,
+      "ssim_linear": 0.6647670241266276,
+      "ssim_ldmvfi": 0.6737047028356066,
+      "lpips_linear": 0.07393452525138855,
+      "lpips_ldmvfi": 0.04806947335600853,
+      "runtime_ms": 3236.60205078125
+    },
+    {
+      "sequence": "4/80",
+      "psnr_linear": 26.36671705366892,
+      "psnr_ldmvfi": 26.621633618267175,
+      "ssim_linear": 0.6436870583391449,
+      "ssim_ldmvfi": 0.6332446572408212,
+      "lpips_linear": 0.08255666494369507,
+      "lpips_ldmvfi": 0.05084797739982605,
+      "runtime_ms": 3262.67138671875
+    },
+    {
+      "sequence": "4/81",
+      "psnr_linear": 26.333731918433394,
+      "psnr_ldmvfi": 26.57949988502545,
+      "ssim_linear": 0.6400553565923514,
+      "ssim_ldmvfi": 0.6300623679857466,
+      "lpips_linear": 0.08506487309932709,
+      "lpips_ldmvfi": 0.0518450066447258,
+      "runtime_ms": 3275.54150390625
+    },
+    {
+      "sequence": "4/82",
+      "psnr_linear": 26.360757842400233,
+      "psnr_ldmvfi": 26.644032455743147,
+      "ssim_linear": 0.639611523771651,
+      "ssim_ldmvfi": 0.6310935463078845,
+      "lpips_linear": 0.08435562252998352,
+      "lpips_ldmvfi": 0.05057404935359955,
+      "runtime_ms": 3275.807861328125
+    },
+    {
+      "sequence": "4/83",
+      "psnr_linear": 26.379617243315813,
+      "psnr_ldmvfi": 26.726070931806063,
+      "ssim_linear": 0.6415940662097112,
+      "ssim_ldmvfi": 0.6340053025567242,
+      "lpips_linear": 0.0826399177312851,
+      "lpips_ldmvfi": 0.049372196197509766,
+      "runtime_ms": 3283.21533203125
+    },
+    {
+      "sequence": "4/84",
+      "psnr_linear": 26.276908612369287,
+      "psnr_ldmvfi": 26.735300020808236,
+      "ssim_linear": 0.6371468114926518,
+      "ssim_ldmvfi": 0.632585631437993,
+      "lpips_linear": 0.08382587134838104,
+      "lpips_ldmvfi": 0.05112025886774063,
+      "runtime_ms": 3242.896240234375
+    },
+    {
+      "sequence": "4/85",
+      "psnr_linear": 26.08118926617916,
+      "psnr_ldmvfi": 26.613684644911505,
+      "ssim_linear": 0.6331747247603396,
+      "ssim_ldmvfi": 0.6299852276285498,
+      "lpips_linear": 0.08699159324169159,
+      "lpips_ldmvfi": 0.05489644035696983,
+      "runtime_ms": 3251.534912109375
+    },
+    {
+      "sequence": "4/86",
+      "psnr_linear": 26.14731278022773,
+      "psnr_ldmvfi": 26.622629961146778,
+      "ssim_linear": 0.6299543497133789,
+      "ssim_ldmvfi": 0.626673727191724,
+      "lpips_linear": 0.08806999772787094,
+      "lpips_ldmvfi": 0.05519230663776398,
+      "runtime_ms": 3254.965576171875
+    },
+    {
+      "sequence": "4/87",
+      "psnr_linear": 26.270658026119612,
+      "psnr_ldmvfi": 26.608376131833673,
+      "ssim_linear": 0.6294159663487918,
+      "ssim_ldmvfi": 0.6250856835223706,
+      "lpips_linear": 0.08848405629396439,
+      "lpips_ldmvfi": 0.056274332106113434,
+      "runtime_ms": 3247.761962890625
+    },
+    {
+      "sequence": "4/88",
+      "psnr_linear": 26.246254479965323,
+      "psnr_ldmvfi": 26.347007195960277,
+      "ssim_linear": 0.629159842871236,
+      "ssim_ldmvfi": 0.6221504718022336,
+      "lpips_linear": 0.09203837066888809,
+      "lpips_ldmvfi": 0.06123397499322891,
+      "runtime_ms": 3243.312744140625
+    },
+    {
+      "sequence": "4/89",
+      "psnr_linear": 25.778980714218868,
+      "psnr_ldmvfi": 25.65154046293124,
+      "ssim_linear": 0.6186863353882686,
+      "ssim_ldmvfi": 0.6087623746719719,
+      "lpips_linear": 0.10210590809583664,
+      "lpips_ldmvfi": 0.07366754859685898,
+      "runtime_ms": 3247.243896484375
+    },
+    {
+      "sequence": "4/9",
+      "psnr_linear": 26.21763711430649,
+      "psnr_ldmvfi": 26.768151053567845,
+      "ssim_linear": 0.6645562923466142,
+      "ssim_ldmvfi": 0.6729627820195511,
+      "lpips_linear": 0.07341359555721283,
+      "lpips_ldmvfi": 0.04816015064716339,
+      "runtime_ms": 3255.39892578125
+    },
+    {
+      "sequence": "4/90",
+      "psnr_linear": 25.432287976763522,
+      "psnr_ldmvfi": 25.311860156390814,
+      "ssim_linear": 0.6062912952796843,
+      "ssim_ldmvfi": 0.5958253384808757,
+      "lpips_linear": 0.10537800937891006,
+      "lpips_ldmvfi": 0.07848645746707916,
+      "runtime_ms": 3275.774169921875
+    },
+    {
+      "sequence": "4/91",
+      "psnr_linear": 24.914296395988828,
+      "psnr_ldmvfi": 24.840980429932955,
+      "ssim_linear": 0.5826848122088196,
+      "ssim_ldmvfi": 0.579935914080857,
+      "lpips_linear": 0.10590803623199463,
+      "lpips_ldmvfi": 0.08747918903827667,
+      "runtime_ms": 3266.589599609375
+    },
+    {
+      "sequence": "41/1",
+      "psnr_linear": 27.359892615308894,
+      "psnr_ldmvfi": 30.02126735304914,
+      "ssim_linear": 0.8249786824365475,
+      "ssim_ldmvfi": 0.8408893021654364,
+      "lpips_linear": 0.09225906431674957,
+      "lpips_ldmvfi": 0.04279954358935356,
+      "runtime_ms": 3253.562744140625
+    },
+    {
+      "sequence": "41/10",
+      "psnr_linear": 28.093384318139076,
+      "psnr_ldmvfi": 30.589343824379963,
+      "ssim_linear": 0.8370195017536055,
+      "ssim_ldmvfi": 0.8469655074357006,
+      "lpips_linear": 0.09131140261888504,
+      "lpips_ldmvfi": 0.03920084610581398,
+      "runtime_ms": 3223.807861328125
+    },
+    {
+      "sequence": "41/11",
+      "psnr_linear": 27.80222830099637,
+      "psnr_ldmvfi": 30.17662955464397,
+      "ssim_linear": 0.8304445990097902,
+      "ssim_ldmvfi": 0.8410014319114748,
+      "lpips_linear": 0.09683944284915924,
+      "lpips_ldmvfi": 0.04388270154595375,
+      "runtime_ms": 3256.44677734375
+    },
+    {
+      "sequence": "41/12",
+      "psnr_linear": 27.468315465408416,
+      "psnr_ldmvfi": 29.638773048384266,
+      "ssim_linear": 0.8244328906065599,
+      "ssim_ldmvfi": 0.8352048039385743,
+      "lpips_linear": 0.10525766015052795,
+      "lpips_ldmvfi": 0.050413578748703,
+      "runtime_ms": 3252.837890625
+    },
+    {
+      "sequence": "41/13",
+      "psnr_linear": 27.98103837253437,
+      "psnr_ldmvfi": 30.51898914387761,
+      "ssim_linear": 0.8342296073196779,
+      "ssim_ldmvfi": 0.8458415504642155,
+      "lpips_linear": 0.09837998449802399,
+      "lpips_ldmvfi": 0.04107261821627617,
+      "runtime_ms": 3249.66357421875
+    },
+    {
+      "sequence": "41/14",
+      "psnr_linear": 28.08217271876917,
+      "psnr_ldmvfi": 30.60846577911998,
+      "ssim_linear": 0.836458662252852,
+      "ssim_ldmvfi": 0.8474715296594271,
+      "lpips_linear": 0.09803640842437744,
+      "lpips_ldmvfi": 0.040248945355415344,
+      "runtime_ms": 3219.86865234375
+    },
+    {
+      "sequence": "41/15",
+      "psnr_linear": 28.109425546293615,
+      "psnr_ldmvfi": 30.62293482209601,
+      "ssim_linear": 0.8366537855541244,
+      "ssim_ldmvfi": 0.848104859760802,
+      "lpips_linear": 0.09769793599843979,
+      "lpips_ldmvfi": 0.03996085003018379,
+      "runtime_ms": 3252.996826171875
+    },
+    {
+      "sequence": "41/16",
+      "psnr_linear": 28.11641350558798,
+      "psnr_ldmvfi": 30.564984948651027,
+      "ssim_linear": 0.8363748405200885,
+      "ssim_ldmvfi": 0.8474190809263197,
+      "lpips_linear": 0.0966791957616806,
+      "lpips_ldmvfi": 0.04062272980809212,
+      "runtime_ms": 3252.7158203125
+    },
+    {
+      "sequence": "41/17",
+      "psnr_linear": 28.102462638580555,
+      "psnr_ldmvfi": 30.516035400060847,
+      "ssim_linear": 0.8357395153427379,
+      "ssim_ldmvfi": 0.8462731778280239,
+      "lpips_linear": 0.09649944305419922,
+      "lpips_ldmvfi": 0.042109254747629166,
+      "runtime_ms": 3269.224853515625
+    },
+    {
+      "sequence": "41/18",
+      "psnr_linear": 28.266530497213452,
+      "psnr_ldmvfi": 30.752156477873662,
+      "ssim_linear": 0.8385635858830089,
+      "ssim_ldmvfi": 0.8471177075837111,
+      "lpips_linear": 0.09481293708086014,
+      "lpips_ldmvfi": 0.040311750024557114,
+      "runtime_ms": 3253.242431640625
+    },
+    {
+      "sequence": "41/19",
+      "psnr_linear": 28.247808318594863,
+      "psnr_ldmvfi": 30.797327446972783,
+      "ssim_linear": 0.8385507354756297,
+      "ssim_ldmvfi": 0.8472025918103941,
+      "lpips_linear": 0.0962100625038147,
+      "lpips_ldmvfi": 0.0407121405005455,
+      "runtime_ms": 3235.1435546875
+    },
+    {
+      "sequence": "41/2",
+      "psnr_linear": 27.93450400365462,
+      "psnr_ldmvfi": 30.226438591806012,
+      "ssim_linear": 0.8326226429003852,
+      "ssim_ldmvfi": 0.8442099028131441,
+      "lpips_linear": 0.0893157422542572,
+      "lpips_ldmvfi": 0.0419270321726799,
+      "runtime_ms": 3227.467529296875
+    },
+    {
+      "sequence": "41/20",
+      "psnr_linear": 28.246547362343755,
+      "psnr_ldmvfi": 30.77950207435178,
+      "ssim_linear": 0.8382911092576033,
+      "ssim_ldmvfi": 0.8462960627776996,
+      "lpips_linear": 0.09711261838674545,
+      "lpips_ldmvfi": 0.040728986263275146,
+      "runtime_ms": 3267.111083984375
+    },
+    {
+      "sequence": "41/21",
+      "psnr_linear": 28.26282974097817,
+      "psnr_ldmvfi": 30.756459676580587,
+      "ssim_linear": 0.8378371367269772,
+      "ssim_ldmvfi": 0.8460660746164533,
+      "lpips_linear": 0.09674110263586044,
+      "lpips_ldmvfi": 0.041474733501672745,
+      "runtime_ms": 3232.031494140625
+    },
+    {
+      "sequence": "41/22",
+      "psnr_linear": 28.23688198898846,
+      "psnr_ldmvfi": 30.764434145946538,
+      "ssim_linear": 0.837701380117657,
+      "ssim_ldmvfi": 0.8466976528416685,
+      "lpips_linear": 0.09646529704332352,
+      "lpips_ldmvfi": 0.04111335799098015,
+      "runtime_ms": 3236.09228515625
+    },
+    {
+      "sequence": "41/23",
+      "psnr_linear": 28.27350215169947,
+      "psnr_ldmvfi": 30.81638375384529,
+      "ssim_linear": 0.8375636533427827,
+      "ssim_ldmvfi": 0.8470769110400954,
+      "lpips_linear": 0.09691236168146133,
+      "lpips_ldmvfi": 0.04111732542514801,
+      "runtime_ms": 3284.512451171875
+    },
+    {
+      "sequence": "41/24",
+      "psnr_linear": 28.285433649386608,
+      "psnr_ldmvfi": 30.832248001073413,
+      "ssim_linear": 0.8381514821220583,
+      "ssim_ldmvfi": 0.8474581755806949,
+      "lpips_linear": 0.0964641347527504,
+      "lpips_ldmvfi": 0.04135846346616745,
+      "runtime_ms": 3262.279296875
+    },
+    {
+      "sequence": "41/25",
+      "psnr_linear": 28.294911180094896,
+      "psnr_ldmvfi": 30.858950248423792,
+      "ssim_linear": 0.838798445661741,
+      "ssim_ldmvfi": 0.8481431162141361,
+      "lpips_linear": 0.09482653439044952,
+      "lpips_ldmvfi": 0.04129498451948166,
+      "runtime_ms": 3273.407958984375
+    },
+    {
+      "sequence": "41/26",
+      "psnr_linear": 28.29219226202688,
+      "psnr_ldmvfi": 30.88609481842429,
+      "ssim_linear": 0.8393753046765599,
+      "ssim_ldmvfi": 0.8486180192292684,
+      "lpips_linear": 0.09405474364757538,
+      "lpips_ldmvfi": 0.04005176201462746,
+      "runtime_ms": 3260.139404296875
+    },
+    {
+      "sequence": "41/27",
+      "psnr_linear": 28.32256422442581,
+      "psnr_ldmvfi": 30.88234553564523,
+      "ssim_linear": 0.8396667438773591,
+      "ssim_ldmvfi": 0.8489580293917477,
+      "lpips_linear": 0.09389252960681915,
+      "lpips_ldmvfi": 0.0398162379860878,
+      "runtime_ms": 3281.08935546875
+    },
+    {
+      "sequence": "41/28",
+      "psnr_linear": 28.30157256382964,
+      "psnr_ldmvfi": 30.832414028335297,
+      "ssim_linear": 0.8396285924432618,
+      "ssim_ldmvfi": 0.8493200304997308,
+      "lpips_linear": 0.09432114660739899,
+      "lpips_ldmvfi": 0.040470756590366364,
+      "runtime_ms": 3269.30859375
+    },
+    {
+      "sequence": "41/29",
+      "psnr_linear": 28.20815255484917,
+      "psnr_ldmvfi": 30.726868578101264,
+      "ssim_linear": 0.8389723304658673,
+      "ssim_ldmvfi": 0.8488493925860872,
+      "lpips_linear": 0.09474289417266846,
+      "lpips_ldmvfi": 0.04099859297275543,
+      "runtime_ms": 3259.990966796875
+    },
+    {
+      "sequence": "41/3",
+      "psnr_linear": 27.998641580800864,
+      "psnr_ldmvfi": 30.358987553337656,
+      "ssim_linear": 0.8334834351887025,
+      "ssim_ldmvfi": 0.8454393114665203,
+      "lpips_linear": 0.0933627337217331,
+      "lpips_ldmvfi": 0.04231142997741699,
+      "runtime_ms": 3283.583251953125
+    },
+    {
+      "sequence": "41/30",
+      "psnr_linear": 28.05612183536789,
+      "psnr_ldmvfi": 30.504485134982442,
+      "ssim_linear": 0.8364025048608955,
+      "ssim_ldmvfi": 0.8472915722113626,
+      "lpips_linear": 0.0957128256559372,
+      "lpips_ldmvfi": 0.042157698422670364,
+      "runtime_ms": 3284.62646484375
+    },
+    {
+      "sequence": "41/31",
+      "psnr_linear": 27.847783777824834,
+      "psnr_ldmvfi": 30.27900578361568,
+      "ssim_linear": 0.8327840209742194,
+      "ssim_ldmvfi": 0.8459654212479176,
+      "lpips_linear": 0.09779571741819382,
+      "lpips_ldmvfi": 0.04432103410363197,
+      "runtime_ms": 3272.951416015625
+    },
+    {
+      "sequence": "41/32",
+      "psnr_linear": 28.05632930570542,
+      "psnr_ldmvfi": 30.507760067102566,
+      "ssim_linear": 0.8363250165611671,
+      "ssim_ldmvfi": 0.847672942680361,
+      "lpips_linear": 0.092938631772995,
+      "lpips_ldmvfi": 0.041641589254140854,
+      "runtime_ms": 3265.3955078125
+    },
+    {
+      "sequence": "41/33",
+      "psnr_linear": 28.24324746629126,
+      "psnr_ldmvfi": 30.77676733991309,
+      "ssim_linear": 0.8385566754866294,
+      "ssim_ldmvfi": 0.8480244392221215,
+      "lpips_linear": 0.08928409963846207,
+      "lpips_ldmvfi": 0.038335561752319336,
+      "runtime_ms": 3267.961669921875
+    },
+    {
+      "sequence": "41/34",
+      "psnr_linear": 28.14139521841456,
+      "psnr_ldmvfi": 30.638944897843903,
+      "ssim_linear": 0.8363416316177972,
+      "ssim_ldmvfi": 0.845382820460039,
+      "lpips_linear": 0.09162459522485733,
+      "lpips_ldmvfi": 0.03975362330675125,
+      "runtime_ms": 3272.646484375
+    },
+    {
+      "sequence": "41/35",
+      "psnr_linear": 27.31432263905671,
+      "psnr_ldmvfi": 29.466046268902517,
+      "ssim_linear": 0.8225848668490628,
+      "ssim_ldmvfi": 0.8326379269621283,
+      "lpips_linear": 0.1059645414352417,
+      "lpips_ldmvfi": 0.05243648216128349,
+      "runtime_ms": 3277.871337890625
+    },
+    {
+      "sequence": "41/36",
+      "psnr_linear": 26.394771595570536,
+      "psnr_ldmvfi": 28.146370344354068,
+      "ssim_linear": 0.8072812918655329,
+      "ssim_ldmvfi": 0.8175879398626789,
+      "lpips_linear": 0.12303551286458969,
+      "lpips_ldmvfi": 0.06878448277711868,
+      "runtime_ms": 3256.224365234375
+    },
+    {
+      "sequence": "41/37",
+      "psnr_linear": 27.02814046156094,
+      "psnr_ldmvfi": 28.991260751904846,
+      "ssim_linear": 0.8177364015305365,
+      "ssim_ldmvfi": 0.8272622600099067,
+      "lpips_linear": 0.1130376085639,
+      "lpips_ldmvfi": 0.05833180621266365,
+      "runtime_ms": 3270.125732421875
+    },
+    {
+      "sequence": "41/38",
+      "psnr_linear": 27.752558593164167,
+      "psnr_ldmvfi": 29.96995198322835,
+      "ssim_linear": 0.8286215757516913,
+      "ssim_ldmvfi": 0.8383770747897415,
+      "lpips_linear": 0.1032257080078125,
+      "lpips_ldmvfi": 0.04740802198648453,
+      "runtime_ms": 3263.470458984375
+    },
+    {
+      "sequence": "41/39",
+      "psnr_linear": 28.327722630530264,
+      "psnr_ldmvfi": 30.72169859519424,
+      "ssim_linear": 0.8385465837475573,
+      "ssim_ldmvfi": 0.8481508010661792,
+      "lpips_linear": 0.09516871720552444,
+      "lpips_ldmvfi": 0.03925936669111252,
+      "runtime_ms": 3269.235595703125
+    },
+    {
+      "sequence": "41/4",
+      "psnr_linear": 27.93343623147633,
+      "psnr_ldmvfi": 30.379069465293796,
+      "ssim_linear": 0.8322391067467058,
+      "ssim_ldmvfi": 0.8454211834715597,
+      "lpips_linear": 0.09778647124767303,
+      "lpips_ldmvfi": 0.044220421463251114,
+      "runtime_ms": 3269.01953125
+    },
+    {
+      "sequence": "41/40",
+      "psnr_linear": 28.084355749637094,
+      "psnr_ldmvfi": 30.278701236148496,
+      "ssim_linear": 0.8365131776412841,
+      "ssim_ldmvfi": 0.8461710201785042,
+      "lpips_linear": 0.0980987548828125,
+      "lpips_ldmvfi": 0.04396325349807739,
+      "runtime_ms": 3277.469482421875
+    },
+    {
+      "sequence": "41/41",
+      "psnr_linear": 28.03076083787907,
+      "psnr_ldmvfi": 30.45162062011898,
+      "ssim_linear": 0.835211791925723,
+      "ssim_ldmvfi": 0.8481523368773685,
+      "lpips_linear": 0.09752883017063141,
+      "lpips_ldmvfi": 0.041967540979385376,
+      "runtime_ms": 3282.177001953125
+    },
+    {
+      "sequence": "41/42",
+      "psnr_linear": 28.198626008629695,
+      "psnr_ldmvfi": 30.727684597891912,
+      "ssim_linear": 0.8380380913519887,
+      "ssim_ldmvfi": 0.8498404633528526,
+      "lpips_linear": 0.09190931171178818,
+      "lpips_ldmvfi": 0.03847220912575722,
+      "runtime_ms": 3276.43896484375
+    },
+    {
+      "sequence": "41/43",
+      "psnr_linear": 28.27249113778075,
+      "psnr_ldmvfi": 30.89781699901645,
+      "ssim_linear": 0.8381559972951168,
+      "ssim_ldmvfi": 0.8486536952312091,
+      "lpips_linear": 0.08939561247825623,
+      "lpips_ldmvfi": 0.03620217740535736,
+      "runtime_ms": 3278.610107421875
+    },
+    {
+      "sequence": "41/44",
+      "psnr_linear": 27.78760089763692,
+      "psnr_ldmvfi": 30.26986887669939,
+      "ssim_linear": 0.8302160933782523,
+      "ssim_ldmvfi": 0.8404669269332157,
+      "lpips_linear": 0.09706759452819824,
+      "lpips_ldmvfi": 0.04249505326151848,
+      "runtime_ms": 3277.198486328125
+    },
+    {
+      "sequence": "41/45",
+      "psnr_linear": 28.258011184755908,
+      "psnr_ldmvfi": 30.95749957668764,
+      "ssim_linear": 0.8399247803404548,
+      "ssim_ldmvfi": 0.8494984458643726,
+      "lpips_linear": 0.08971303701400757,
+      "lpips_ldmvfi": 0.03633647784590721,
+      "runtime_ms": 3261.697509765625
+    },
+    {
+      "sequence": "41/46",
+      "psnr_linear": 27.992690591892007,
+      "psnr_ldmvfi": 30.427017781080625,
+      "ssim_linear": 0.8372447899554913,
+      "ssim_ldmvfi": 0.8483585423931568,
+      "lpips_linear": 0.09487995505332947,
+      "lpips_ldmvfi": 0.04245172441005707,
+      "runtime_ms": 3272.22119140625
+    },
+    {
+      "sequence": "41/47",
+      "psnr_linear": 28.02975006759109,
+      "psnr_ldmvfi": 30.35818731185628,
+      "ssim_linear": 0.8385798114257575,
+      "ssim_ldmvfi": 0.8479678533422472,
+      "lpips_linear": 0.093673937022686,
+      "lpips_ldmvfi": 0.042711760848760605,
+      "runtime_ms": 3246.08447265625
+    },
+    {
+      "sequence": "41/48",
+      "psnr_linear": 27.991541033104504,
+      "psnr_ldmvfi": 30.152580287782257,
+      "ssim_linear": 0.8383946200731002,
+      "ssim_ldmvfi": 0.8464998617098146,
+      "lpips_linear": 0.09344005584716797,
+      "lpips_ldmvfi": 0.044174954295158386,
+      "runtime_ms": 3265.911865234375
+    },
+    {
+      "sequence": "41/49",
+      "psnr_linear": 27.871769624779432,
+      "psnr_ldmvfi": 29.959300661002942,
+      "ssim_linear": 0.8363140097287466,
+      "ssim_ldmvfi": 0.8446004770477797,
+      "lpips_linear": 0.09355297684669495,
+      "lpips_ldmvfi": 0.04551803693175316,
+      "runtime_ms": 3259.426513671875
+    },
+    {
+      "sequence": "41/5",
+      "psnr_linear": 27.932006613179958,
+      "psnr_ldmvfi": 30.395310116949315,
+      "ssim_linear": 0.8320840427226927,
+      "ssim_ldmvfi": 0.8452039880034327,
+      "lpips_linear": 0.09918030351400375,
+      "lpips_ldmvfi": 0.0449010469019413,
+      "runtime_ms": 3252.05078125
+    },
+    {
+      "sequence": "41/50",
+      "psnr_linear": 28.382110731759926,
+      "psnr_ldmvfi": 31.02288476757941,
+      "ssim_linear": 0.8420977949450513,
+      "ssim_ldmvfi": 0.8511019677183254,
+      "lpips_linear": 0.084903284907341,
+      "lpips_ldmvfi": 0.033980779349803925,
+      "runtime_ms": 3247.29296875
+    },
+    {
+      "sequence": "41/51",
+      "psnr_linear": 27.658196091110973,
+      "psnr_ldmvfi": 29.900045796058897,
+      "ssim_linear": 0.8292178287012248,
+      "ssim_ldmvfi": 0.8380859417480274,
+      "lpips_linear": 0.09660893678665161,
+      "lpips_ldmvfi": 0.04609132558107376,
+      "runtime_ms": 3261.987060546875
+    },
+    {
+      "sequence": "41/52",
+      "psnr_linear": 27.993655210842707,
+      "psnr_ldmvfi": 30.440769172183572,
+      "ssim_linear": 0.8352378982603362,
+      "ssim_ldmvfi": 0.8439643215138016,
+      "lpips_linear": 0.09052561223506927,
+      "lpips_ldmvfi": 0.04060545563697815,
+      "runtime_ms": 3263.348876953125
+    },
+    {
+      "sequence": "41/53",
+      "psnr_linear": 28.292263446808164,
+      "psnr_ldmvfi": 30.94035474221716,
+      "ssim_linear": 0.8402946994800532,
+      "ssim_ldmvfi": 0.8494769402895664,
+      "lpips_linear": 0.08430720865726471,
+      "lpips_ldmvfi": 0.035608187317848206,
+      "runtime_ms": 3281.1640625
+    },
+    {
+      "sequence": "41/54",
+      "psnr_linear": 28.29139692881947,
+      "psnr_ldmvfi": 31.058517295801032,
+      "ssim_linear": 0.8401246581953145,
+      "ssim_ldmvfi": 0.8509552655917938,
+      "lpips_linear": 0.0832875669002533,
+      "lpips_ldmvfi": 0.034209366887807846,
+      "runtime_ms": 3271.160400390625
+    },
+    {
+      "sequence": "41/55",
+      "psnr_linear": 27.843257183476624,
+      "psnr_ldmvfi": 30.625810941578195,
+      "ssim_linear": 0.8334723392291953,
+      "ssim_ldmvfi": 0.8474915061936446,
+      "lpips_linear": 0.09175112843513489,
+      "lpips_ldmvfi": 0.0379045233130455,
+      "runtime_ms": 3267.862060546875
+    },
+    {
+      "sequence": "41/56",
+      "psnr_linear": 26.946300329755818,
+      "psnr_ldmvfi": 29.36170447202324,
+      "ssim_linear": 0.8219415365838184,
+      "ssim_ldmvfi": 0.8367899044925052,
+      "lpips_linear": 0.10663357377052307,
+      "lpips_ldmvfi": 0.051037389785051346,
+      "runtime_ms": 3264.885986328125
+    },
+    {
+      "sequence": "41/57",
+      "psnr_linear": 27.63624784781674,
+      "psnr_ldmvfi": 30.150162150250935,
+      "ssim_linear": 0.8291860462176253,
+      "ssim_ldmvfi": 0.842201844157415,
+      "lpips_linear": 0.09528758376836777,
+      "lpips_ldmvfi": 0.043653689324855804,
+      "runtime_ms": 3273.3505859375
+    },
+    {
+      "sequence": "41/58",
+      "psnr_linear": 28.30842849925602,
+      "psnr_ldmvfi": 30.976658002436363,
+      "ssim_linear": 0.8355810126108572,
+      "ssim_ldmvfi": 0.8461674989432543,
+      "lpips_linear": 0.08545039594173431,
+      "lpips_ldmvfi": 0.03649548813700676,
+      "runtime_ms": 3274.119140625
+    },
+    {
+      "sequence": "41/59",
+      "psnr_linear": 28.170335287310312,
+      "psnr_ldmvfi": 30.421830871169988,
+      "ssim_linear": 0.8322580139460385,
+      "ssim_ldmvfi": 0.8399644962122971,
+      "lpips_linear": 0.08877452462911606,
+      "lpips_ldmvfi": 0.041491951793432236,
+      "runtime_ms": 3294.27294921875
+    },
+    {
+      "sequence": "41/6",
+      "psnr_linear": 27.905332394246894,
+      "psnr_ldmvfi": 30.32317072727405,
+      "ssim_linear": 0.831513211634121,
+      "ssim_ldmvfi": 0.8443601673812399,
+      "lpips_linear": 0.09880770742893219,
+      "lpips_ldmvfi": 0.04357501119375229,
+      "runtime_ms": 3269.41650390625
+    },
+    {
+      "sequence": "41/60",
+      "psnr_linear": 26.359865635246507,
+      "psnr_ldmvfi": 27.949477902776287,
+      "ssim_linear": 0.8097732593227617,
+      "ssim_ldmvfi": 0.8188330463187011,
+      "lpips_linear": 0.12063893675804138,
+      "lpips_ldmvfi": 0.0708051472902298,
+      "runtime_ms": 3272.727783203125
+    },
+    {
+      "sequence": "41/61",
+      "psnr_linear": 24.460250824149455,
+      "psnr_ldmvfi": 25.56479080325547,
+      "ssim_linear": 0.7822185449022913,
+      "ssim_ldmvfi": 0.7925673136071726,
+      "lpips_linear": 0.1603003293275833,
+      "lpips_ldmvfi": 0.11026529222726822,
+      "runtime_ms": 3266.71826171875
+    },
+    {
+      "sequence": "41/62",
+      "psnr_linear": 25.156540562454044,
+      "psnr_ldmvfi": 26.400591268776314,
+      "ssim_linear": 0.7913247373236084,
+      "ssim_ldmvfi": 0.8009955468547014,
+      "lpips_linear": 0.14690275490283966,
+      "lpips_ldmvfi": 0.09621646255254745,
+      "runtime_ms": 3302.57861328125
+    },
+    {
+      "sequence": "41/63",
+      "psnr_linear": 26.370758332980042,
+      "psnr_ldmvfi": 27.894289057660558,
+      "ssim_linear": 0.8080302074021531,
+      "ssim_ldmvfi": 0.816726035838324,
+      "lpips_linear": 0.12528111040592194,
+      "lpips_ldmvfi": 0.07452214509248734,
+      "runtime_ms": 3264.5947265625
+    },
+    {
+      "sequence": "41/64",
+      "psnr_linear": 28.044560863853548,
+      "psnr_ldmvfi": 30.18311781325029,
+      "ssim_linear": 0.8287912404881378,
+      "ssim_ldmvfi": 0.8361654975132261,
+      "lpips_linear": 0.09803593158721924,
+      "lpips_ldmvfi": 0.04664287343621254,
+      "runtime_ms": 3279.502685546875
+    },
+    {
+      "sequence": "41/65",
+      "psnr_linear": 28.15326251021395,
+      "psnr_ldmvfi": 30.619937178203784,
+      "ssim_linear": 0.8332336845821499,
+      "ssim_ldmvfi": 0.8423359882445549,
+      "lpips_linear": 0.09712445735931396,
+      "lpips_ldmvfi": 0.04125198721885681,
+      "runtime_ms": 3277.923095703125
+    },
+    {
+      "sequence": "41/66",
+      "psnr_linear": 26.543608122373637,
+      "psnr_ldmvfi": 28.746618284531785,
+      "ssim_linear": 0.8160125182332152,
+      "ssim_ldmvfi": 0.8295168731361108,
+      "lpips_linear": 0.12599849700927734,
+      "lpips_ldmvfi": 0.06275603175163269,
+      "runtime_ms": 3275.237548828125
+    },
+    {
+      "sequence": "41/67",
+      "psnr_linear": 26.920250481014026,
+      "psnr_ldmvfi": 28.917738827485927,
+      "ssim_linear": 0.8200394478478819,
+      "ssim_ldmvfi": 0.8316582098016366,
+      "lpips_linear": 0.1206546202301979,
+      "lpips_ldmvfi": 0.06061877682805061,
+      "runtime_ms": 3256.49462890625
+    },
+    {
+      "sequence": "41/68",
+      "psnr_linear": 27.42231960608713,
+      "psnr_ldmvfi": 29.479067606017235,
+      "ssim_linear": 0.8267562744036417,
+      "ssim_ldmvfi": 0.8363243952244043,
+      "lpips_linear": 0.11140145361423492,
+      "lpips_ldmvfi": 0.053903136402368546,
+      "runtime_ms": 3279.10498046875
+    },
+    {
+      "sequence": "41/69",
+      "psnr_linear": 28.15526032034289,
+      "psnr_ldmvfi": 30.28412951131567,
+      "ssim_linear": 0.8355297524898049,
+      "ssim_ldmvfi": 0.8411407044302068,
+      "lpips_linear": 0.09769827127456665,
+      "lpips_ldmvfi": 0.04489315301179886,
+      "runtime_ms": 3272.624755859375
+    },
+    {
+      "sequence": "41/7",
+      "psnr_linear": 27.86102106392104,
+      "psnr_ldmvfi": 30.24330714614866,
+      "ssim_linear": 0.8313362432009508,
+      "ssim_ldmvfi": 0.8443001836959665,
+      "lpips_linear": 0.09857205301523209,
+      "lpips_ldmvfi": 0.042811278253793716,
+      "runtime_ms": 3280.826171875
+    },
+    {
+      "sequence": "41/70",
+      "psnr_linear": 28.858700263371905,
+      "psnr_ldmvfi": 31.257503106679422,
+      "ssim_linear": 0.8412296464366751,
+      "ssim_ldmvfi": 0.8448584069242396,
+      "lpips_linear": 0.08486047387123108,
+      "lpips_ldmvfi": 0.034462276846170425,
+      "runtime_ms": 3274.1201171875
+    },
+    {
+      "sequence": "41/71",
+      "psnr_linear": 28.35192441831058,
+      "psnr_ldmvfi": 30.650485060990192,
+      "ssim_linear": 0.8344664182230769,
+      "ssim_ldmvfi": 0.8401395508142349,
+      "lpips_linear": 0.09145332127809525,
+      "lpips_ldmvfi": 0.04073546081781387,
+      "runtime_ms": 3290.8271484375
+    },
+    {
+      "sequence": "41/72",
+      "psnr_linear": 28.642821440003303,
+      "psnr_ldmvfi": 31.090808855505692,
+      "ssim_linear": 0.8395440979771327,
+      "ssim_ldmvfi": 0.8445891478906106,
+      "lpips_linear": 0.08579593151807785,
+      "lpips_ldmvfi": 0.03728838264942169,
+      "runtime_ms": 3241.59326171875
+    },
+    {
+      "sequence": "41/73",
+      "psnr_linear": 28.772930604901767,
+      "psnr_ldmvfi": 31.255609521590273,
+      "ssim_linear": 0.8408415604745118,
+      "ssim_ldmvfi": 0.8458027580474644,
+      "lpips_linear": 0.08394813537597656,
+      "lpips_ldmvfi": 0.03625281900167465,
+      "runtime_ms": 3212.63671875
+    },
+    {
+      "sequence": "41/74",
+      "psnr_linear": 28.815579262798767,
+      "psnr_ldmvfi": 31.29003292777262,
+      "ssim_linear": 0.8393053424361995,
+      "ssim_ldmvfi": 0.8444128412301487,
+      "lpips_linear": 0.08311988413333893,
+      "lpips_ldmvfi": 0.03554969280958176,
+      "runtime_ms": 3204.301025390625
+    },
+    {
+      "sequence": "41/75",
+      "psnr_linear": 28.735838837379685,
+      "psnr_ldmvfi": 31.258247836754663,
+      "ssim_linear": 0.8385307268918614,
+      "ssim_ldmvfi": 0.8446443598835375,
+      "lpips_linear": 0.08331958949565887,
+      "lpips_ldmvfi": 0.03514616936445236,
+      "runtime_ms": 3213.922119140625
+    },
+    {
+      "sequence": "41/76",
+      "psnr_linear": 28.701625108624278,
+      "psnr_ldmvfi": 31.007891942129795,
+      "ssim_linear": 0.8405779637732654,
+      "ssim_ldmvfi": 0.8450044995434457,
+      "lpips_linear": 0.08270775526762009,
+      "lpips_ldmvfi": 0.0374373123049736,
+      "runtime_ms": 3259.284912109375
+    },
+    {
+      "sequence": "41/77",
+      "psnr_linear": 28.934023182367675,
+      "psnr_ldmvfi": 31.368391792642637,
+      "ssim_linear": 0.8435960675138808,
+      "ssim_ldmvfi": 0.8475344372594891,
+      "lpips_linear": 0.07724419236183167,
+      "lpips_ldmvfi": 0.03361153602600098,
+      "runtime_ms": 3208.568115234375
+    },
+    {
+      "sequence": "41/78",
+      "psnr_linear": 28.924924667294498,
+      "psnr_ldmvfi": 31.38971383335552,
+      "ssim_linear": 0.8425651846938876,
+      "ssim_ldmvfi": 0.8467847582971263,
+      "lpips_linear": 0.07646876573562622,
+      "lpips_ldmvfi": 0.034022167325019836,
+      "runtime_ms": 3207.374267578125
+    },
+    {
+      "sequence": "41/79",
+      "psnr_linear": 28.616852060105785,
+      "psnr_ldmvfi": 31.043657110973744,
+      "ssim_linear": 0.8384290847027674,
+      "ssim_ldmvfi": 0.8435392985383824,
+      "lpips_linear": 0.08104871213436127,
+      "lpips_ldmvfi": 0.0370156392455101,
+      "runtime_ms": 3212.5830078125
+    },
+    {
+      "sequence": "41/8",
+      "psnr_linear": 28.027235817735857,
+      "psnr_ldmvfi": 30.476006827826435,
+      "ssim_linear": 0.8348145434388216,
+      "ssim_ldmvfi": 0.8460988134647719,
+      "lpips_linear": 0.09509758651256561,
+      "lpips_ldmvfi": 0.039972249418497086,
+      "runtime_ms": 3224.15771484375
+    },
+    {
+      "sequence": "41/80",
+      "psnr_linear": 27.310127847484015,
+      "psnr_ldmvfi": 29.29825083357067,
+      "ssim_linear": 0.8229683091572338,
+      "ssim_ldmvfi": 0.8306449674123675,
+      "lpips_linear": 0.10498428344726562,
+      "lpips_ldmvfi": 0.055652469396591187,
+      "runtime_ms": 3214.3349609375
+    },
+    {
+      "sequence": "41/81",
+      "psnr_linear": 27.785473884997586,
+      "psnr_ldmvfi": 30.024017985545587,
+      "ssim_linear": 0.8303050294144388,
+      "ssim_ldmvfi": 0.83737302427399,
+      "lpips_linear": 0.10014687478542328,
+      "lpips_ldmvfi": 0.04827606678009033,
+      "runtime_ms": 3216.84912109375
+    },
+    {
+      "sequence": "41/82",
+      "psnr_linear": 28.23115003921655,
+      "psnr_ldmvfi": 30.285216035419285,
+      "ssim_linear": 0.8358392808133129,
+      "ssim_ldmvfi": 0.8402642077674254,
+      "lpips_linear": 0.09408969432115555,
+      "lpips_ldmvfi": 0.045487672090530396,
+      "runtime_ms": 3217.359375
+    },
+    {
+      "sequence": "41/83",
+      "psnr_linear": 28.494387440728296,
+      "psnr_ldmvfi": 30.51507947298241,
+      "ssim_linear": 0.8389567784085967,
+      "ssim_ldmvfi": 0.8421443884164418,
+      "lpips_linear": 0.0882837176322937,
+      "lpips_ldmvfi": 0.04266496002674103,
+      "runtime_ms": 3216.263427734375
+    },
+    {
+      "sequence": "41/84",
+      "psnr_linear": 28.762493454924257,
+      "psnr_ldmvfi": 30.683753380581592,
+      "ssim_linear": 0.8414210903312656,
+      "ssim_ldmvfi": 0.8432713906218376,
+      "lpips_linear": 0.0826391875743866,
+      "lpips_ldmvfi": 0.04112416133284569,
+      "runtime_ms": 3228.07568359375
+    },
+    {
+      "sequence": "41/85",
+      "psnr_linear": 28.962488885652927,
+      "psnr_ldmvfi": 31.612916656205368,
+      "ssim_linear": 0.8477098871133478,
+      "ssim_ldmvfi": 0.8558823647596148,
+      "lpips_linear": 0.08108310401439667,
+      "lpips_ldmvfi": 0.03257792815566063,
+      "runtime_ms": 3234.347900390625
+    },
+    {
+      "sequence": "41/86",
+      "psnr_linear": 28.622168284445717,
+      "psnr_ldmvfi": 30.651138263022716,
+      "ssim_linear": 0.8466430052552267,
+      "ssim_ldmvfi": 0.8499264923904274,
+      "lpips_linear": 0.08459701389074326,
+      "lpips_ldmvfi": 0.04273175075650215,
+      "runtime_ms": 3230.874267578125
+    },
+    {
+      "sequence": "41/87",
+      "psnr_linear": 28.160040203864742,
+      "psnr_ldmvfi": 29.455472572820792,
+      "ssim_linear": 0.8389301271896775,
+      "ssim_ldmvfi": 0.8353576395649172,
+      "lpips_linear": 0.0907490998506546,
+      "lpips_ldmvfi": 0.05649755522608757,
+      "runtime_ms": 3206.1943359375
+    },
+    {
+      "sequence": "41/88",
+      "psnr_linear": 27.87971844262534,
+      "psnr_ldmvfi": 28.868988561460732,
+      "ssim_linear": 0.8331661791506741,
+      "ssim_ldmvfi": 0.828874948052408,
+      "lpips_linear": 0.09405495971441269,
+      "lpips_ldmvfi": 0.06347769498825073,
+      "runtime_ms": 3215.3017578125
+    },
+    {
+      "sequence": "41/89",
+      "psnr_linear": 27.586317746162187,
+      "psnr_ldmvfi": 28.309464487119847,
+      "ssim_linear": 0.8281172372124325,
+      "ssim_ldmvfi": 0.8232526257646656,
+      "lpips_linear": 0.09661022573709488,
+      "lpips_ldmvfi": 0.07100210338830948,
+      "runtime_ms": 3212.31982421875
+    },
+    {
+      "sequence": "41/9",
+      "psnr_linear": 28.088595490547,
+      "psnr_ldmvfi": 30.54894115259275,
+      "ssim_linear": 0.8364581810672559,
+      "ssim_ldmvfi": 0.8469060951164713,
+      "lpips_linear": 0.09249407052993774,
+      "lpips_ldmvfi": 0.03948790952563286,
+      "runtime_ms": 3231.43017578125
+    },
+    {
+      "sequence": "41/90",
+      "psnr_linear": 28.21806513927617,
+      "psnr_ldmvfi": 28.934542659855595,
+      "ssim_linear": 0.8366055557829348,
+      "ssim_ldmvfi": 0.8306947206117407,
+      "lpips_linear": 0.0797983855009079,
+      "lpips_ldmvfi": 0.0607043020427227,
+      "runtime_ms": 3200.920654296875
+    },
+    {
+      "sequence": "41/91",
+      "psnr_linear": 27.776326054688262,
+      "psnr_ldmvfi": 29.640296271453476,
+      "ssim_linear": 0.8299403326889626,
+      "ssim_ldmvfi": 0.8373959915236684,
+      "lpips_linear": 0.082247294485569,
+      "lpips_ldmvfi": 0.051478832960128784,
+      "runtime_ms": 3227.572998046875
+    },
+    {
+      "sequence": "43/1",
+      "psnr_linear": 29.632049678288197,
+      "psnr_ldmvfi": 30.919480390760224,
+      "ssim_linear": 0.84263306594598,
+      "ssim_ldmvfi": 0.8378230470974887,
+      "lpips_linear": 0.045705728232860565,
+      "lpips_ldmvfi": 0.03098136931657791,
+      "runtime_ms": 3224.883544921875
+    },
+    {
+      "sequence": "43/10",
+      "psnr_linear": 28.79452781905927,
+      "psnr_ldmvfi": 29.36703858362392,
+      "ssim_linear": 0.8412207067569435,
+      "ssim_ldmvfi": 0.8354485593695872,
+      "lpips_linear": 0.0710022822022438,
+      "lpips_ldmvfi": 0.04593157023191452,
+      "runtime_ms": 3213.078125
+    },
+    {
+      "sequence": "43/11",
+      "psnr_linear": 30.294087327542965,
+      "psnr_ldmvfi": 30.987633368060436,
+      "ssim_linear": 0.850776238533621,
+      "ssim_ldmvfi": 0.8432816818131995,
+      "lpips_linear": 0.0560481883585453,
+      "lpips_ldmvfi": 0.03238512575626373,
+      "runtime_ms": 3205.891845703125
+    },
+    {
+      "sequence": "43/12",
+      "psnr_linear": 31.342642179441302,
+      "psnr_ldmvfi": 31.985061931629104,
+      "ssim_linear": 0.8560153335400648,
+      "ssim_ldmvfi": 0.8461766434399314,
+      "lpips_linear": 0.046194907277822495,
+      "lpips_ldmvfi": 0.025408629328012466,
+      "runtime_ms": 3225.3583984375
+    },
+    {
+      "sequence": "43/13",
+      "psnr_linear": 31.752066524275836,
+      "psnr_ldmvfi": 32.226225729853844,
+      "ssim_linear": 0.8571985933608505,
+      "ssim_ldmvfi": 0.8457798548871726,
+      "lpips_linear": 0.04202929884195328,
+      "lpips_ldmvfi": 0.02422080934047699,
+      "runtime_ms": 3207.082275390625
+    },
+    {
+      "sequence": "43/14",
+      "psnr_linear": 31.27481361201244,
+      "psnr_ldmvfi": 31.78044261590761,
+      "ssim_linear": 0.8554748345480455,
+      "ssim_ldmvfi": 0.8434434322948804,
+      "lpips_linear": 0.04557164013385773,
+      "lpips_ldmvfi": 0.028672968968749046,
+      "runtime_ms": 3215.487060546875
+    },
+    {
+      "sequence": "43/15",
+      "psnr_linear": 31.391302121789817,
+      "psnr_ldmvfi": 31.81713054607311,
+      "ssim_linear": 0.8554647722456181,
+      "ssim_ldmvfi": 0.8429633265637443,
+      "lpips_linear": 0.04601992294192314,
+      "lpips_ldmvfi": 0.028842855244874954,
+      "runtime_ms": 3199.78857421875
+    },
+    {
+      "sequence": "43/16",
+      "psnr_linear": 31.804447530250716,
+      "psnr_ldmvfi": 32.183419041311446,
+      "ssim_linear": 0.8575702484511861,
+      "ssim_ldmvfi": 0.8455366576677328,
+      "lpips_linear": 0.04422614350914955,
+      "lpips_ldmvfi": 0.02615768276154995,
+      "runtime_ms": 3230.099365234375
+    },
+    {
+      "sequence": "43/17",
+      "psnr_linear": 31.526405599689436,
+      "psnr_ldmvfi": 32.2236363062773,
+      "ssim_linear": 0.8567424326729892,
+      "ssim_ldmvfi": 0.8473957689261263,
+      "lpips_linear": 0.046988192945718765,
+      "lpips_ldmvfi": 0.025615816935896873,
+      "runtime_ms": 3222.70556640625
+    },
+    {
+      "sequence": "43/18",
+      "psnr_linear": 30.827756256296137,
+      "psnr_ldmvfi": 31.53428218572151,
+      "ssim_linear": 0.8528661921256756,
+      "ssim_ldmvfi": 0.8450319470747739,
+      "lpips_linear": 0.05244313180446625,
+      "lpips_ldmvfi": 0.030149739235639572,
+      "runtime_ms": 3220.56005859375
+    },
+    {
+      "sequence": "43/19",
+      "psnr_linear": 30.509118285140847,
+      "psnr_ldmvfi": 31.116021434230255,
+      "ssim_linear": 0.851487114805852,
+      "ssim_ldmvfi": 0.8437041137686508,
+      "lpips_linear": 0.05484982579946518,
+      "lpips_ldmvfi": 0.03318767622113228,
+      "runtime_ms": 3289.391845703125
+    },
+    {
+      "sequence": "43/2",
+      "psnr_linear": 30.42176994501048,
+      "psnr_ldmvfi": 30.70302661666657,
+      "ssim_linear": 0.8568104557796982,
+      "ssim_ldmvfi": 0.8446964136942207,
+      "lpips_linear": 0.04424593597650528,
+      "lpips_ldmvfi": 0.0350879542529583,
+      "runtime_ms": 3250.07080078125
+    },
+    {
+      "sequence": "43/20",
+      "psnr_linear": 30.69774430270683,
+      "psnr_ldmvfi": 31.320579668254865,
+      "ssim_linear": 0.8526111753399563,
+      "ssim_ldmvfi": 0.8448164211786682,
+      "lpips_linear": 0.0533570721745491,
+      "lpips_ldmvfi": 0.031513918191194534,
+      "runtime_ms": 3224.921142578125
+    },
+    {
+      "sequence": "43/21",
+      "psnr_linear": 31.879979383213733,
+      "psnr_ldmvfi": 32.46167895557648,
+      "ssim_linear": 0.861456056984991,
+      "ssim_ldmvfi": 0.8515316485600652,
+      "lpips_linear": 0.04298380762338638,
+      "lpips_ldmvfi": 0.023995157331228256,
+      "runtime_ms": 3299.50146484375
+    },
+    {
+      "sequence": "43/22",
+      "psnr_linear": 31.454130159761434,
+      "psnr_ldmvfi": 31.540881035576103,
+      "ssim_linear": 0.8622278579902233,
+      "ssim_ldmvfi": 0.8491424035348615,
+      "lpips_linear": 0.04505559802055359,
+      "lpips_ldmvfi": 0.03194040432572365,
+      "runtime_ms": 3224.06689453125
+    },
+    {
+      "sequence": "43/23",
+      "psnr_linear": 30.14210122293153,
+      "psnr_ldmvfi": 29.970493485240777,
+      "ssim_linear": 0.8565245170487678,
+      "ssim_ldmvfi": 0.8412039568366451,
+      "lpips_linear": 0.05573127791285515,
+      "lpips_ldmvfi": 0.04577905684709549,
+      "runtime_ms": 3250.509521484375
+    },
+    {
+      "sequence": "43/24",
+      "psnr_linear": 29.109436917164743,
+      "psnr_ldmvfi": 29.37064561534747,
+      "ssim_linear": 0.8499753506512313,
+      "ssim_ldmvfi": 0.8377304191920723,
+      "lpips_linear": 0.06657656282186508,
+      "lpips_ldmvfi": 0.051756419241428375,
+      "runtime_ms": 3225.62158203125
+    },
+    {
+      "sequence": "43/25",
+      "psnr_linear": 29.74400334655117,
+      "psnr_ldmvfi": 29.62111915062244,
+      "ssim_linear": 0.8541830456539579,
+      "ssim_ldmvfi": 0.8389711858382568,
+      "lpips_linear": 0.060275375843048096,
+      "lpips_ldmvfi": 0.04965941235423088,
+      "runtime_ms": 3248.310791015625
+    },
+    {
+      "sequence": "43/26",
+      "psnr_linear": 31.318356375292463,
+      "psnr_ldmvfi": 31.476064496510364,
+      "ssim_linear": 0.8629999035019426,
+      "ssim_ldmvfi": 0.8501204613114601,
+      "lpips_linear": 0.046471282839775085,
+      "lpips_ldmvfi": 0.032781414687633514,
+      "runtime_ms": 3236.1357421875
+    },
+    {
+      "sequence": "43/27",
+      "psnr_linear": 31.979509791046738,
+      "psnr_ldmvfi": 32.47625024715343,
+      "ssim_linear": 0.8641847364447116,
+      "ssim_ldmvfi": 0.8533352931304828,
+      "lpips_linear": 0.04153565689921379,
+      "lpips_ldmvfi": 0.02397829107940197,
+      "runtime_ms": 3229.084716796875
+    },
+    {
+      "sequence": "43/28",
+      "psnr_linear": 31.508129015896436,
+      "psnr_ldmvfi": 32.14807027894484,
+      "ssim_linear": 0.8596723652868455,
+      "ssim_ldmvfi": 0.8502829513006366,
+      "lpips_linear": 0.04547121375799179,
+      "lpips_ldmvfi": 0.025355147197842598,
+      "runtime_ms": 3224.25390625
+    },
+    {
+      "sequence": "43/29",
+      "psnr_linear": 30.523781229922726,
+      "psnr_ldmvfi": 31.12783511681755,
+      "ssim_linear": 0.851871211600054,
+      "ssim_ldmvfi": 0.8439016093491668,
+      "lpips_linear": 0.05372390151023865,
+      "lpips_ldmvfi": 0.0323265977203846,
+      "runtime_ms": 3224.88232421875
+    },
+    {
+      "sequence": "43/3",
+      "psnr_linear": 29.724289219639942,
+      "psnr_ldmvfi": 30.19919760934201,
+      "ssim_linear": 0.8565160232483277,
+      "ssim_ldmvfi": 0.8458603170584086,
+      "lpips_linear": 0.05407814681529999,
+      "lpips_ldmvfi": 0.04079275205731392,
+      "runtime_ms": 3272.630859375
+    },
+    {
+      "sequence": "43/30",
+      "psnr_linear": 31.23073862441956,
+      "psnr_ldmvfi": 31.870721345100467,
+      "ssim_linear": 0.858027789998164,
+      "ssim_ldmvfi": 0.8492459114376945,
+      "lpips_linear": 0.04628860205411911,
+      "lpips_ldmvfi": 0.026155345141887665,
+      "runtime_ms": 3244.189453125
+    },
+    {
+      "sequence": "43/31",
+      "psnr_linear": 31.678658211523214,
+      "psnr_ldmvfi": 32.32894459260051,
+      "ssim_linear": 0.8620100815802645,
+      "ssim_ldmvfi": 0.8520227111356965,
+      "lpips_linear": 0.04232405498623848,
+      "lpips_ldmvfi": 0.022935979068279266,
+      "runtime_ms": 3216.7392578125
+    },
+    {
+      "sequence": "43/32",
+      "psnr_linear": 31.801498573802576,
+      "psnr_ldmvfi": 32.44100907542347,
+      "ssim_linear": 0.8628998002557965,
+      "ssim_ldmvfi": 0.8521399375369723,
+      "lpips_linear": 0.04107260704040527,
+      "lpips_ldmvfi": 0.022325828671455383,
+      "runtime_ms": 3227.982421875
+    },
+    {
+      "sequence": "43/33",
+      "psnr_linear": 31.843488820150473,
+      "psnr_ldmvfi": 32.427004407686056,
+      "ssim_linear": 0.8617831881838626,
+      "ssim_ldmvfi": 0.851112675774354,
+      "lpips_linear": 0.041365500539541245,
+      "lpips_ldmvfi": 0.02331368625164032,
+      "runtime_ms": 3225.84814453125
+    },
+    {
+      "sequence": "43/34",
+      "psnr_linear": 31.82690386009153,
+      "psnr_ldmvfi": 32.33866127240156,
+      "ssim_linear": 0.8603499839052194,
+      "ssim_ldmvfi": 0.8492397819943825,
+      "lpips_linear": 0.04174470156431198,
+      "lpips_ldmvfi": 0.024460121989250183,
+      "runtime_ms": 3242.588134765625
+    },
+    {
+      "sequence": "43/35",
+      "psnr_linear": 31.866238518912585,
+      "psnr_ldmvfi": 32.373627122235405,
+      "ssim_linear": 0.8622993978054759,
+      "ssim_ldmvfi": 0.8509649663025652,
+      "lpips_linear": 0.0411297008395195,
+      "lpips_ldmvfi": 0.02437613345682621,
+      "runtime_ms": 3237.35693359375
+    },
+    {
+      "sequence": "43/36",
+      "psnr_linear": 31.893390327017144,
+      "psnr_ldmvfi": 32.34184311289784,
+      "ssim_linear": 0.8637322198456747,
+      "ssim_ldmvfi": 0.8520816628849963,
+      "lpips_linear": 0.0404997393488884,
+      "lpips_ldmvfi": 0.02457672730088234,
+      "runtime_ms": 3214.047119140625
+    },
+    {
+      "sequence": "43/37",
+      "psnr_linear": 31.86156513717429,
+      "psnr_ldmvfi": 32.204685198608104,
+      "ssim_linear": 0.8642193570751361,
+      "ssim_ldmvfi": 0.8523275892771073,
+      "lpips_linear": 0.04036925360560417,
+      "lpips_ldmvfi": 0.025285640731453896,
+      "runtime_ms": 3224.644287109375
+    },
+    {
+      "sequence": "43/38",
+      "psnr_linear": 31.725692331736354,
+      "psnr_ldmvfi": 31.99596969824601,
+      "ssim_linear": 0.8634194894716215,
+      "ssim_ldmvfi": 0.8509310750468498,
+      "lpips_linear": 0.041391026228666306,
+      "lpips_ldmvfi": 0.026570741087198257,
+      "runtime_ms": 3236.342529296875
+    },
+    {
+      "sequence": "43/39",
+      "psnr_linear": 31.607432465112836,
+      "psnr_ldmvfi": 31.80691412051305,
+      "ssim_linear": 0.8624792383621167,
+      "ssim_ldmvfi": 0.8494209736386152,
+      "lpips_linear": 0.04242633283138275,
+      "lpips_ldmvfi": 0.0282027255743742,
+      "runtime_ms": 3233.39794921875
+    },
+    {
+      "sequence": "43/4",
+      "psnr_linear": 28.33980423214628,
+      "psnr_ldmvfi": 28.949134116777103,
+      "ssim_linear": 0.8476637138508148,
+      "ssim_ldmvfi": 0.837995590339012,
+      "lpips_linear": 0.07056232541799545,
+      "lpips_ldmvfi": 0.05431240797042847,
+      "runtime_ms": 3248.672119140625
+    },
+    {
+      "sequence": "43/40",
+      "psnr_linear": 31.660918051658005,
+      "psnr_ldmvfi": 31.847228898038363,
+      "ssim_linear": 0.8625112023344551,
+      "ssim_ldmvfi": 0.8495283137657026,
+      "lpips_linear": 0.041988324373960495,
+      "lpips_ldmvfi": 0.02790062502026558,
+      "runtime_ms": 3223.233154296875
+    },
+    {
+      "sequence": "43/41",
+      "psnr_linear": 31.632942074235558,
+      "psnr_ldmvfi": 31.737925844980737,
+      "ssim_linear": 0.8614915922051959,
+      "ssim_ldmvfi": 0.8480115748124701,
+      "lpips_linear": 0.04229867458343506,
+      "lpips_ldmvfi": 0.02912343107163906,
+      "runtime_ms": 3224.673583984375
+    },
+    {
+      "sequence": "43/42",
+      "psnr_linear": 31.517608728327914,
+      "psnr_ldmvfi": 31.43930452612623,
+      "ssim_linear": 0.8597687462877369,
+      "ssim_ldmvfi": 0.8452805631435089,
+      "lpips_linear": 0.04363434016704559,
+      "lpips_ldmvfi": 0.03205885365605354,
+      "runtime_ms": 3217.065185546875
+    },
+    {
+      "sequence": "43/43",
+      "psnr_linear": 31.264581499379567,
+      "psnr_ldmvfi": 31.543367369826797,
+      "ssim_linear": 0.8570012412778745,
+      "ssim_ldmvfi": 0.8458038597014145,
+      "lpips_linear": 0.045897357165813446,
+      "lpips_ldmvfi": 0.031773462891578674,
+      "runtime_ms": 3241.3046875
+    },
+    {
+      "sequence": "43/44",
+      "psnr_linear": 31.798113717716046,
+      "psnr_ldmvfi": 31.7820391294188,
+      "ssim_linear": 0.8589812387542409,
+      "ssim_ldmvfi": 0.8452597200229987,
+      "lpips_linear": 0.04252110421657562,
+      "lpips_ldmvfi": 0.029926156625151634,
+      "runtime_ms": 3241.6572265625
+    },
+    {
+      "sequence": "43/45",
+      "psnr_linear": 31.973469459290584,
+      "psnr_ldmvfi": 32.3970064342589,
+      "ssim_linear": 0.8591115776183157,
+      "ssim_ldmvfi": 0.8471889953165445,
+      "lpips_linear": 0.04194148629903793,
+      "lpips_ldmvfi": 0.023997914046049118,
+      "runtime_ms": 3231.167724609375
+    },
+    {
+      "sequence": "43/46",
+      "psnr_linear": 31.39461005422584,
+      "psnr_ldmvfi": 31.99098020191956,
+      "ssim_linear": 0.8543039550522735,
+      "ssim_ldmvfi": 0.8440153038817296,
+      "lpips_linear": 0.048100534826517105,
+      "lpips_ldmvfi": 0.02573114074766636,
+      "runtime_ms": 3241.668212890625
+    },
+    {
+      "sequence": "43/47",
+      "psnr_linear": 30.062889767177403,
+      "psnr_ldmvfi": 30.682519215987213,
+      "ssim_linear": 0.8447938373775177,
+      "ssim_ldmvfi": 0.8361863040718874,
+      "lpips_linear": 0.06083618104457855,
+      "lpips_ldmvfi": 0.035931847989559174,
+      "runtime_ms": 3257.759521484375
+    },
+    {
+      "sequence": "43/48",
+      "psnr_linear": 28.48124258608474,
+      "psnr_ldmvfi": 29.052273527902983,
+      "ssim_linear": 0.8320465163153545,
+      "ssim_ldmvfi": 0.8247858516125403,
+      "lpips_linear": 0.07804088294506073,
+      "lpips_ldmvfi": 0.05155947804450989,
+      "runtime_ms": 3236.457275390625
+    },
+    {
+      "sequence": "43/49",
+      "psnr_linear": 29.80033061513221,
+      "psnr_ldmvfi": 30.432822504474824,
+      "ssim_linear": 0.8425371858977564,
+      "ssim_ldmvfi": 0.8338202538182854,
+      "lpips_linear": 0.06278680264949799,
+      "lpips_ldmvfi": 0.038714002817869186,
+      "runtime_ms": 3255.995849609375
+    },
+    {
+      "sequence": "43/5",
+      "psnr_linear": 28.823354102990013,
+      "psnr_ldmvfi": 29.05950468171448,
+      "ssim_linear": 0.8506293668973609,
+      "ssim_ldmvfi": 0.8383192544127569,
+      "lpips_linear": 0.06561967730522156,
+      "lpips_ldmvfi": 0.0534304603934288,
+      "runtime_ms": 3209.841552734375
+    },
+    {
+      "sequence": "43/50",
+      "psnr_linear": 31.48562935520671,
+      "psnr_ldmvfi": 32.0845279678835,
+      "ssim_linear": 0.8545633027998494,
+      "ssim_ldmvfi": 0.8435830120097242,
+      "lpips_linear": 0.04660921171307564,
+      "lpips_ldmvfi": 0.026413969695568085,
+      "runtime_ms": 3233.6748046875
+    },
+    {
+      "sequence": "43/51",
+      "psnr_linear": 32.05424616309535,
+      "psnr_ldmvfi": 32.291865966417824,
+      "ssim_linear": 0.859403533738292,
+      "ssim_ldmvfi": 0.8455409874935355,
+      "lpips_linear": 0.04089255630970001,
+      "lpips_ldmvfi": 0.02592405676841736,
+      "runtime_ms": 3210.8662109375
+    },
+    {
+      "sequence": "43/52",
+      "psnr_linear": 31.127178801423167,
+      "psnr_ldmvfi": 31.331308541139855,
+      "ssim_linear": 0.8564704233939091,
+      "ssim_ldmvfi": 0.8423487610403634,
+      "lpips_linear": 0.047669194638729095,
+      "lpips_ldmvfi": 0.03417036682367325,
+      "runtime_ms": 3330.0107421875
+    },
+    {
+      "sequence": "43/53",
+      "psnr_linear": 29.70098199746755,
+      "psnr_ldmvfi": 31.345617317596464,
+      "ssim_linear": 0.8490363820204528,
+      "ssim_ldmvfi": 0.8426884802803686,
+      "lpips_linear": 0.06030188128352165,
+      "lpips_ldmvfi": 0.03363960236310959,
+      "runtime_ms": 3329.989990234375
+    },
+    {
+      "sequence": "43/54",
+      "psnr_linear": 31.1329727984233,
+      "psnr_ldmvfi": 30.17368193238644,
+      "ssim_linear": 0.8579343355321717,
+      "ssim_ldmvfi": 0.834851642295869,
+      "lpips_linear": 0.047120582312345505,
+      "lpips_ldmvfi": 0.044139500707387924,
+      "runtime_ms": 3283.20263671875
+    },
+    {
+      "sequence": "43/55",
+      "psnr_linear": 32.003092730632844,
+      "psnr_ldmvfi": 32.11406594203936,
+      "ssim_linear": 0.8626153729446804,
+      "ssim_ldmvfi": 0.8477449832494148,
+      "lpips_linear": 0.04023798555135727,
+      "lpips_ldmvfi": 0.02626015990972519,
+      "runtime_ms": 3289.0458984375
+    },
+    {
+      "sequence": "43/56",
+      "psnr_linear": 31.874125631954378,
+      "psnr_ldmvfi": 32.418741691649316,
+      "ssim_linear": 0.8612532235184786,
+      "ssim_ldmvfi": 0.8491909631181199,
+      "lpips_linear": 0.041801534593105316,
+      "lpips_ldmvfi": 0.022602085024118423,
+      "runtime_ms": 3276.022216796875
+    },
+    {
+      "sequence": "43/57",
+      "psnr_linear": 30.99642559856623,
+      "psnr_ldmvfi": 31.601428362144578,
+      "ssim_linear": 0.8547230344623192,
+      "ssim_ldmvfi": 0.843577835477142,
+      "lpips_linear": 0.049279842525720596,
+      "lpips_ldmvfi": 0.027935054153203964,
+      "runtime_ms": 3271.81005859375
+    },
+    {
+      "sequence": "43/58",
+      "psnr_linear": 30.135143218225878,
+      "psnr_ldmvfi": 30.726995685166834,
+      "ssim_linear": 0.8479188531229344,
+      "ssim_ldmvfi": 0.8376233127941167,
+      "lpips_linear": 0.05712443217635155,
+      "lpips_ldmvfi": 0.03469252213835716,
+      "runtime_ms": 3295.845947265625
+    },
+    {
+      "sequence": "43/59",
+      "psnr_linear": 31.89079735839472,
+      "psnr_ldmvfi": 32.37432821836701,
+      "ssim_linear": 0.8631526734382824,
+      "ssim_ldmvfi": 0.8500357550194769,
+      "lpips_linear": 0.04065397381782532,
+      "lpips_ldmvfi": 0.021840279921889305,
+      "runtime_ms": 3272.60791015625
+    },
+    {
+      "sequence": "43/6",
+      "psnr_linear": 30.78895630552688,
+      "psnr_ldmvfi": 30.78867583429849,
+      "ssim_linear": 0.8608843734436897,
+      "ssim_ldmvfi": 0.8480922646403227,
+      "lpips_linear": 0.04801006242632866,
+      "lpips_ldmvfi": 0.036916933953762054,
+      "runtime_ms": 3269.9443359375
+    },
+    {
+      "sequence": "43/60",
+      "psnr_linear": 32.04581153633436,
+      "psnr_ldmvfi": 32.154333893194625,
+      "ssim_linear": 0.8667419946972288,
+      "ssim_ldmvfi": 0.8512636813053489,
+      "lpips_linear": 0.03856106102466583,
+      "lpips_ldmvfi": 0.024845151230692863,
+      "runtime_ms": 3286.52978515625
+    },
+    {
+      "sequence": "43/61",
+      "psnr_linear": 31.330357704301463,
+      "psnr_ldmvfi": 31.201851949260195,
+      "ssim_linear": 0.8633443780169886,
+      "ssim_ldmvfi": 0.8462881393910413,
+      "lpips_linear": 0.04385138303041458,
+      "lpips_ldmvfi": 0.034064847975969315,
+      "runtime_ms": 3316.019775390625
+    },
+    {
+      "sequence": "43/62",
+      "psnr_linear": 30.672497284083246,
+      "psnr_ldmvfi": 30.458909938824252,
+      "ssim_linear": 0.8592690902219887,
+      "ssim_ldmvfi": 0.8412599266465085,
+      "lpips_linear": 0.04909956455230713,
+      "lpips_ldmvfi": 0.04151999577879906,
+      "runtime_ms": 3259.95361328125
+    },
+    {
+      "sequence": "43/63",
+      "psnr_linear": 30.38312345108276,
+      "psnr_ldmvfi": 29.92465459107615,
+      "ssim_linear": 0.856890739623659,
+      "ssim_ldmvfi": 0.8366439991711269,
+      "lpips_linear": 0.05248705670237541,
+      "lpips_ldmvfi": 0.04702523350715637,
+      "runtime_ms": 3232.57373046875
+    },
+    {
+      "sequence": "43/64",
+      "psnr_linear": 31.54991524849503,
+      "psnr_ldmvfi": 31.488687241830775,
+      "ssim_linear": 0.8640692966791649,
+      "ssim_ldmvfi": 0.8476458564991888,
+      "lpips_linear": 0.04225163906812668,
+      "lpips_ldmvfi": 0.03204771876335144,
+      "runtime_ms": 3257.980712890625
+    },
+    {
+      "sequence": "43/65",
+      "psnr_linear": 32.098173251067095,
+      "psnr_ldmvfi": 32.23433440954319,
+      "ssim_linear": 0.8653392840080171,
+      "ssim_ldmvfi": 0.8499995857999653,
+      "lpips_linear": 0.03892750293016434,
+      "lpips_ldmvfi": 0.025411006063222885,
+      "runtime_ms": 3255.5283203125
+    },
+    {
+      "sequence": "43/66",
+      "psnr_linear": 32.08471036991525,
+      "psnr_ldmvfi": 32.45196078378776,
+      "ssim_linear": 0.8626500366042323,
+      "ssim_ldmvfi": 0.8485825251016853,
+      "lpips_linear": 0.04054354131221771,
+      "lpips_ldmvfi": 0.024131745100021362,
+      "runtime_ms": 3257.78369140625
+    },
+    {
+      "sequence": "43/67",
+      "psnr_linear": 32.13910555746584,
+      "psnr_ldmvfi": 32.37174532902215,
+      "ssim_linear": 0.8614444144719279,
+      "ssim_ldmvfi": 0.8477276670242418,
+      "lpips_linear": 0.041114211082458496,
+      "lpips_ldmvfi": 0.02538277581334114,
+      "runtime_ms": 3261.7255859375
+    },
+    {
+      "sequence": "43/68",
+      "psnr_linear": 31.95480763285613,
+      "psnr_ldmvfi": 32.392233689714445,
+      "ssim_linear": 0.8596190655658571,
+      "ssim_ldmvfi": 0.8485562767441008,
+      "lpips_linear": 0.04283209145069122,
+      "lpips_ldmvfi": 0.025338128209114075,
+      "runtime_ms": 3260.976806640625
+    },
+    {
+      "sequence": "43/69",
+      "psnr_linear": 31.460338998584678,
+      "psnr_ldmvfi": 32.47086488860361,
+      "ssim_linear": 0.8556586872684712,
+      "ssim_ldmvfi": 0.845641811782805,
+      "lpips_linear": 0.04618394374847412,
+      "lpips_ldmvfi": 0.02329877018928528,
+      "runtime_ms": 3257.084228515625
+    },
+    {
+      "sequence": "43/7",
+      "psnr_linear": 31.840439678021998,
+      "psnr_ldmvfi": 32.26581840461445,
+      "ssim_linear": 0.8632079087197599,
+      "ssim_ldmvfi": 0.8532826175118267,
+      "lpips_linear": 0.041633911430835724,
+      "lpips_ldmvfi": 0.025398030877113342,
+      "runtime_ms": 3246.7158203125
+    },
+    {
+      "sequence": "43/70",
+      "psnr_linear": 30.481467244950714,
+      "psnr_ldmvfi": 32.203796391739814,
+      "ssim_linear": 0.8488182424351812,
+      "ssim_ldmvfi": 0.8410502765775032,
+      "lpips_linear": 0.05344485491514206,
+      "lpips_ldmvfi": 0.02556544728577137,
+      "runtime_ms": 3264.217529296875
+    },
+    {
+      "sequence": "43/71",
+      "psnr_linear": 30.0726866734578,
+      "psnr_ldmvfi": 31.187253792649425,
+      "ssim_linear": 0.8440541547669417,
+      "ssim_ldmvfi": 0.8331730941802516,
+      "lpips_linear": 0.056867655366659164,
+      "lpips_ldmvfi": 0.0337819829583168,
+      "runtime_ms": 3265.4951171875
+    },
+    {
+      "sequence": "43/72",
+      "psnr_linear": 30.92128048104952,
+      "psnr_ldmvfi": 31.67931788446743,
+      "ssim_linear": 0.8436992375586057,
+      "ssim_ldmvfi": 0.8305262060572458,
+      "lpips_linear": 0.04919322207570076,
+      "lpips_ldmvfi": 0.029601391404867172,
+      "runtime_ms": 3254.8671875
+    },
+    {
+      "sequence": "43/73",
+      "psnr_linear": 31.587748798631363,
+      "psnr_ldmvfi": 32.080258326186744,
+      "ssim_linear": 0.8420180740379709,
+      "ssim_ldmvfi": 0.828357298807175,
+      "lpips_linear": 0.04452254995703697,
+      "lpips_ldmvfi": 0.026405805721879005,
+      "runtime_ms": 3239.529296875
+    },
+    {
+      "sequence": "43/74",
+      "psnr_linear": 31.67369007050801,
+      "psnr_ldmvfi": 31.82263036799181,
+      "ssim_linear": 0.8375099745871785,
+      "ssim_ldmvfi": 0.8237132617846848,
+      "lpips_linear": 0.0442458800971508,
+      "lpips_ldmvfi": 0.027330342680215836,
+      "runtime_ms": 3232.066650390625
+    },
+    {
+      "sequence": "43/75",
+      "psnr_linear": 30.867346467630448,
+      "psnr_ldmvfi": 30.84581339790272,
+      "ssim_linear": 0.8293314156656576,
+      "ssim_ldmvfi": 0.8163148551154129,
+      "lpips_linear": 0.05173630639910698,
+      "lpips_ldmvfi": 0.03391555696725845,
+      "runtime_ms": 3232.825439453125
+    },
+    {
+      "sequence": "43/76",
+      "psnr_linear": 29.93275698551831,
+      "psnr_ldmvfi": 30.356560166241792,
+      "ssim_linear": 0.8223051168514482,
+      "ssim_ldmvfi": 0.8101484967607054,
+      "lpips_linear": 0.0597400888800621,
+      "lpips_ldmvfi": 0.03698102757334709,
+      "runtime_ms": 3238.69482421875
+    },
+    {
+      "sequence": "43/77",
+      "psnr_linear": 30.474975254509996,
+      "psnr_ldmvfi": 31.25124704113016,
+      "ssim_linear": 0.8214613355977797,
+      "ssim_ldmvfi": 0.8082135816360312,
+      "lpips_linear": 0.05591445416212082,
+      "lpips_ldmvfi": 0.03084804117679596,
+      "runtime_ms": 3237.924072265625
+    },
+    {
+      "sequence": "43/78",
+      "psnr_linear": 30.91564965266801,
+      "psnr_ldmvfi": 31.54084652326746,
+      "ssim_linear": 0.8215322682339257,
+      "ssim_ldmvfi": 0.8061425101805817,
+      "lpips_linear": 0.05270698294043541,
+      "lpips_ldmvfi": 0.029192401096224785,
+      "runtime_ms": 3244.32275390625
+    },
+    {
+      "sequence": "43/79",
+      "psnr_linear": 31.189509796326163,
+      "psnr_ldmvfi": 31.372144954310855,
+      "ssim_linear": 0.8208645208213001,
+      "ssim_ldmvfi": 0.8032461218609804,
+      "lpips_linear": 0.05088572949171066,
+      "lpips_ldmvfi": 0.030601583421230316,
+      "runtime_ms": 3243.64794921875
+    },
+    {
+      "sequence": "43/8",
+      "psnr_linear": 31.049712790161166,
+      "psnr_ldmvfi": 31.69723444781914,
+      "ssim_linear": 0.8563668914195044,
+      "ssim_ldmvfi": 0.8486192478264515,
+      "lpips_linear": 0.048313990235328674,
+      "lpips_ldmvfi": 0.028049051761627197,
+      "runtime_ms": 3243.81591796875
+    },
+    {
+      "sequence": "43/80",
+      "psnr_linear": 31.19536781156326,
+      "psnr_ldmvfi": 31.26699673873415,
+      "ssim_linear": 0.8190884294675511,
+      "ssim_ldmvfi": 0.8008783922157763,
+      "lpips_linear": 0.051236703991889954,
+      "lpips_ldmvfi": 0.031996604055166245,
+      "runtime_ms": 3242.4267578125
+    },
+    {
+      "sequence": "43/81",
+      "psnr_linear": 31.226486197657803,
+      "psnr_ldmvfi": 31.241872516756427,
+      "ssim_linear": 0.8174644939088247,
+      "ssim_ldmvfi": 0.7999014332208579,
+      "lpips_linear": 0.0507182776927948,
+      "lpips_ldmvfi": 0.03291431441903114,
+      "runtime_ms": 3229.9248046875
+    },
+    {
+      "sequence": "43/82",
+      "psnr_linear": 30.977368537594213,
+      "psnr_ldmvfi": 31.24447772686232,
+      "ssim_linear": 0.8140620458324195,
+      "ssim_ldmvfi": 0.7976303632953271,
+      "lpips_linear": 0.05366974323987961,
+      "lpips_ldmvfi": 0.03208685666322708,
+      "runtime_ms": 3230.3583984375
+    },
+    {
+      "sequence": "43/83",
+      "psnr_linear": 30.340370097742234,
+      "psnr_ldmvfi": 30.829079578293683,
+      "ssim_linear": 0.8117121290510557,
+      "ssim_ldmvfi": 0.7957987855529547,
+      "lpips_linear": 0.05961509421467781,
+      "lpips_ldmvfi": 0.033742282539606094,
+      "runtime_ms": 3241.25244140625
+    },
+    {
+      "sequence": "43/84",
+      "psnr_linear": 29.780783136244963,
+      "psnr_ldmvfi": 30.349797532938275,
+      "ssim_linear": 0.8089711206912176,
+      "ssim_ldmvfi": 0.7937478680590399,
+      "lpips_linear": 0.06512528657913208,
+      "lpips_ldmvfi": 0.03700541332364082,
+      "runtime_ms": 3257.106689453125
+    },
+    {
+      "sequence": "43/85",
+      "psnr_linear": 29.995316524668123,
+      "psnr_ldmvfi": 30.37579593993008,
+      "ssim_linear": 0.8086419904252994,
+      "ssim_ldmvfi": 0.7931943440120454,
+      "lpips_linear": 0.06355951726436615,
+      "lpips_ldmvfi": 0.036409419029951096,
+      "runtime_ms": 3266.88134765625
+    },
+    {
+      "sequence": "43/86",
+      "psnr_linear": 30.12243759598418,
+      "psnr_ldmvfi": 30.396267113503953,
+      "ssim_linear": 0.8075011517524637,
+      "ssim_ldmvfi": 0.7926855836049088,
+      "lpips_linear": 0.06261827051639557,
+      "lpips_ldmvfi": 0.03727724403142929,
+      "runtime_ms": 3241.77001953125
+    },
+    {
+      "sequence": "43/87",
+      "psnr_linear": 30.752568214706653,
+      "psnr_ldmvfi": 30.618608493704716,
+      "ssim_linear": 0.808068581238646,
+      "ssim_ldmvfi": 0.793194835334195,
+      "lpips_linear": 0.0569150447845459,
+      "lpips_ldmvfi": 0.03723283112049103,
+      "runtime_ms": 3262.2099609375
+    },
+    {
+      "sequence": "43/88",
+      "psnr_linear": 30.684915408105248,
+      "psnr_ldmvfi": 31.21864342438095,
+      "ssim_linear": 0.8114241158949526,
+      "ssim_ldmvfi": 0.7976906860873351,
+      "lpips_linear": 0.05055942386388779,
+      "lpips_ldmvfi": 0.03245837986469269,
+      "runtime_ms": 3257.15673828125
+    },
+    {
+      "sequence": "43/89",
+      "psnr_linear": 30.498723073288755,
+      "psnr_ldmvfi": 31.176753269668392,
+      "ssim_linear": 0.81220685663432,
+      "ssim_ldmvfi": 0.7985508990814375,
+      "lpips_linear": 0.04970090463757515,
+      "lpips_ldmvfi": 0.032053034752607346,
+      "runtime_ms": 3256.93310546875
+    },
+    {
+      "sequence": "43/9",
+      "psnr_linear": 28.67723303754432,
+      "psnr_ldmvfi": 29.207653453178224,
+      "ssim_linear": 0.840635922578655,
+      "ssim_ldmvfi": 0.8349442823135756,
+      "lpips_linear": 0.07176963239908218,
+      "lpips_ldmvfi": 0.04776037856936455,
+      "runtime_ms": 3254.517333984375
+    },
+    {
+      "sequence": "43/90",
+      "psnr_linear": 29.991066850265558,
+      "psnr_ldmvfi": 30.670467663177522,
+      "ssim_linear": 0.8040783363268122,
+      "ssim_ldmvfi": 0.7933886190100387,
+      "lpips_linear": 0.05180288851261139,
+      "lpips_ldmvfi": 0.037084128707647324,
+      "runtime_ms": 3245.260009765625
+    },
+    {
+      "sequence": "43/91",
+      "psnr_linear": 28.439388651309542,
+      "psnr_ldmvfi": 29.068701528466345,
+      "ssim_linear": 0.7793436616475146,
+      "ssim_ldmvfi": 0.7773613846714728,
+      "lpips_linear": 0.06447407603263855,
+      "lpips_ldmvfi": 0.055475324392318726,
+      "runtime_ms": 3225.690185546875
+    }
+  ],
+  "dataset_root": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/cell_like_vimeo_multigap_10",
+  "config_path": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/configs/ldm/ldmvfi-microscopy-9frame.yaml",
+  "ckpt_path": "/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt"
+}

@@ -1,0 +1,50 @@
+model:
+  base_learning_rate: 4.5e-06
+  target: ldm.models.autoencoder.VQFlowNet
+  params:
+    embed_dim: 3
+    n_embed: 8192
+    ddconfig:
+      double_z: false
+      z_channels: 3
+      resolution: 256
+      in_channels: 3
+      out_ch: 3
+      ch: 64
+      ch_mult: [1, 2, 2, 2, 4]
+      num_res_blocks: 1
+      cond_type: max_cross_attn
+      attn_type: max
+      attn_resolutions: []
+      dropout: 0.0
+    lossconfig:
+      target: ldm.modules.losses.vqperceptual.VQLPIPSWithDiscriminator
+      params:
+        disc_conditional: false
+        disc_in_channels: 3
+        disc_start: 10000
+        disc_weight: 0.8
+        codebook_weight: 1.0
+
+data:
+  target: main.DataModuleFromConfig
+  params:
+    batch_size: 16
+    num_workers: 8
+    wrap: false
+    train:
+      target: ldm.data.bvi_vimeo.Vimeo90k_triplet
+      params:
+        db_dir: data/processed/cell_like_vimeo_multigap_10
+        train: true
+        crop_sz: [256, 256]
+        augment_s: true
+        augment_t: true
+    validation:
+      target: ldm.data.bvi_vimeo.Vimeo90k_triplet
+      params:
+        db_dir: data/processed/cell_like_vimeo_multigap_10
+        train: false
+        crop_sz: [256, 256]
+        augment_s: false
+        augment_t: false

@@ -1,0 +1,5 @@
+n,psnr_delta,ssim_delta,lpips_delta,experiment,config,ckpt
+2,1.7929338876480667,0.0026644143697114875,-0.058349499478936195,E0,configs/ldm/ldmvfi-microscopy-9frame.yaml,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt
+2,1.7929338876480667,0.0026644143697114875,-0.058349499478936195,E1,configs/ldm/ldmvfi-microscopy-9frame.yaml,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt
+2,1.7929338876480667,0.0026644143697114875,-0.058349499478936195,E2,configs/ldm/ldmvfi-microscopy-9frame.yaml,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt
+2,1.7929338876480667,0.0026644143697114875,-0.058349499478936195,E3,configs/ldm/ldmvfi-microscopy-9frame.yaml,/home/jovyan/AndreiZ/3Dsegm/mdsmeyanov/LDMVFI/logs/2026-02-02T23-09-53_vqflow-f32-microscopy-10gap/checkpoints/epoch=000911.ckpt
